@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-27T08:23:53.806Z",
- "chartDate": "2026-11-27",
- "climbSince": "2026-11-20",
- "growthSince": "2026-11-20",
+ "generatedAt": "2026-12-01T09:01:24.246Z",
+ "chartDate": "2026-12-01",
+ "climbSince": "2026-11-24",
+ "growthSince": "2026-11-24",
  "rules": {
   "minListeners": 5000,
   "little": 150000,
@@ -20,122 +20,43 @@
  },
  "artists": [
   {
-   "mbid": "f3cb8059-add2-4bf9-a19e-5664588e30ba",
-   "name": "Belly Gang Kushington",
-   "listeners": 49996,
-   "firstRelease": "2020-06-17",
-   "route": "little-known",
-   "tier": 0,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 1.94,
-   "growthGain": 950,
-   "signals": {
-    "chart": 0.72,
-    "cosign": 1,
-    "heat": 0.39
-   },
-   "score": 7.6,
-   "charts": {
-    "apple": [
-     {
-      "title": "WTF GOIN",
-      "rank": 49,
-      "move": 18,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/wtf-goin/6779378647?i=6779378648"
-     }
-    ],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "37b2cb82-ef79-4d46-a184-a549450aa231",
-     "date": "2026-11-27",
-     "types": [
-      "collab"
-     ],
-     "title": "WTF GOIN",
-     "url": "https://music.apple.com/us/album/wtf-goin/6779378647?i=6779378648",
-     "viaApple": true,
-     "name": "21 Savage",
-     "listeners": 2433298
-    },
-    {
-     "from": "e34e41f2-f480-45d3-8190-a3ce5ab34fab",
-     "date": "2026-11-13",
-     "types": [
-      "collab"
-     ],
-     "title": "Bonnet",
-     "url": "https://musicbrainz.org/recording/a39f8525-b06b-49cd-bcc5-4230f1363667",
-     "name": "Wale",
-     "listeners": 2378788
-    },
-    {
-     "from": "9167f739-da47-4495-9d63-9c13b40114ac",
-     "date": "2026-11-13",
-     "types": [
-      "collab"
-     ],
-     "title": "Bonnet",
-     "url": "https://musicbrainz.org/recording/a39f8525-b06b-49cd-bcc5-4230f1363667",
-     "name": "Summer Walker",
-     "listeners": 1829108
-    },
-    {
-     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
-     "date": "2026-10-30",
-     "types": [
-      "collab"
-     ],
-     "title": "LITE",
-     "url": "https://musicbrainz.org/recording/4ed31e39-a52b-4f0d-9234-3b6af68aac6b",
-     "name": "BigXthaPlug",
-     "listeners": 1049234
-    }
-   ]
-  },
-  {
    "mbid": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
    "name": "Ella Langley",
-   "listeners": 554111,
+   "listeners": 556261,
    "firstRelease": "2018-05-24",
    "route": "breaking out",
    "tier": 0,
    "genre": "country",
-   "heat": 15.6,
-   "weekly": 8650,
-   "growthPct": 0.91,
-   "growthGain": 5018,
+   "heat": 14.5,
+   "weekly": 8091,
+   "growthPct": 0.73,
+   "growthGain": 4029,
    "signals": {
-    "chart": 0.99,
-    "cosign": 0.18,
-    "heat": 0.52
+    "chart": 0.97,
+    "cosign": 0.17,
+    "heat": 0.48
    },
-   "score": 6.4,
+   "score": 6.2,
    "charts": {
     "apple": [
      {
       "title": "Choosin' Texas",
-      "rank": 2,
-      "move": -1,
+      "rank": 4,
+      "move": -3,
       "entered": false,
       "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
      },
      {
       "title": "Be Her",
-      "rank": 20,
+      "rank": 28,
       "move": -11,
       "entered": false,
       "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845"
      },
      {
       "title": "I Can't Love You Anymore",
-      "rank": 31,
-      "move": -16,
+      "rank": 33,
+      "move": -13,
       "entered": false,
       "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996"
      }
@@ -143,16 +64,16 @@
     "lastfm": [
      {
       "title": "Choosin' Texas",
-      "rank": 569,
-      "listeners": 5252
+      "rank": 628,
+      "listeners": 4959
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
      "from": "2077273e-eaa1-4f49-903c-f286ededecb9",
-     "date": "2026-11-27",
+     "date": "2026-12-01",
      "types": [
       "collab"
      ],
@@ -160,7 +81,7 @@
      "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
      "viaApple": true,
      "name": "Morgan Wallen",
-     "listeners": 1069798
+     "listeners": 1072819
     },
     {
      "from": "4eca1aa0-c79f-481b-af8a-4a2d6c41aa5c",
@@ -171,40 +92,142 @@
      "title": "Snakeskin Boots",
      "url": "https://musicbrainz.org/recording/4aff2838-9575-41f0-a9f3-cc8b27659eb4",
      "name": "Miranda Lambert",
-     "listeners": 1035632
+     "listeners": 1036024
     }
    ]
   },
   {
+   "mbid": "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12",
+   "name": "Noah Kahan",
+   "listeners": 1755190,
+   "firstRelease": "2017-01-27",
+   "route": "breaking out",
+   "tier": 0,
+   "genre": "pop",
+   "heat": 12.4,
+   "weekly": 21806,
+   "growthPct": 0.29,
+   "growthGain": 5078,
+   "signals": {
+    "chart": 0.67,
+    "cosign": 0,
+    "heat": 0.41
+   },
+   "score": 4,
+   "charts": {
+    "apple": [
+     {
+      "title": "Willing and Able",
+      "rank": 54,
+      "move": 18,
+      "entered": false,
+      "url": "https://music.apple.com/us/album/willing-and-able/1894997820?i=6762757738"
+     },
+     {
+      "title": "Orbiter",
+      "rank": 73,
+      "move": -18,
+      "entered": false,
+      "url": "https://music.apple.com/us/album/orbiter/1894997820?i=6762757958"
+     },
+     {
+      "title": "Draw You Out",
+      "rank": 81,
+      "move": -24,
+      "entered": false,
+      "url": "https://music.apple.com/us/album/draw-you-out/6814870921?i=6814871229"
+     }
+    ],
+    "lastfm": [
+     {
+      "title": "Willing and Able",
+      "rank": 422,
+      "listeners": 5736
+     },
+     {
+      "title": "Orbiter",
+      "rank": 452,
+      "listeners": 5587
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+   "name": "ADÉLA",
+   "listeners": 820135,
+   "firstRelease": "2024-09-13",
+   "route": "new",
+   "tier": 0,
+   "genre": "pop",
+   "heat": 37,
+   "weekly": 30087,
+   "growthPct": 1.33,
+   "growthGain": 10771,
+   "signals": {
+    "chart": 0.61,
+    "cosign": 0,
+    "heat": 0.27
+   },
+   "score": 3.5,
+   "charts": {
+    "apple": [
+     {
+      "title": "Nicole Kidman",
+      "rank": 40,
+      "move": -17,
+      "entered": false,
+      "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
+     }
+    ],
+    "lastfm": [
+     {
+      "title": "Nicole Kidman",
+      "rank": 5,
+      "listeners": 16071
+     },
+     {
+      "title": "Ain't In LA",
+      "rank": 19,
+      "listeners": 12508
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
    "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
    "name": "STELLA LEFTY",
-   "listeners": 221827,
+   "listeners": 222644,
    "firstRelease": "2022-08-27",
    "route": "new",
    "tier": 0,
    "genre": "indie",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.68,
-   "growthGain": 1493,
+   "growthPct": 0.66,
+   "growthGain": 1449,
    "signals": {
-    "chart": 0.96,
+    "chart": 0.33,
     "cosign": 0.31,
-    "heat": 0.14
+    "heat": 0.13
    },
-   "score": 6.1,
+   "score": 2.9,
    "charts": {
     "apple": [
      {
       "title": "Boston",
-      "rank": 25,
-      "move": 5,
+      "rank": 68,
+      "move": -30,
       "entered": false,
       "url": "https://music.apple.com/us/album/boston/1884403092?i=1884403093"
      }
     ],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -216,198 +239,58 @@
      "title": "Morgan Wallen: THE LAST TIME I CHECKED TOUR 2027",
      "url": "https://www.ticketmaster.com/morgan-wallen-the-last-time-i-tampa-florida-06-11-2027/event/0D00656914023091",
      "name": "Morgan Wallen",
-     "listeners": 1069798
+     "listeners": 1072819
     }
    ]
   },
   {
-   "mbid": "2077273e-eaa1-4f49-903c-f286ededecb9",
-   "name": "Morgan Wallen",
-   "listeners": 1069798,
-   "firstRelease": "2014-12-09",
-   "route": "breaking out",
+   "mbid": "ea696191-407a-4bf2-8302-7e05f6c163c5",
+   "name": "Sienna Spiro",
+   "listeners": 707098,
+   "firstRelease": "2024-05-23",
+   "route": "new",
    "tier": 0,
-   "genre": "country",
-   "heat": 10.5,
-   "weekly": 11231,
-   "growthPct": 1.04,
-   "growthGain": 11026,
+   "genre": "rnb",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0.56,
+   "growthGain": 3969,
    "signals": {
-    "chart": 0.96,
-    "cosign": 0.13,
-    "heat": 0.35
+    "chart": 0.06,
+    "cosign": 0,
+    "heat": 0.11
    },
-   "score": 5.8,
+   "score": 0.5,
    "charts": {
     "apple": [
      {
-      "title": "Last Thing You Need",
-      "rank": 5,
-      "move": -3,
+      "title": "Great Expectation",
+      "rank": 95,
+      "move": -22,
       "entered": false,
-      "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
-     },
-     {
-      "title": "Been By Now",
-      "rank": 8,
-      "move": -5,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
-     },
-     {
-      "title": "I'm The Problem",
-      "rank": 39,
-      "move": -16,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/im-the-problem/1802103958?i=1802103970"
+      "url": "https://music.apple.com/us/album/great-expectation/6769552402?i=6769552411"
      }
     ],
     "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "f9133869-f87c-459c-9aa7-2f176cda7e06",
-     "date": "2026-11-27",
-     "types": [
-      "collab"
-     ],
-     "title": "What I Want",
-     "url": "https://music.apple.com/us/album/what-i-want/1802103958?i=1802103975",
-     "viaApple": true,
-     "name": "Tate McRae",
-     "listeners": 2439968
-    },
-    {
-     "from": "7e5cfc9a-e9e1-46f1-b81a-861b12049488",
-     "date": "2026-01-30",
-     "types": [
-      "collab"
-     ],
-     "title": "McArthur",
-     "url": "https://musicbrainz.org/recording/8553763e-7c0a-4f7f-bdf5-845fd45491af",
-     "name": "Tim McGraw",
-     "listeners": 1216430
-    }
-   ]
-  },
-  {
-   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
-   "name": "ADÉLA",
-   "listeners": 814054,
-   "firstRelease": "2024-09-13",
-   "route": "new",
-   "tier": 0,
-   "genre": "pop",
-   "heat": 37.9,
-   "weekly": 30861,
-   "growthPct": 1.39,
-   "growthGain": 11134,
-   "signals": {
-    "chart": 0.73,
-    "cosign": 0,
-    "heat": 0.28
-   },
-   "score": 4.1,
-   "charts": {
-    "apple": [
-     {
-      "title": "Nicole Kidman",
-      "rank": 28,
-      "move": -8,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
-     }
-    ],
-    "lastfm": [
-     {
-      "title": "Nicole Kidman",
-      "rank": 5,
-      "listeners": 17063
-     },
-     {
-      "title": "Ain't In LA",
-      "rank": 22,
-      "listeners": 13005
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12",
-   "name": "Noah Kahan",
-   "listeners": 1752222,
-   "firstRelease": "2017-01-27",
-   "route": "breaking out",
-   "tier": 0,
-   "genre": "pop",
-   "heat": 12.2,
-   "weekly": 21446,
-   "growthPct": 0.28,
-   "growthGain": 4848,
-   "signals": {
-    "chart": 0.63,
-    "cosign": 0,
-    "heat": 0.41
-   },
-   "score": 3.8,
-   "charts": {
-    "apple": [
-     {
-      "title": "Draw You Out",
-      "rank": 58,
-      "move": null,
-      "entered": true,
-      "url": "https://music.apple.com/us/album/draw-you-out/6814870921?i=6814871229"
-     },
-     {
-      "title": "Willing and Able",
-      "rank": 65,
-      "move": 11,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/willing-and-able/1894997820?i=6762757738"
-     },
-     {
-      "title": "Orbiter",
-      "rank": 76,
-      "move": -30,
-      "entered": false,
-      "url": "https://music.apple.com/us/album/orbiter/1894997820?i=6762757958"
-     }
-    ],
-    "lastfm": [
-     {
-      "title": "Willing and Able",
-      "rank": 448,
-      "listeners": 5757
-     },
-     {
-      "title": "Orbiter",
-      "rank": 496,
-      "listeners": 5588
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
    "name": "underscores",
-   "listeners": 713171,
+   "listeners": 716853,
    "firstRelease": "2015-03-17",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
-   "heat": 46.2,
-   "weekly": 32937,
-   "growthPct": 0.85,
-   "growthGain": 5992,
+   "heat": 45.5,
+   "weekly": 32597,
+   "growthPct": 0.87,
+   "growthGain": 6199,
    "signals": {
     "chart": 0.69,
-    "cosign": 0.09,
+    "cosign": 0.08,
     "heat": 1
    },
    "score": 5.4,
@@ -417,15 +300,15 @@
      {
       "title": "Music",
       "rank": 10,
-      "listeners": 14196
+      "listeners": 13887
      },
      {
       "title": "Do It",
-      "rank": 13,
-      "listeners": 13912
+      "rank": 11,
+      "listeners": 13866
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -437,43 +320,43 @@
      "title": "Perfect Pinterest Garden (Ninajirachi & underscores remix)",
      "url": "https://musicbrainz.org/recording/8b073b7b-7a80-44a1-a6a3-27338d8a43d4",
      "name": "Porter Robinson",
-     "listeners": 1413155
+     "listeners": 1415043
     }
    ]
   },
   {
    "mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
    "name": "Ninajirachi",
-   "listeners": 548744,
+   "listeners": 554366,
    "firstRelease": "2017-03-13",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
-   "heat": 45.1,
-   "weekly": 24754,
-   "growthPct": 1.12,
-   "growthGain": 6053,
+   "heat": 51,
+   "weekly": 28294,
+   "growthPct": 1.71,
+   "growthGain": 9310,
    "signals": {
-    "chart": 0.63,
+    "chart": 0.66,
     "cosign": 0.13,
     "heat": 1
    },
-   "score": 5.3,
+   "score": 5.4,
    "charts": {
     "apple": [],
     "lastfm": [
      {
       "title": "iPod Touch",
-      "rank": 95,
-      "listeners": 9159
+      "rank": 59,
+      "listeners": 9772
      },
      {
       "title": "Fuck My Computer",
-      "rank": 144,
-      "listeners": 8138
+      "rank": 91,
+      "listeners": 8932
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -485,24 +368,24 @@
      "title": "WannaCry remix",
      "url": "https://musicbrainz.org/recording/4bf348a4-a2be-4c0b-9d91-3048f03cd279",
      "name": "Porter Robinson",
-     "listeners": 1413155
+     "listeners": 1415043
     }
    ]
   },
   {
    "mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
    "name": "Slayyyter",
-   "listeners": 1192819,
+   "listeners": 1197459,
    "firstRelease": "2017-11-28",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
    "heat": 27.2,
-   "weekly": 32504,
-   "growthPct": 0.71,
-   "growthGain": 8416,
+   "weekly": 32599,
+   "growthPct": 0.76,
+   "growthGain": 9085,
    "signals": {
-    "chart": 0.68,
+    "chart": 0.69,
     "cosign": 0,
     "heat": 0.91
    },
@@ -512,134 +395,170 @@
     "lastfm": [
      {
       "title": "brand new chanel$",
-      "rank": 28,
-      "listeners": 12649
+      "rank": 22,
+      "listeners": 12350
      },
      {
       "title": "hey boyyy",
-      "rank": 74,
-      "listeners": 9712
+      "rank": 87,
+      "listeners": 9073
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "6c2a79b8-2b5c-4c2d-b495-6a446811bf9d",
    "name": "Malcolm Todd",
-   "listeners": 1832691,
+   "listeners": 1837111,
    "firstRelease": "2022-05-15",
    "route": "new",
    "tier": 1,
    "genre": "indie",
-   "heat": 22.7,
-   "weekly": 41613,
-   "growthPct": 0.44,
-   "growthGain": 8066,
+   "heat": 22.3,
+   "weekly": 40970,
+   "growthPct": 0.43,
+   "growthGain": 7874,
    "signals": {
     "chart": 0.7,
     "cosign": 0,
-    "heat": 0.76
-   },
-   "score": 4.8,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Earrings",
-      "rank": 2,
-      "listeners": 17511
-     },
-     {
-      "title": "Sweet Boy",
-      "rank": 47,
-      "listeners": 10710
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "8bd5a8fb-4c25-401d-a597-2c24affdd5c5",
-   "name": "2hollis",
-   "listeners": 959788,
-   "firstRelease": "2020-10-14",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "hip-hop",
-   "heat": 29.1,
-   "weekly": 27933,
-   "growthPct": 0.61,
-   "growthGain": 5823,
-   "signals": {
-    "chart": 0.61,
-    "cosign": 0,
-    "heat": 0.97
+    "heat": 0.74
    },
    "score": 4.7,
    "charts": {
     "apple": [],
     "lastfm": [
      {
+      "title": "Earrings",
+      "rank": 3,
+      "listeners": 16716
+     },
+     {
+      "title": "Sweet Boy",
+      "rank": 54,
+      "listeners": 10008
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "8bd5a8fb-4c25-401d-a597-2c24affdd5c5",
+   "name": "2hollis",
+   "listeners": 962461,
+   "firstRelease": "2020-10-14",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "hip-hop",
+   "heat": 27.6,
+   "weekly": 26606,
+   "growthPct": 0.52,
+   "growthGain": 4956,
+   "signals": {
+    "chart": 0.59,
+    "cosign": 0,
+    "heat": 0.92
+   },
+   "score": 4.5,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
       "title": "daisy",
-      "rank": 124,
-      "listeners": 8412
+      "rank": 154,
+      "listeners": 7652
      },
      {
       "title": "Spring (Love me)",
-      "rank": 157,
-      "listeners": 7915
+      "rank": 270,
+      "listeners": 6657
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "18dab8ad-3d93-46aa-b153-2f22772ea5bc",
    "name": "The Long Faces",
-   "listeners": 570016,
+   "listeners": 572826,
    "firstRelease": "2017-12-03",
    "route": "breaking out",
    "tier": 1,
    "genre": "rock",
-   "heat": 19,
-   "weekly": 10824,
+   "heat": 18.9,
+   "weekly": 10854,
    "growthPct": 0.89,
-   "growthGain": 5020,
+   "growthGain": 5067,
    "signals": {
     "chart": 0.66,
     "cosign": 0,
     "heat": 0.63
    },
-   "score": 4.3,
+   "score": 4.4,
    "charts": {
     "apple": [],
     "lastfm": [
      {
       "title": "Jane!",
-      "rank": 63,
-      "listeners": 9942
+      "rank": 58,
+      "listeners": 9818
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
+   "name": "Tiffany Day",
+   "listeners": 542843,
+   "firstRelease": "2018-08-16",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "indie",
+   "heat": 33.5,
+   "weekly": 18177,
+   "growthPct": 0.82,
+   "growthGain": 4392,
+   "signals": {
+    "chart": 0.55,
+    "cosign": 0,
+    "heat": 1
+   },
+   "score": 4.4,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "AMERICAN GIRL",
+      "rank": 210,
+      "listeners": 7086
+     },
+     {
+      "title": "PRETTY4U",
+      "rank": 272,
+      "listeners": 6634
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "6b128dd7-e998-4edb-a4f5-400fef190445",
    "name": "ILLIT",
-   "listeners": 1345536,
+   "listeners": 1348532,
    "firstRelease": "2024-03-25",
    "route": "new",
    "tier": 1,
    "genre": "pop",
    "heat": 17.5,
-   "weekly": 23587,
+   "weekly": 23535,
    "growthPct": 0.39,
-   "growthGain": 5189,
+   "growthGain": 5266,
    "signals": {
     "chart": 0.62,
     "cosign": 0.06,
@@ -651,16 +570,16 @@
     "lastfm": [
      {
       "title": "You're Under Arrest",
-      "rank": 113,
-      "listeners": 8708
+      "rank": 110,
+      "listeners": 8591
      },
      {
       "title": "Pop",
-      "rank": 271,
-      "listeners": 6768
+      "rank": 261,
+      "listeners": 6690
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -672,7 +591,7 @@
      "title": "ICONIC BY MISTAKE",
      "url": "https://musicbrainz.org/recording/c566af8a-731f-48b3-bec7-044a10ae48a8",
      "name": "LE SSERAFIM",
-     "listeners": 1879050
+     "listeners": 1881366
     },
     {
      "from": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
@@ -683,25 +602,25 @@
      "title": "ICONIC BY MISTAKE",
      "url": "https://musicbrainz.org/recording/c566af8a-731f-48b3-bec7-044a10ae48a8",
      "name": "KATSEYE",
-     "listeners": 1779741
+     "listeners": 1782342
     }
    ]
   },
   {
-   "mbid": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
-   "name": "Tiffany Day",
-   "listeners": 540163,
-   "firstRelease": "2018-08-16",
-   "route": "breaking out",
+   "mbid": "35214d53-009b-45d9-8a00-6664325b9e2a",
+   "name": "OsamaSon",
+   "listeners": 519289,
+   "firstRelease": "2022-10-05",
+   "route": "new",
    "tier": 1,
-   "genre": "indie",
-   "heat": 33.2,
-   "weekly": 17923,
-   "growthPct": 0.71,
-   "growthGain": 3801,
+   "genre": "hip-hop",
+   "heat": 38.2,
+   "weekly": 19819,
+   "growthPct": 0.37,
+   "growthGain": 1935,
    "signals": {
-    "chart": 0.53,
-    "cosign": 0,
+    "chart": 0.42,
+    "cosign": 0.15,
     "heat": 1
    },
    "score": 4.3,
@@ -709,32 +628,75 @@
     "apple": [],
     "lastfm": [
      {
-      "title": "AMERICAN GIRL",
-      "rank": 246,
-      "listeners": 6997
-     },
-     {
-      "title": "PRETTY4U",
-      "rank": 346,
-      "listeners": 6283
+      "title": "get away",
+      "rank": 925,
+      "listeners": 4213
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
-   "cosigns": []
+   "cosigns": [
+    {
+     "from": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
+     "date": "2026-11-13",
+     "types": [
+      "collab"
+     ],
+     "title": "Misfits!",
+     "url": "https://musicbrainz.org/recording/d9df3967-50cd-4f1f-83fa-3163242e86ab",
+     "name": "Offset",
+     "listeners": 1572646
+    }
+   ]
   },
   {
    "mbid": "bb7959ac-84cc-45c4-8138-d80ee5f2bd9a",
    "name": "Lucy Bedroque",
-   "listeners": 432215,
+   "listeners": 433893,
    "firstRelease": "2020-11-07",
    "route": "breaking out",
    "tier": 1,
    "genre": "hip-hop",
-   "heat": 50.7,
-   "weekly": 21902,
-   "growthPct": 0.68,
-   "growthGain": 2899,
+   "heat": 50.3,
+   "weekly": 21818,
+   "growthPct": 0.67,
+   "growthGain": 2878,
+   "signals": {
+    "chart": 0.5,
+    "cosign": 0,
+    "heat": 1
+   },
+   "score": 4.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "How To Pretend",
+      "rank": 289,
+      "listeners": 6482
+     },
+     {
+      "title": "2010 Justin Bieber",
+      "rank": 518,
+      "listeners": 5321
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "e10ddbc5-dcae-4bbb-8a32-4c9a7228bfab",
+   "name": "Che",
+   "listeners": 518246,
+   "firstRelease": null,
+   "route": "debut unknown",
+   "tier": 1,
+   "genre": "rock",
+   "heat": 39.3,
+   "weekly": 20348,
+   "growthPct": null,
+   "growthGain": null,
    "signals": {
     "chart": 0.49,
     "cosign": 0,
@@ -745,34 +707,34 @@
     "apple": [],
     "lastfm": [
      {
-      "title": "How To Pretend",
-      "rank": 296,
-      "listeners": 6581
+      "title": "I'M SO GEEKED",
+      "rank": 294,
+      "listeners": 6465
      },
      {
-      "title": "2010 Justin Bieber",
-      "rank": 573,
-      "listeners": 5231
+      "title": "Og Ginobili",
+      "rank": 897,
+      "listeners": 4268
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "3f1ed758-50e4-401f-8dc6-e0066e546e7c",
    "name": "Frost Children",
-   "listeners": 406292,
+   "listeners": 408037,
    "firstRelease": "2019-12-25",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
-   "heat": 33,
-   "weekly": 13409,
-   "growthPct": 0.6,
-   "growthGain": 2414,
+   "heat": 33.3,
+   "weekly": 13592,
+   "growthPct": 0.72,
+   "growthGain": 2897,
    "signals": {
-    "chart": 0.35,
+    "chart": 0.36,
     "cosign": 0.17,
     "heat": 1
    },
@@ -782,16 +744,16 @@
     "lastfm": [
      {
       "title": "Satellites",
-      "rank": 697,
-      "listeners": 4830
+      "rank": 670,
+      "listeners": 4825
      },
      {
       "title": "Creep",
-      "rank": 896,
-      "listeners": 4388
+      "rank": 864,
+      "listeners": 4342
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -804,26 +766,26 @@
      "title": "Is There Really No Happiness? (Frost Children remix)",
      "url": "https://musicbrainz.org/recording/78fc4fdd-7343-4070-a9db-262193f5f42b",
      "name": "Porter Robinson",
-     "listeners": 1413155
+     "listeners": 1415043
     }
    ]
   },
   {
    "mbid": "0e55d4b1-6a3e-4565-accb-e1da78e83ff3",
    "name": "F3miii",
-   "listeners": 629160,
+   "listeners": 631301,
    "firstRelease": "2025-12-26",
    "route": "new",
    "tier": 1,
    "genre": "electronic",
-   "heat": 14.7,
-   "weekly": 9227,
-   "growthPct": 0.68,
-   "growthGain": 4260,
+   "heat": 14.2,
+   "weekly": 8970,
+   "growthPct": 0.63,
+   "growthGain": 3932,
    "signals": {
-    "chart": 0.58,
+    "chart": 0.57,
     "cosign": 0,
-    "heat": 0.49
+    "heat": 0.47
    },
    "score": 3.7,
    "charts": {
@@ -831,30 +793,61 @@
     "lastfm": [
      {
       "title": "NOBLE",
-      "rank": 172,
-      "listeners": 7697
+      "rank": 181,
+      "listeners": 7399
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb",
+   "name": "Cameron Winter",
+   "listeners": 457212,
+   "firstRelease": "2024-10-22",
+   "route": "new",
+   "tier": 1,
+   "genre": "indie",
+   "heat": 28.3,
+   "weekly": 12944,
+   "growthPct": 0.58,
+   "growthGain": 2648,
+   "signals": {
+    "chart": 0.42,
+    "cosign": 0,
+    "heat": 0.94
+   },
+   "score": 3.7,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Love Takes Miles",
+      "rank": 406,
+      "listeners": 5810
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
    "name": "Yeat",
-   "listeners": 1809392,
+   "listeners": 1811667,
    "firstRelease": "2018-04-10",
    "route": "breaking out",
    "tier": 1,
    "genre": "hip-hop",
-   "heat": 16.2,
-   "weekly": 29307,
-   "growthPct": 0.24,
-   "growthGain": 4296,
+   "heat": 15.6,
+   "weekly": 28313,
+   "growthPct": 0.23,
+   "growthGain": 4143,
    "signals": {
-    "chart": 0.47,
-    "cosign": 0.15,
-    "heat": 0.54
+    "chart": 0.46,
+    "cosign": 0.14,
+    "heat": 0.52
    },
    "score": 3.7,
    "charts": {
@@ -862,11 +855,11 @@
     "lastfm": [
      {
       "title": "COMË N GO",
-      "rank": 676,
-      "listeners": 4902
+      "rank": 755,
+      "listeners": 4585
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -878,7 +871,7 @@
      "title": "Eaters",
      "url": "https://musicbrainz.org/recording/8f9099c1-0951-4cc3-94d5-18fa90f23066",
      "name": "Travis Scott",
-     "listeners": 3536173
+     "listeners": 3541706
     },
     {
      "from": "7e5a2a59-6d9f-4a17-b7c2-e1eedb7bd222",
@@ -889,7 +882,7 @@
      "title": "Face the Flamë",
      "url": "https://musicbrainz.org/recording/569b4d90-f40b-4089-a3a3-fb6acf0a1e44",
      "name": "Grimes",
-     "listeners": 2814079
+     "listeners": 2816517
     },
     {
      "from": "a0723a3c-4135-438e-85c5-012712144ede",
@@ -901,38 +894,38 @@
      "title": "Griddlë",
      "url": "https://musicbrainz.org/recording/6508d4ac-bb29-4821-84ae-afe32641cb0b",
      "name": "Don Toliver",
-     "listeners": 2755458
+     "listeners": 2759603
     }
    ]
   },
   {
    "mbid": "38ed4923-005f-4ba0-baf7-749269dfea29",
    "name": "Dexter and The Moonrocks",
-   "listeners": 397307,
+   "listeners": 398773,
    "firstRelease": "2021-08-16",
    "route": "breaking out",
    "tier": 1,
    "genre": "indie",
-   "heat": 16.6,
-   "weekly": 6587,
-   "growthPct": 0.61,
-   "growthGain": 2421,
+   "heat": 16.1,
+   "weekly": 6440,
+   "growthPct": 0.63,
+   "growthGain": 2503,
    "signals": {
-    "chart": 0.22,
+    "chart": 0.21,
     "cosign": 0.5,
-    "heat": 0.55
+    "heat": 0.54
    },
-   "score": 3.7,
+   "score": 3.6,
    "charts": {
     "apple": [],
     "lastfm": [
      {
       "title": "Freakin’ Out",
-      "rank": 684,
-      "listeners": 4878
+      "rank": 698,
+      "listeners": 4734
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -944,55 +937,24 @@
      "title": "Kings of Leon",
      "url": "https://www.ticketmaster.com/kings-of-leon-clarkston-michigan-05-23-2027/event/08006565C8654EA3",
      "name": "Kings of Leon",
-     "listeners": 5272738
+     "listeners": 5274278
     }
    ]
   },
   {
-   "mbid": "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb",
-   "name": "Cameron Winter",
-   "listeners": 455592,
-   "firstRelease": "2024-10-22",
-   "route": "new",
-   "tier": 1,
-   "genre": "indie",
-   "heat": 28,
-   "weekly": 12773,
-   "growthPct": 0.47,
-   "growthGain": 2142,
-   "signals": {
-    "chart": 0.41,
-    "cosign": 0,
-    "heat": 0.93
-   },
-   "score": 3.6,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Love Takes Miles",
-      "rank": 412,
-      "listeners": 5881
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
    "mbid": "9d027d72-790e-40ec-bbb7-61aa613457de",
    "name": "TOMORROW X TOGETHER",
-   "listeners": 1319783,
+   "listeners": 1321747,
    "firstRelease": "2019-03-04",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
    "heat": 11.3,
-   "weekly": 14923,
+   "weekly": 14918,
    "growthPct": null,
    "growthGain": null,
    "signals": {
-    "chart": 0.57,
+    "chart": 0.58,
     "cosign": 0,
     "heat": 0.38
    },
@@ -1002,119 +964,57 @@
     "lastfm": [
      {
       "title": "Angel Bite",
-      "rank": 187,
-      "listeners": 7560
+      "rank": 177,
+      "listeners": 7420
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "8dfe067c-ae90-472e-80f2-fcee9be4e158",
-   "name": "XG",
-   "listeners": 937188,
-   "firstRelease": "2022-03-18",
-   "route": "new",
+   "mbid": "1018344f-abc8-4c62-b4fd-37a30fd2dc6f",
+   "name": "Matt Martians",
+   "listeners": 437532,
+   "firstRelease": "2017-01-20",
+   "route": "breaking out",
    "tier": 1,
-   "genre": "pop",
-   "heat": 13.3,
-   "weekly": 12505,
-   "growthPct": 0.49,
-   "growthGain": 4581,
+   "genre": "rnb",
+   "heat": 16.7,
+   "weekly": 7294,
+   "growthPct": 0.5,
+   "growthGain": 2196,
    "signals": {
-    "chart": 0.55,
+    "chart": 0.49,
     "cosign": 0,
-    "heat": 0.44
-   },
-   "score": 3.5,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "DEPENDS",
-      "rank": 211,
-      "listeners": 7263
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "33243fef-ce1a-4ba7-a81e-ec72e4c5029a",
-   "name": "Snow Strippers",
-   "listeners": 1060397,
-   "firstRelease": "2021-12-31",
-   "route": "new",
-   "tier": 1,
-   "genre": "electronic",
-   "heat": 15.1,
-   "weekly": 16054,
-   "growthPct": 0.34,
-   "growthGain": 3564,
-   "signals": {
-    "chart": 0.5,
-    "cosign": 0,
-    "heat": 0.5
+    "heat": 0.56
    },
    "score": 3.4,
    "charts": {
     "apple": [],
     "lastfm": [
      {
-      "title": "Under Your Spell",
-      "rank": 280,
-      "listeners": 6712
+      "title": "An Eater",
+      "rank": 300,
+      "listeners": 6418
      }
     ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "b1fb0426-e853-4cdd-b0c3-46764a452114",
-   "name": "Nova Charisma",
-   "listeners": 116822,
-   "firstRelease": "2019-08-22",
-   "route": "little-known",
-   "tier": 1,
-   "genre": "rock",
-   "heat": 68.5,
-   "weekly": 8007,
-   "growthPct": 4.56,
-   "growthGain": 5100,
-   "signals": {
-    "chart": 0.35,
-    "cosign": 0,
-    "heat": 1
-   },
-   "score": 3.4,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Stolen From Each Other",
-      "rank": 495,
-      "listeners": 5588
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "b51c672b-85e0-48fe-8648-470a2422229f",
    "name": "aespa",
-   "listeners": 1486302,
+   "listeners": 1488286,
    "firstRelease": "2020-11-17",
    "route": "breaking out",
    "tier": 1,
    "genre": "pop",
-   "heat": 12.2,
-   "weekly": 18181,
-   "growthPct": 0.21,
-   "growthGain": 3159,
+   "heat": 12.4,
+   "weekly": 18466,
+   "growthPct": 0.22,
+   "growthGain": 3330,
    "signals": {
     "chart": 0.52,
     "cosign": 0,
@@ -1126,47 +1026,176 @@
     "lastfm": [
      {
       "title": "KISS N TELL",
-      "rank": 256,
-      "listeners": 6887
+      "rank": 264,
+      "listeners": 6681
      },
      {
       "title": "Lemonade",
-      "rank": 476,
-      "listeners": 5664
+      "rank": 487,
+      "listeners": 5428
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
-   "name": "Remi Wolf",
-   "listeners": 1052486,
-   "firstRelease": "2019-11-14",
-   "route": "breaking out",
+   "mbid": "16a8a6cc-57d9-4a13-9fb9-c87e359c5abe",
+   "name": "Geese",
+   "listeners": 645496,
+   "firstRelease": null,
+   "route": "debut unknown",
    "tier": 1,
    "genre": "indie",
-   "heat": 12.2,
-   "weekly": 12863,
-   "growthPct": 0.27,
-   "growthGain": 2810,
+   "heat": 21.7,
+   "weekly": 14004,
+   "growthPct": 0.38,
+   "growthGain": 2423,
    "signals": {
-    "chart": 0.34,
-    "cosign": 0.27,
-    "heat": 0.41
+    "chart": 0.42,
+    "cosign": 0,
+    "heat": 0.72
    },
    "score": 3.3,
    "charts": {
     "apple": [],
     "lastfm": [
      {
-      "title": "Bottle",
-      "rank": 662,
-      "listeners": 4938
+      "title": "Au Pays du Cocaine",
+      "rank": 401,
+      "listeners": 5836
+     },
+     {
+      "title": "Cobra",
+      "rank": 995,
+      "listeners": 4068
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "b1fb0426-e853-4cdd-b0c3-46764a452114",
+   "name": "Nova Charisma",
+   "listeners": 119017,
+   "firstRelease": "2019-08-22",
+   "route": "little-known",
+   "tier": 1,
+   "genre": "rock",
+   "heat": 65.4,
+   "weekly": 7789,
+   "growthPct": 3.81,
+   "growthGain": 4373,
+   "signals": {
+    "chart": 0.32,
+    "cosign": 0,
+    "heat": 1
+   },
+   "score": 3.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Stolen From Each Other",
+      "rank": 538,
+      "listeners": 5270
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "a7fd3cbf-15cc-4a8a-b59f-587b5784feb2",
+   "name": "Dazey and the Scouts",
+   "listeners": 733068,
+   "firstRelease": "2017-02-14",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "rock",
+   "heat": 12.3,
+   "weekly": 9030,
+   "growthPct": 0.29,
+   "growthGain": 2148,
+   "signals": {
+    "chart": 0.51,
+    "cosign": 0,
+    "heat": 0.41
+   },
+   "score": 3.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Wet",
+      "rank": 278,
+      "listeners": 6579
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "33243fef-ce1a-4ba7-a81e-ec72e4c5029a",
+   "name": "Snow Strippers",
+   "listeners": 1062365,
+   "firstRelease": "2021-12-31",
+   "route": "new",
+   "tier": 1,
+   "genre": "electronic",
+   "heat": 14.8,
+   "weekly": 15772,
+   "growthPct": 0.33,
+   "growthGain": 3475,
+   "signals": {
+    "chart": 0.48,
+    "cosign": 0,
+    "heat": 0.49
+   },
+   "score": 3.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Under Your Spell",
+      "rank": 318,
+      "listeners": 6291
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
+   "name": "Remi Wolf",
+   "listeners": 1054224,
+   "firstRelease": "2019-11-14",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "indie",
+   "heat": 11.9,
+   "weekly": 12498,
+   "growthPct": 0.29,
+   "growthGain": 3000,
+   "signals": {
+    "chart": 0.34,
+    "cosign": 0.27,
+    "heat": 0.4
+   },
+   "score": 3.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Bottle",
+      "rank": 785,
+      "listeners": 4509
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -1178,7 +1207,7 @@
      "title": "Moon So High",
      "url": "https://musicbrainz.org/recording/16bdac72-3650-4b49-a49a-cd178b1268bf",
      "name": "John Mayer",
-     "listeners": 3828973
+     "listeners": 3830052
     },
     {
      "from": "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12",
@@ -1189,119 +1218,57 @@
      "title": "Noah Kahan: The Last Of The Bugs World Tour",
      "url": "https://www.ticketmaster.com/noah-kahan-the-last-of-the-columbus-ohio-06-05-2027/event/0500655CFC19DBA0",
      "name": "Noah Kahan",
-     "listeners": 1752222
+     "listeners": 1755190
     }
    ]
   },
   {
-   "mbid": "a7fd3cbf-15cc-4a8a-b59f-587b5784feb2",
-   "name": "Dazey and the Scouts",
-   "listeners": 731912,
-   "firstRelease": "2017-02-14",
-   "route": "breaking out",
+   "mbid": "8dfe067c-ae90-472e-80f2-fcee9be4e158",
+   "name": "XG",
+   "listeners": 938831,
+   "firstRelease": "2022-03-18",
+   "route": "new",
    "tier": 1,
-   "genre": "rock",
-   "heat": 12.5,
-   "weekly": 9183,
-   "growthPct": 0.31,
-   "growthGain": 2249,
+   "genre": "pop",
+   "heat": 12.4,
+   "weekly": 11653,
+   "growthPct": 0.35,
+   "growthGain": 3284,
    "signals": {
-    "chart": 0.5,
+    "chart": 0.48,
     "cosign": 0,
-    "heat": 0.42
+    "heat": 0.41
    },
-   "score": 3.2,
+   "score": 3.1,
    "charts": {
     "apple": [],
     "lastfm": [
      {
-      "title": "Wet",
-      "rank": 281,
-      "listeners": 6697
+      "title": "DEPENDS",
+      "rank": 309,
+      "listeners": 6334
      }
     ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "1018344f-abc8-4c62-b4fd-37a30fd2dc6f",
-   "name": "Matt Martians",
-   "listeners": 436189,
-   "firstRelease": "2017-01-20",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "rnb",
-   "heat": 16.4,
-   "weekly": 7172,
-   "growthPct": 0.46,
-   "growthGain": 2014,
-   "signals": {
-    "chart": 0.47,
-    "cosign": 0,
-    "heat": 0.55
-   },
-   "score": 3.2,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "An Eater",
-      "rank": 334,
-      "listeners": 6353
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "16a8a6cc-57d9-4a13-9fb9-c87e359c5abe",
-   "name": "Geese",
-   "listeners": 644094,
-   "firstRelease": null,
-   "route": "debut unknown",
-   "tier": 1,
-   "genre": "indie",
-   "heat": 22,
-   "weekly": 14169,
-   "growthPct": 0.34,
-   "growthGain": 2192,
-   "signals": {
-    "chart": 0.4,
-    "cosign": 0,
-    "heat": 0.73
-   },
-   "score": 3.2,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Au Pays du Cocaine",
-      "rank": 432,
-      "listeners": 5822
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "9cfabb8c-24a3-498d-b383-bb5324cfe30f",
    "name": "Sidney Gish",
-   "listeners": 636817,
+   "listeners": 638400,
    "firstRelease": "2016-01-09",
    "route": "breaking out",
    "tier": 1,
    "genre": "indie",
-   "heat": 12.8,
-   "weekly": 8146,
-   "growthPct": 0.5,
-   "growthGain": 3190,
+   "heat": 12.5,
+   "weekly": 7950,
+   "growthPct": 0.46,
+   "growthGain": 2908,
    "signals": {
     "chart": 0.48,
     "cosign": 0,
-    "heat": 0.43
+    "heat": 0.42
    },
    "score": 3.1,
    "charts": {
@@ -1309,30 +1276,30 @@
     "lastfm": [
      {
       "title": "Impostor Syndrome",
-      "rank": 309,
-      "listeners": 6517
+      "rank": 311,
+      "listeners": 6329
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "9a6273b2-72fa-47a4-a48b-073d6cbe037d",
    "name": "Rosa Walton",
-   "listeners": 602914,
+   "listeners": 604519,
    "firstRelease": "2023-02-18",
    "route": "new",
    "tier": 1,
    "genre": "indie",
-   "heat": 11,
-   "weekly": 6624,
-   "growthPct": 0.47,
-   "growthGain": 2807,
+   "heat": 10.8,
+   "weekly": 6503,
+   "growthPct": 0.46,
+   "growthGain": 2758,
    "signals": {
-    "chart": 0.47,
+    "chart": 0.48,
     "cosign": 0,
-    "heat": 0.37
+    "heat": 0.36
    },
    "score": 3,
    "charts": {
@@ -1340,30 +1307,97 @@
     "lastfm": [
      {
       "title": "I Really Want to Stay at Your House",
-      "rank": 323,
-      "listeners": 6434
+      "rank": 319,
+      "listeners": 6290
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "49204a7a-ed85-407a-828f-6fd46f1d8126",
+   "name": "NewJeans",
+   "listeners": 1971622,
+   "firstRelease": "2022-07-22",
+   "route": "new",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 10.3,
+   "weekly": 20256,
+   "growthPct": 0.21,
+   "growthGain": 4055,
+   "signals": {
+    "chart": 0.48,
+    "cosign": 0,
+    "heat": 0.34
+   },
+   "score": 3,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Ditto",
+      "rank": 320,
+      "listeners": 6281
+     },
+     {
+      "title": "ETA",
+      "rank": 420,
+      "listeners": 5755
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "7e1216c3-4ccc-48c7-9e18-19f089dbf13b",
+   "name": "Buckshot",
+   "listeners": 518306,
+   "firstRelease": "2021-03-19",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "hip-hop",
+   "heat": 14.7,
+   "weekly": 7620,
+   "growthPct": 0.47,
+   "growthGain": 2405,
+   "signals": {
+    "chart": 0.44,
+    "cosign": 0,
+    "heat": 0.49
+   },
+   "score": 3,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "fever",
+      "rank": 369,
+      "listeners": 5981
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "066080a4-84c7-46c6-91d3-dc10d572749b",
    "name": "Hearts2Hearts",
-   "listeners": 578730,
+   "listeners": 580389,
    "firstRelease": "2025-02-24",
    "route": "new",
    "tier": 1,
    "genre": "pop",
-   "heat": 18.5,
-   "weekly": 10734,
-   "growthPct": 0.53,
-   "growthGain": 3027,
+   "heat": 18,
+   "weekly": 10443,
+   "growthPct": 0.51,
+   "growthGain": 2950,
    "signals": {
     "chart": 0.39,
     "cosign": 0,
-    "heat": 0.62
+    "heat": 0.6
    },
    "score": 3,
    "charts": {
@@ -1371,97 +1405,30 @@
     "lastfm": [
      {
       "title": "RUDE!",
-      "rank": 440,
-      "listeners": 5784
+      "rank": 439,
+      "listeners": 5665
      }
     ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "49204a7a-ed85-407a-828f-6fd46f1d8126",
-   "name": "NewJeans",
-   "listeners": 1969324,
-   "firstRelease": "2022-07-22",
-   "route": "new",
-   "tier": 1,
-   "genre": "pop",
-   "heat": 10.4,
-   "weekly": 20464,
-   "growthPct": 0.21,
-   "growthGain": 4041,
-   "signals": {
-    "chart": 0.47,
-    "cosign": 0,
-    "heat": 0.35
-   },
-   "score": 2.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Ditto",
-      "rank": 328,
-      "listeners": 6385
-     },
-     {
-      "title": "Supernatural",
-      "rank": 523,
-      "listeners": 5451
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "7e1216c3-4ccc-48c7-9e18-19f089dbf13b",
-   "name": "Buckshot",
-   "listeners": 516874,
-   "firstRelease": "2021-03-19",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "hip-hop",
-   "heat": 14.7,
-   "weekly": 7597,
-   "growthPct": 0.42,
-   "growthGain": 2143,
-   "signals": {
-    "chart": 0.42,
-    "cosign": 0,
-    "heat": 0.49
-   },
-   "score": 2.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "fever",
-      "rank": 397,
-      "listeners": 5966
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "677e31f1-4035-463c-8ca4-41175440c919",
    "name": "Ethel Cain",
-   "listeners": 1388825,
+   "listeners": 1390589,
    "firstRelease": "2019-04-24",
    "route": "breaking out",
    "tier": 1,
    "genre": "indie",
-   "heat": 14.7,
-   "weekly": 20444,
-   "growthPct": 0.24,
-   "growthGain": 3380,
+   "heat": 14.4,
+   "weekly": 20071,
+   "growthPct": 0.23,
+   "growthGain": 3182,
    "signals": {
     "chart": 0.43,
     "cosign": 0,
-    "heat": 0.49
+    "heat": 0.48
    },
    "score": 2.9,
    "charts": {
@@ -1469,66 +1436,35 @@
     "lastfm": [
      {
       "title": "American Teenager",
-      "rank": 510,
-      "listeners": 5505
+      "rank": 520,
+      "listeners": 5318
      },
      {
       "title": "Crush",
-      "rank": 511,
-      "listeners": 5501
+      "rank": 589,
+      "listeners": 5109
      }
     ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
-   "name": "Magdalena Bay",
-   "listeners": 1577131,
-   "firstRelease": "2016-06-01",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "pop",
-   "heat": 13.3,
-   "weekly": 20954,
-   "growthPct": 0.21,
-   "growthGain": 3353,
-   "signals": {
-    "chart": 0.43,
-    "cosign": 0,
-    "heat": 0.44
-   },
-   "score": 2.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Image",
-      "rank": 540,
-      "listeners": 5393
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "9f81247f-7f57-42f3-a8ba-75bef554e591",
    "name": "Big Thief",
-   "listeners": 1787748,
+   "listeners": 1789771,
    "firstRelease": "2016-02-15",
    "route": "breaking out",
    "tier": 1,
    "genre": "indie",
-   "heat": 12.5,
-   "weekly": 22297,
+   "heat": 12.4,
+   "weekly": 22144,
    "growthPct": 0.2,
-   "growthGain": 3595,
+   "growthGain": 3560,
    "signals": {
     "chart": 0.44,
     "cosign": 0,
-    "heat": 0.42
+    "heat": 0.41
    },
    "score": 2.9,
    "charts": {
@@ -1536,35 +1472,66 @@
     "lastfm": [
      {
       "title": "Velvet Ring - 2023 Remaster",
-      "rank": 551,
-      "listeners": 5332
+      "rank": 522,
+      "listeners": 5309
      },
      {
-      "title": "Vampire Empire",
-      "rank": 567,
-      "listeners": 5254
+      "title": "Simulation Swarm",
+      "rank": 524,
+      "listeners": 5305
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+   "name": "Magdalena Bay",
+   "listeners": 1578971,
+   "firstRelease": "2016-06-01",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 13,
+   "weekly": 20530,
+   "growthPct": 0.21,
+   "growthGain": 3322,
+   "signals": {
+    "chart": 0.43,
+    "cosign": 0,
+    "heat": 0.43
+   },
+   "score": 2.9,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Image",
+      "rank": 579,
+      "listeners": 5140
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "987d3d86-0d7a-4292-ae96-a8d59e456436",
    "name": "Destroy Lonely",
-   "listeners": 981113,
+   "listeners": 982311,
    "firstRelease": "2017-10-19",
    "route": "breaking out",
    "tier": 1,
    "genre": "hip-hop",
-   "heat": 16.7,
-   "weekly": 16412,
+   "heat": 16.6,
+   "weekly": 16261,
    "growthPct": 0.21,
-   "growthGain": 2031,
+   "growthGain": 2051,
    "signals": {
     "chart": 0.39,
     "cosign": 0,
-    "heat": 0.56
+    "heat": 0.55
    },
    "score": 2.9,
    "charts": {
@@ -1572,26 +1539,57 @@
     "lastfm": [
      {
       "title": "NOSTYLIST",
-      "rank": 914,
-      "listeners": 4338
+      "rank": 822,
+      "listeners": 4423
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "b1dd1370-cdb8-4aae-9aaf-9147df315cc2",
+   "name": "CORTIS",
+   "listeners": 669066,
+   "firstRelease": null,
+   "route": "debut unknown",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 14.8,
+   "weekly": 9910,
+   "growthPct": 0.54,
+   "growthGain": 3598,
+   "signals": {
+    "chart": 0.4,
+    "cosign": 0,
+    "heat": 0.49
+   },
+   "score": 2.8,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "REDRED",
+      "rank": 425,
+      "listeners": 5723
+     }
+    ],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "ee0b11de-0c8a-4267-9886-198f4579e1db",
    "name": "Lizzy McAlpine",
-   "listeners": 1564412,
+   "listeners": 1566775,
    "firstRelease": "2018-02-09",
    "route": "breaking out",
    "tier": 1,
    "genre": "indie",
-   "heat": 11.4,
-   "weekly": 17807,
-   "growthPct": 0.25,
-   "growthGain": 3967,
+   "heat": 11.3,
+   "weekly": 17700,
+   "growthPct": 0.26,
+   "growthGain": 4046,
    "signals": {
     "chart": 0.41,
     "cosign": 0,
@@ -1603,52 +1601,83 @@
     "lastfm": [
      {
       "title": "Pushing It Down and Praying",
-      "rank": 427,
-      "listeners": 5833
-     },
-     {
-      "title": "spring into summer",
-      "rank": 887,
-      "listeners": 4403
+      "rank": 421,
+      "listeners": 5737
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
-   "name": "KATSEYE",
-   "listeners": 1779741,
-   "firstRelease": "2024-06-28",
-   "route": "new",
+   "mbid": "7137722f-14e1-4084-9baa-37e20251ca47",
+   "name": "Hot Freaks",
+   "listeners": 546376,
+   "firstRelease": null,
+   "route": "debut unknown",
    "tier": 1,
-   "genre": "pop",
-   "heat": 10.3,
-   "weekly": 18383,
-   "growthPct": 0.24,
-   "growthGain": 4292,
+   "genre": "indie",
+   "heat": 18.7,
+   "weekly": 10231,
+   "growthPct": 0.6,
+   "growthGain": 3267,
    "signals": {
-    "chart": 0.41,
-    "cosign": 0.01,
-    "heat": 0.34
+    "chart": 0.32,
+    "cosign": 0,
+    "heat": 0.62
    },
    "score": 2.7,
    "charts": {
     "apple": [],
     "lastfm": [
      {
+      "title": "Getting over you",
+      "rank": 539,
+      "listeners": 5269
+     },
+     {
+      "title": "Puppy Princess",
+      "rank": 868,
+      "listeners": 4330
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
+   "name": "KATSEYE",
+   "listeners": 1782342,
+   "firstRelease": "2024-06-28",
+   "route": "new",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 10,
+   "weekly": 17910,
+   "growthPct": 0.25,
+   "growthGain": 4416,
+   "signals": {
+    "chart": 0.41,
+    "cosign": 0.01,
+    "heat": 0.33
+   },
+   "score": 2.6,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
       "title": "PINKY UP",
-      "rank": 428,
-      "listeners": 5830
+      "rank": 451,
+      "listeners": 5587
      },
      {
       "title": "Hootie Frutti",
-      "rank": 535,
-      "listeners": 5404
+      "rank": 546,
+      "listeners": 5244
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -1660,119 +1689,26 @@
      "title": "ICONIC BY MISTAKE",
      "url": "https://musicbrainz.org/recording/c566af8a-731f-48b3-bec7-044a10ae48a8",
      "name": "LE SSERAFIM",
-     "listeners": 1879050
+     "listeners": 1881366
     }
    ]
   },
   {
-   "mbid": "fdda77a2-1c94-4d0c-ad87-6d7e74a0c091",
-   "name": "Luvcat",
-   "listeners": 419848,
-   "firstRelease": "2024-05-31",
-   "route": "new",
-   "tier": 1,
-   "genre": "indie",
-   "heat": 15.5,
-   "weekly": 6509,
-   "growthPct": 0.94,
-   "growthGain": 3926,
-   "signals": {
-    "chart": 0.37,
-    "cosign": 0,
-    "heat": 0.52
-   },
-   "score": 2.7,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "He's My Man",
-      "rank": 472,
-      "listeners": 5675
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "44923a7d-f59e-46f2-8bc7-9f49b7ed0a00",
-   "name": "Yung Lean",
-   "listeners": 1434044,
-   "firstRelease": "2016-01-18",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "hip-hop",
-   "heat": 12,
-   "weekly": 17193,
-   "growthPct": null,
-   "growthGain": null,
-   "signals": {
-    "chart": 0.4,
-    "cosign": 0,
-    "heat": 0.4
-   },
-   "score": 2.7,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "That's It (feat. Future & Metro Boomin)",
-      "rank": 682,
-      "listeners": 4880
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "b1dd1370-cdb8-4aae-9aaf-9147df315cc2",
-   "name": "CORTIS",
-   "listeners": 666924,
-   "firstRelease": null,
-   "route": "debut unknown",
-   "tier": 1,
-   "genre": "pop",
-   "heat": 14.7,
-   "weekly": 9820,
-   "growthPct": 0.5,
-   "growthGain": 3292,
-   "signals": {
-    "chart": 0.36,
-    "cosign": 0,
-    "heat": 0.49
-   },
-   "score": 2.6,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "REDRED",
-      "rank": 492,
-      "listeners": 5598
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
    "mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
    "name": "Fontaines D.C.",
-   "listeners": 1334098,
+   "listeners": 1336787,
    "firstRelease": "2018-08-20",
    "route": "breaking out",
    "tier": 1,
    "genre": "rock",
-   "heat": 11.1,
-   "weekly": 14808,
-   "growthPct": 0.37,
-   "growthGain": 4869,
+   "heat": 10.4,
+   "weekly": 13938,
+   "growthPct": 0.36,
+   "growthGain": 4752,
    "signals": {
-    "chart": 0.37,
+    "chart": 0.36,
     "cosign": 0.05,
-    "heat": 0.37
+    "heat": 0.35
    },
    "score": 2.6,
    "charts": {
@@ -1780,11 +1716,11 @@
     "lastfm": [
      {
       "title": "I Love You",
-      "rank": 580,
-      "listeners": 5210
+      "rank": 592,
+      "listeners": 5090
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -1796,26 +1732,88 @@
      "title": "Where Is Gone?",
      "url": "https://musicbrainz.org/recording/ea0ae00e-53f1-4f62-a61e-07a7da977f02",
      "name": "ROSALÍA",
-     "listeners": 1966258
+     "listeners": 1967750
     }
    ]
   },
   {
+   "mbid": "fdda77a2-1c94-4d0c-ad87-6d7e74a0c091",
+   "name": "Luvcat",
+   "listeners": 421520,
+   "firstRelease": "2024-05-31",
+   "route": "new",
+   "tier": 1,
+   "genre": "indie",
+   "heat": 14.5,
+   "weekly": 6103,
+   "growthPct": 0.75,
+   "growthGain": 3129,
+   "signals": {
+    "chart": 0.33,
+    "cosign": 0,
+    "heat": 0.48
+   },
+   "score": 2.5,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "He's My Man",
+      "rank": 529,
+      "listeners": 5287
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "745c5b92-325f-451d-bd52-e6b95229c776",
+   "name": "Yena",
+   "listeners": 609201,
+   "firstRelease": "2022-01-17",
+   "route": "new",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 12.6,
+   "weekly": 7654,
+   "growthPct": 0.49,
+   "growthGain": 3000,
+   "signals": {
+    "chart": 0.34,
+    "cosign": 0,
+    "heat": 0.42
+   },
+   "score": 2.4,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Catch Catch",
+      "rank": 512,
+      "listeners": 5335
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
    "mbid": "3d253cbd-fb66-4752-a8d1-f9b0db75bcea",
    "name": "EsDeeKid",
-   "listeners": 1127541,
+   "listeners": 1129809,
    "firstRelease": "2024-06-15",
    "route": "new",
    "tier": 1,
    "genre": "hip-hop",
-   "heat": 12,
-   "weekly": 13511,
-   "growthPct": 0.33,
-   "growthGain": 3708,
+   "heat": 11.6,
+   "weekly": 13141,
+   "growthPct": 0.35,
+   "growthGain": 3916,
    "signals": {
     "chart": 0.35,
     "cosign": 0,
-    "heat": 0.4
+    "heat": 0.39
    },
    "score": 2.4,
    "charts": {
@@ -1823,249 +1821,199 @@
     "lastfm": [
      {
       "title": "4 Raws",
-      "rank": 694,
+      "rank": 662,
       "listeners": 4836
      }
     ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "7137722f-14e1-4084-9baa-37e20251ca47",
-   "name": "Hot Freaks",
-   "listeners": 544514,
-   "firstRelease": null,
-   "route": "debut unknown",
-   "tier": 1,
-   "genre": "indie",
-   "heat": 18.3,
-   "weekly": 9985,
-   "growthPct": 0.58,
-   "growthGain": 3120,
-   "signals": {
-    "chart": 0.28,
-    "cosign": 0,
-    "heat": 0.61
-   },
-   "score": 2.4,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Getting over you",
-      "rank": 704,
-      "listeners": 4818
-     },
-     {
-      "title": "Puppy Princess",
-      "rank": 925,
-      "listeners": 4306
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "02452937-d06b-4e9f-966d-8477bae38ddc",
-   "name": "Susannah Joffe",
-   "listeners": 576604,
-   "firstRelease": "2018-11-30",
-   "route": "breaking out",
-   "tier": 1,
-   "genre": "indie",
-   "heat": 11.8,
-   "weekly": 6792,
-   "growthPct": 0.43,
-   "growthGain": 2478,
-   "signals": {
-    "chart": 0.33,
-    "cosign": 0,
-    "heat": 0.39
-   },
-   "score": 2.3,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Die Your Daughter",
-      "rank": 532,
-      "listeners": 5429
-     }
-    ],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "745c5b92-325f-451d-bd52-e6b95229c776",
-   "name": "Yena",
-   "listeners": 607452,
-   "firstRelease": "2022-01-17",
-   "route": "new",
-   "tier": 1,
-   "genre": "pop",
-   "heat": 12.6,
-   "weekly": 7643,
-   "growthPct": 0.47,
-   "growthGain": 2816,
-   "signals": {
-    "chart": 0.31,
-    "cosign": 0,
-    "heat": 0.42
-   },
-   "score": 2.2,
-   "charts": {
-    "apple": [],
-    "lastfm": [
-     {
-      "title": "Catch Catch",
-      "rank": 564,
-      "listeners": 5275
-     }
-    ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "5b73d3b8-0600-4255-b88f-3aa6039e037d",
    "name": "rusino",
-   "listeners": 226906,
+   "listeners": 228151,
    "firstRelease": "2024-01-08",
    "route": "new",
    "tier": 1,
    "genre": "electronic",
-   "heat": 23.3,
-   "weekly": 5281,
-   "growthPct": 0.94,
-   "growthGain": 2113,
+   "heat": 23,
+   "weekly": 5239,
+   "growthPct": 0.96,
+   "growthGain": 2162,
    "signals": {
-    "chart": 0.18,
+    "chart": 0.2,
     "cosign": 0,
-    "heat": 0.78
+    "heat": 0.77
+   },
+   "score": 2.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "Looping the Rooms",
+      "rank": 722,
+      "listeners": 4665
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "bdbc7927-6ff5-4a64-a2dd-9756323008e1",
+   "name": "KiiiKiii",
+   "listeners": 395617,
+   "firstRelease": "2025-02-24",
+   "route": "new",
+   "tier": 1,
+   "genre": "pop",
+   "heat": 21,
+   "weekly": 8306,
+   "growthPct": 0.56,
+   "growthGain": 2198,
+   "signals": {
+    "chart": 0.22,
+    "cosign": 0,
+    "heat": 0.7
+   },
+   "score": 2.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [
+     {
+      "title": "404 (New Era)",
+      "rank": 986,
+      "listeners": 4089
+     }
+    ],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "02452937-d06b-4e9f-966d-8477bae38ddc",
+   "name": "Susannah Joffe",
+   "listeners": 578111,
+   "firstRelease": "2018-11-30",
+   "route": "breaking out",
+   "tier": 1,
+   "genre": "indie",
+   "heat": 11.5,
+   "weekly": 6672,
+   "growthPct": 0.45,
+   "growthGain": 2608,
+   "signals": {
+    "chart": 0.31,
+    "cosign": 0,
+    "heat": 0.38
    },
    "score": 2.2,
    "charts": {
     "apple": [],
     "lastfm": [
      {
-      "title": "Looping the Rooms",
-      "rank": 743,
-      "listeners": 4698
+      "title": "Die Your Daughter",
+      "rank": 558,
+      "listeners": 5202
      }
     ],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "35214d53-009b-45d9-8a00-6664325b9e2a",
-   "name": "OsamaSon",
-   "listeners": 518155,
-   "firstRelease": "2022-10-05",
-   "route": "new",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": 37.9,
-   "weekly": 19645,
-   "growthPct": 0.36,
-   "growthGain": 1859,
-   "signals": {
-    "chart": 0.42,
-    "cosign": 0,
-    "heat": 1
-   },
-   "score": 3.8,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
-   "name": "Yung Miami",
-   "listeners": 97866,
-   "firstRelease": "2021-10-29",
+   "mbid": "f3cb8059-add2-4bf9-a19e-5664588e30ba",
+   "name": "Belly Gang Kushington",
+   "listeners": 50521,
+   "firstRelease": "2020-06-17",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 1.1,
-   "growthGain": 1061,
+   "growthPct": 1.81,
+   "growthGain": 897,
    "signals": {
     "chart": 0,
     "cosign": 1,
-    "heat": 0.22
+    "heat": 0.36
    },
-   "score": 3.7,
+   "score": 3.9,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
-     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
-     "date": "2026-10-23",
+     "from": "37b2cb82-ef79-4d46-a184-a549450aa231",
+     "date": "2026-11-13",
      "types": [
       "collab"
      ],
-     "title": "Just Might Go",
-     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
-     "name": "Travis Scott",
-     "listeners": 3536173
+     "title": "WTF GOIN",
+     "url": "https://musicbrainz.org/recording/0b4545ae-d17a-4be7-8f17-3489f1c0655c",
+     "name": "21 Savage",
+     "listeners": 2435878
+    },
+    {
+     "from": "e34e41f2-f480-45d3-8190-a3ce5ab34fab",
+     "date": "2026-11-13",
+     "types": [
+      "collab"
+     ],
+     "title": "Bonnet",
+     "url": "https://musicbrainz.org/recording/a39f8525-b06b-49cd-bcc5-4230f1363667",
+     "name": "Wale",
+     "listeners": 2380402
     },
     {
      "from": "9167f739-da47-4495-9d63-9c13b40114ac",
-     "date": "2026-10-23",
+     "date": "2026-11-13",
      "types": [
       "collab"
      ],
-     "title": "Ride for You",
-     "url": "https://musicbrainz.org/recording/069d8250-6bfe-4c11-b5cb-deb03fa85015",
+     "title": "Bonnet",
+     "url": "https://musicbrainz.org/recording/a39f8525-b06b-49cd-bcc5-4230f1363667",
      "name": "Summer Walker",
-     "listeners": 1829108
+     "listeners": 1830497
     },
     {
-     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-     "date": "2026-10-23",
+     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
+     "date": "2026-10-30",
      "types": [
       "collab"
      ],
-     "title": "Old Time Sake",
-     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
-     "name": "Bryson Tiller",
-     "listeners": 1825615
+     "title": "LITE",
+     "url": "https://musicbrainz.org/recording/4ed31e39-a52b-4f0d-9234-3b6af68aac6b",
+     "name": "BigXthaPlug",
+     "listeners": 1050398
     }
    ]
   },
   {
    "mbid": "1753124e-e4be-4dba-9741-5e50e4dc351f",
    "name": "Tezzus",
-   "listeners": 96772,
+   "listeners": 97833,
    "firstRelease": "2024-09-05",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
-   "heat": 88.1,
-   "weekly": 8530,
-   "growthPct": 1.63,
-   "growthGain": 1554,
+   "heat": 88,
+   "weekly": 8612,
+   "growthPct": 1.8,
+   "growthGain": 1733,
    "signals": {
     "chart": 0.23,
     "cosign": 0.25,
     "heat": 1
    },
-   "score": 3.6,
+   "score": 3.7,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2077,69 +2025,32 @@
      "title": "Da Fuck",
      "url": "https://musicbrainz.org/recording/17b4fbf5-eda8-4a4a-8ccf-8eea5ed7e06d",
      "name": "Young Thug",
-     "listeners": 1998660
-    }
-   ]
-  },
-  {
-   "mbid": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
-   "name": "Emma Ogier",
-   "listeners": 30613,
-   "firstRelease": "2023-06-30",
-   "route": "new",
-   "tier": 2,
-   "genre": "indie",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 4.47,
-   "growthGain": 1310,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.6,
-    "heat": 0.89
-   },
-   "score": 3.5,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
-     "date": "2027-02-23",
-     "types": [
-      "upcoming"
-     ],
-     "title": "Remi Wolf: The Mud Tour",
-     "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-washington-district-of-columbia-02-23-2027/event/15006547A9CD67C5",
-     "name": "Remi Wolf",
-     "listeners": 1052486
+     "listeners": 2001873
     }
    ]
   },
   {
    "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
    "name": "Rylo Rodriguez",
-   "listeners": 120573,
+   "listeners": 120819,
    "firstRelease": "2019-04-19",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.3,
-   "growthGain": 355,
+   "growthPct": 0.37,
+   "growthGain": 443,
    "signals": {
     "chart": 0,
     "cosign": 1,
-    "heat": 0.06
+    "heat": 0.07
    },
-   "score": 3.4,
+   "score": 3.5,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2151,7 +2062,7 @@
      "title": "All My Partnas",
      "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
      "name": "Young Thug",
-     "listeners": 1998660
+     "listeners": 2001873
     },
     {
      "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
@@ -2160,10 +2071,10 @@
       "collab",
       "feature"
      ],
-     "title": "In Your Head",
-     "url": "https://musicbrainz.org/recording/7a696574-1032-4379-83f0-10cd59352790",
+     "title": "All My Partnas",
+     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
      "name": "Lil Baby",
-     "listeners": 1735033
+     "listeners": 1736874
     },
     {
      "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
@@ -2175,7 +2086,7 @@
      "title": "American Dream",
      "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
      "name": "Kodak Black",
-     "listeners": 1968953
+     "listeners": 1972994
     },
     {
      "from": "9ccaca30-60aa-4890-ae6c-ab55225ee274",
@@ -2184,26 +2095,26 @@
       "collab"
      ],
      "title": "No Stars in Maybachs",
-     "url": "https://musicbrainz.org/recording/d0e1bb91-8317-496d-a6c7-6277f6e12a26",
+     "url": "https://musicbrainz.org/recording/b7f6928e-f008-44ed-a333-f8dcb1b7a5f5",
      "name": "LUCKI",
-     "listeners": 1251204
+     "listeners": 1252580
     }
    ]
   },
   {
    "mbid": "ce6a32ee-197d-4a59-9dad-37eb21b45c30",
    "name": "bleood",
-   "listeners": 163331,
+   "listeners": 164511,
    "firstRelease": "2022-02-16",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
-   "heat": 75.6,
-   "weekly": 12355,
-   "growthPct": 1.29,
-   "growthGain": 2073,
+   "heat": 73.8,
+   "weekly": 12147,
+   "growthPct": 1.31,
+   "growthGain": 2132,
    "signals": {
-    "chart": 0.33,
+    "chart": 0.34,
     "cosign": 0,
     "heat": 1
    },
@@ -2211,22 +2122,107 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
+   "mbid": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
+   "name": "Emma Ogier",
+   "listeners": 31173,
+   "firstRelease": "2023-06-30",
+   "route": "new",
+   "tier": 2,
+   "genre": "indie",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 3.88,
+   "growthGain": 1165,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.59,
+    "heat": 0.78
+   },
+   "score": 3.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": [
+    {
+     "from": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
+     "date": "2027-02-23",
+     "types": [
+      "upcoming"
+     ],
+     "title": "Remi Wolf: The Mud Tour",
+     "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-washington-district-of-columbia-02-23-2027/event/15006547A9CD67C5",
+     "name": "Remi Wolf",
+     "listeners": 1054224
+    }
+   ]
+  },
+  {
+   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
+   "name": "Yung Miami",
+   "listeners": 98411,
+   "firstRelease": "2021-10-29",
+   "route": "little-known",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 1.01,
+   "growthGain": 985,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.87,
+    "heat": 0.2
+   },
+   "score": 3.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": [
+    {
+     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Just Might Go",
+     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
+     "name": "Travis Scott",
+     "listeners": 3541706
+    },
+    {
+     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Old Time Sake",
+     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
+     "name": "Bryson Tiller",
+     "listeners": 1827839
+    }
+   ]
+  },
+  {
    "mbid": "d39c86e9-900e-4dc5-93a4-939082c71a45",
    "name": "Lil Crix",
-   "listeners": 17180,
+   "listeners": 17939,
    "firstRelease": "2020-12-15",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 7.96,
-   "growthGain": 1266,
+   "growthPct": 8.33,
+   "growthGain": 1379,
    "signals": {
     "chart": 0,
     "cosign": 0.46,
@@ -2236,7 +2232,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2249,24 +2245,24 @@
      "title": "American Dream",
      "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
      "name": "Kodak Black",
-     "listeners": 1968953
+     "listeners": 1972994
     }
    ]
   },
   {
    "mbid": "ec63abed-419c-45c8-a189-fb8e1b44f926",
    "name": "Nine Vicious",
-   "listeners": 252411,
+   "listeners": 253269,
    "firstRelease": "2024-07-15",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
-   "heat": 39.1,
-   "weekly": 9861,
-   "growthPct": 0.5,
-   "growthGain": 1253,
+   "heat": 40.1,
+   "weekly": 10149,
+   "growthPct": 0.56,
+   "growthGain": 1411,
    "signals": {
-    "chart": 0.28,
+    "chart": 0.29,
     "cosign": 0,
     "heat": 1
    },
@@ -2274,15 +2270,65 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "6ce817bd-600d-494d-bd53-2a5f770cf0c6",
-   "name": "Mez",
-   "listeners": 85963,
-   "firstRelease": "2011-02",
+   "mbid": "eb3c021d-e056-42d6-8fad-064205a90527",
+   "name": "femtanyl",
+   "listeners": 401941,
+   "firstRelease": "2023-05-28",
+   "route": "new",
+   "tier": 2,
+   "genre": "electronic",
+   "heat": 25.3,
+   "weekly": 10188,
+   "growthPct": 0.36,
+   "growthGain": 1434,
+   "signals": {
+    "chart": 0.29,
+    "cosign": 0,
+    "heat": 0.84
+   },
+   "score": 2.9,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "4de1756c-e988-4f9f-87bf-bae46f56fefe",
+   "name": "bassvictim",
+   "listeners": 368208,
+   "firstRelease": "2023-09-28",
+   "route": "new",
+   "tier": 2,
+   "genre": "electronic",
+   "heat": 24.6,
+   "weekly": 9041,
+   "growthPct": 0.51,
+   "growthGain": 1861,
+   "signals": {
+    "chart": 0.25,
+    "cosign": 0,
+    "heat": 0.82
+   },
+   "score": 2.6,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "f46e60e0-0e31-4a94-8c38-bcf49edf41e9",
+   "name": "Yung Hood",
+   "listeners": 10386,
+   "firstRelease": "2021-05-14",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
@@ -2292,112 +2338,62 @@
    "growthGain": null,
    "signals": {
     "chart": 0,
-    "cosign": 0.92,
+    "cosign": 0.79,
     "heat": 0
    },
-   "score": 3.1,
+   "score": 2.6,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
-     "from": "875203e1-8e58-4b86-8dcb-7190faf411c5",
-     "date": "2026-11-20",
+     "from": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+     "date": "2026-03-20",
      "types": [
       "collab"
      ],
-     "title": "Hell Nah",
-     "url": "https://musicbrainz.org/recording/d14814a3-876c-47c1-a393-fd5ab6fb4d19",
-     "name": "J. Cole",
-     "listeners": 4021424
+     "title": "6IXER PARTY",
+     "url": "https://musicbrainz.org/recording/687b3855-11e1-40c1-a3dc-15c564301f8e",
+     "name": "Snoop Dogg",
+     "listeners": 4559861
     },
     {
-     "from": "d02dd67e-f655-4600-bc47-f789f59e7367",
-     "date": "2026-11-20",
+     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
+     "date": "2026-03-20",
      "types": [
       "collab"
      ],
-     "title": "Hell Nah",
-     "url": "https://musicbrainz.org/recording/d14814a3-876c-47c1-a393-fd5ab6fb4d19",
-     "name": "Anderson .Paak",
-     "listeners": 1192973
+     "title": "6IXER PARTY",
+     "url": "https://musicbrainz.org/recording/687b3855-11e1-40c1-a3dc-15c564301f8e",
+     "name": "BigXthaPlug",
+     "listeners": 1050398
     }
    ]
   },
   {
-   "mbid": "eb3c021d-e056-42d6-8fad-064205a90527",
-   "name": "femtanyl",
-   "listeners": 401119,
-   "firstRelease": "2023-05-28",
-   "route": "new",
-   "tier": 2,
-   "genre": "electronic",
-   "heat": 26,
-   "weekly": 10414,
-   "growthPct": 0.34,
-   "growthGain": 1378,
-   "signals": {
-    "chart": 0.3,
-    "cosign": 0,
-    "heat": 0.87
-   },
-   "score": 2.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
-   "mbid": "4de1756c-e988-4f9f-87bf-bae46f56fefe",
-   "name": "bassvictim",
-   "listeners": 367172,
-   "firstRelease": "2023-09-28",
-   "route": "new",
-   "tier": 2,
-   "genre": "electronic",
-   "heat": 26,
-   "weekly": 9556,
-   "growthPct": 0.56,
-   "growthGain": 2027,
-   "signals": {
-    "chart": 0.27,
-    "cosign": 0,
-    "heat": 0.87
-   },
-   "score": 2.8,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
-  },
-  {
    "mbid": "903b7139-8174-48b2-b6ce-6b00ca325907",
    "name": "PFG",
-   "listeners": 11433,
+   "listeners": 11522,
    "firstRelease": "2020-07-03",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 2.18,
-   "growthGain": 244,
+   "growthPct": 1.6,
+   "growthGain": 182,
    "signals": {
     "chart": 0,
-    "cosign": 0.62,
-    "heat": 0.44
+    "cosign": 0.61,
+    "heat": 0.32
    },
-   "score": 2.8,
+   "score": 2.6,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2409,84 +2405,22 @@
      "title": "Mighty Mouse",
      "url": "https://musicbrainz.org/recording/14b9a74c-4884-4bce-86fe-0fd0e4f7acae",
      "name": "J. Cole",
-     "listeners": 4021424
+     "listeners": 4024313
     }
    ]
-  },
-  {
-   "mbid": "ad1aaeab-67a6-4bbf-8676-9450e95ff234",
-   "name": "亜蘭知子",
-   "listeners": 8106,
-   "firstRelease": "1981",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "pop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.17,
-   "growthGain": 14,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.81,
-    "heat": 0.03
-   },
-   "score": 2.7,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
-     "date": "2026-09-11",
-     "types": [
-      "feature"
-     ],
-     "title": "Out of Time",
-     "url": "https://musicbrainz.org/recording/f5b5408c-5434-49c3-b89c-38c8063e56c8",
-     "name": "The Weeknd",
-     "listeners": 5616303
-    }
-   ]
-  },
-  {
-   "mbid": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
-   "name": "Fcukers",
-   "listeners": 446689,
-   "firstRelease": "2023-03-31",
-   "route": "new",
-   "tier": 2,
-   "genre": "electronic",
-   "heat": 21.5,
-   "weekly": 9596,
-   "growthPct": 2.31,
-   "growthGain": 10067,
-   "signals": {
-    "chart": 0.27,
-    "cosign": 0,
-    "heat": 0.72
-   },
-   "score": 2.6,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
   },
   {
    "mbid": "c1456889-98fb-4be6-9580-88dc6667fed2",
    "name": "smokedope2016",
-   "listeners": 354919,
+   "listeners": 355626,
    "firstRelease": "2022-04-01",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
-   "heat": 23.6,
-   "weekly": 8375,
-   "growthPct": 0.32,
-   "growthGain": 1129,
+   "heat": 23.7,
+   "weekly": 8412,
+   "growthPct": 0.34,
+   "growthGain": 1192,
    "signals": {
     "chart": 0.22,
     "cosign": 0,
@@ -2496,74 +2430,98 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "8339c0c3-7a04-4b19-8ca3-b149e0d09222",
-   "name": "Yves",
-   "listeners": 520876,
-   "firstRelease": "2023-10-10",
+   "mbid": "5197e374-8429-4369-87a6-be8cdfdd49c4",
+   "name": "MurdaGang PB",
+   "listeners": 15161,
+   "firstRelease": "2022-11-27",
    "route": "new",
    "tier": 2,
-   "genre": "pop",
-   "heat": 18.1,
-   "weekly": 9437,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
    "growthPct": null,
    "growthGain": null,
    "signals": {
-    "chart": 0.27,
-    "cosign": 0,
-    "heat": 0.6
+    "chart": 0,
+    "cosign": 0.73,
+    "heat": 0
    },
-   "score": 2.3,
+   "score": 2.4,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
-   "cosigns": []
+   "cosigns": [
+    {
+     "from": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+     "date": "2026-03-20",
+     "types": [
+      "collab"
+     ],
+     "title": "6IXER PARTY",
+     "url": "https://musicbrainz.org/recording/687b3855-11e1-40c1-a3dc-15c564301f8e",
+     "name": "Snoop Dogg",
+     "listeners": 4559861
+    },
+    {
+     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
+     "date": "2026-03-20",
+     "types": [
+      "collab",
+      "feature"
+     ],
+     "title": "6IXER PARTY",
+     "url": "https://musicbrainz.org/recording/687b3855-11e1-40c1-a3dc-15c564301f8e",
+     "name": "BigXthaPlug",
+     "listeners": 1050398
+    }
+   ]
   },
   {
-   "mbid": "bdbc7927-6ff5-4a64-a2dd-9756323008e1",
-   "name": "KiiiKiii",
-   "listeners": 394347,
-   "firstRelease": "2025-02-24",
+   "mbid": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
+   "name": "Fcukers",
+   "listeners": 449900,
+   "firstRelease": "2023-03-31",
    "route": "new",
    "tier": 2,
-   "genre": "pop",
-   "heat": 21.6,
-   "weekly": 8506,
-   "growthPct": 0.58,
-   "growthGain": 2268,
+   "genre": "electronic",
+   "heat": 19.6,
+   "weekly": 8805,
+   "growthPct": 1.59,
+   "growthGain": 7047,
    "signals": {
-    "chart": 0.23,
+    "chart": 0.24,
     "cosign": 0,
-    "heat": 0.72
+    "heat": 0.65
    },
    "score": 2.3,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "72f75074-0607-4a5b-bf9a-0b861e9c8681",
    "name": "venturing",
-   "listeners": 189243,
+   "listeners": 189811,
    "firstRelease": "2022",
    "route": "new",
    "tier": 2,
    "genre": "indie",
-   "heat": 35.2,
-   "weekly": 6657,
-   "growthPct": 0.57,
-   "growthGain": 1067,
+   "heat": 35.3,
+   "weekly": 6706,
+   "growthPct": 0.54,
+   "growthGain": 1014,
    "signals": {
-    "chart": 0.12,
+    "chart": 0.13,
     "cosign": 0,
     "heat": 1
    },
@@ -2571,32 +2529,106 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "06490edd-a77b-421f-987d-8ec856b452f5",
+   "name": "Ro$ama",
+   "listeners": 64100,
+   "firstRelease": "2022-05-20",
+   "route": "new",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": null,
+   "growthGain": null,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.69,
+    "heat": 0
+   },
+   "score": 2.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": [
+    {
+     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
+     "date": "2026-10-30",
+     "types": [
+      "collab",
+      "feature"
+     ],
+     "title": "DA FUCC",
+     "url": "https://musicbrainz.org/recording/f422fadc-07eb-4fdd-8cc4-bbe42b42a27d",
+     "name": "BigXthaPlug",
+     "listeners": 1050398
+    },
+    {
+     "from": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+     "date": "2026-03-20",
+     "types": [
+      "collab"
+     ],
+     "title": "6IXER PARTY",
+     "url": "https://musicbrainz.org/recording/687b3855-11e1-40c1-a3dc-15c564301f8e",
+     "name": "Snoop Dogg",
+     "listeners": 4559861
+    }
+   ]
+  },
+  {
+   "mbid": "2f18a4c9-1d22-48f7-aba2-fc755c38a514",
+   "name": "Lelo",
+   "listeners": 377162,
+   "firstRelease": "2024-02-23",
+   "route": "new",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": 21.2,
+   "weekly": 7978,
+   "growthPct": 0.39,
+   "growthGain": 1455,
+   "signals": {
+    "chart": 0.2,
+    "cosign": 0,
+    "heat": 0.71
+   },
+   "score": 2.2,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
    "mbid": "73b41db5-bc46-4c95-b189-9e7c532014ec",
    "name": "Iconic Savvy",
-   "listeners": 7382,
+   "listeners": 7392,
    "firstRelease": null,
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.42,
-   "growthGain": 31,
+   "growthPct": 0.35,
+   "growthGain": 26,
    "signals": {
     "chart": 0,
-    "cosign": 0.62,
-    "heat": 0.08
+    "cosign": 0.61,
+    "heat": 0.07
    },
    "score": 2.2,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2608,14 +2640,14 @@
      "title": "True Bestie",
      "url": "https://musicbrainz.org/recording/bea4044a-57e8-44bd-a013-4e2410dfb777",
      "name": "Drake",
-     "listeners": 6989912
+     "listeners": 6994186
     }
    ]
   },
   {
    "mbid": "2a45e2cd-cde7-4276-a013-209bd3312c4f",
    "name": "Trevor Alan Gomes",
-   "listeners": 13455,
+   "listeners": 13482,
    "firstRelease": "2016-12-09",
    "route": "little-known",
    "tier": 2,
@@ -2626,14 +2658,14 @@
    "growthGain": 46,
    "signals": {
     "chart": 0,
-    "cosign": 0.63,
+    "cosign": 0.62,
     "heat": 0.07
    },
    "score": 2.2,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2645,32 +2677,32 @@
      "title": "The Third Sanctuary",
      "url": "https://musicbrainz.org/recording/b0c8a921-ee26-4bcb-a5f8-98d3fc8480a2",
      "name": "Toby Fox",
-     "listeners": 1330284
+     "listeners": 1331961
     }
    ]
   },
   {
    "mbid": "547e23af-e455-41dd-baae-a3b58e065d0c",
    "name": "Damien Dempsey",
-   "listeners": 57851,
+   "listeners": 57889,
    "firstRelease": "1997-02-07",
    "route": "little-known",
    "tier": 2,
    "genre": "rock",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.19,
-   "growthGain": 110,
+   "growthPct": 0.13,
+   "growthGain": 75,
    "signals": {
     "chart": 0,
-    "cosign": 0.64,
-    "heat": 0.04
+    "cosign": 0.63,
+    "heat": 0.03
    },
    "score": 2.2,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2682,57 +2714,119 @@
      "title": "Fontaines D.C.",
      "url": "https://www.ticketmaster.ie/fontaines-dc-co-meath-26-06-2027/event/1800651F79582237",
      "name": "Fontaines D.C.",
-     "listeners": 1334098
+     "listeners": 1336787
     }
    ]
   },
   {
-   "mbid": "2f18a4c9-1d22-48f7-aba2-fc755c38a514",
-   "name": "Lelo",
-   "listeners": 376270,
-   "firstRelease": "2024-02-23",
+   "mbid": "8339c0c3-7a04-4b19-8ca3-b149e0d09222",
+   "name": "Yves",
+   "listeners": 522051,
+   "firstRelease": "2023-10-10",
    "route": "new",
    "tier": 2,
-   "genre": "hip-hop",
-   "heat": 20.9,
-   "weekly": 7869,
-   "growthPct": 0.35,
-   "growthGain": 1306,
+   "genre": "pop",
+   "heat": 16.4,
+   "weekly": 8582,
+   "growthPct": null,
+   "growthGain": null,
    "signals": {
-    "chart": 0.19,
+    "chart": 0.23,
     "cosign": 0,
-    "heat": 0.7
+    "heat": 0.55
    },
    "score": 2.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
+   "mbid": "6712b63e-5562-4039-a2ed-ba4b08dea8b9",
+   "name": "Holidays in United States",
+   "listeners": 38671,
+   "firstRelease": "2024-05-31",
+   "route": "new",
+   "tier": 2,
+   "genre": "rock",
+   "heat": 157.6,
+   "weekly": 6093,
+   "growthPct": null,
+   "growthGain": null,
+   "signals": {
+    "chart": 0.08,
+    "cosign": 0,
+    "heat": 1
+   },
+   "score": 2.1,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": []
+  },
+  {
+   "mbid": "0c1c3edc-384a-4774-ad13-1aa767fcf68a",
+   "name": "Montana 700",
+   "listeners": 20024,
+   "firstRelease": "2024-08-23",
+   "route": "new",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": null,
+   "growthGain": null,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.62,
+    "heat": 0
+   },
+   "score": 2.1,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-24"
+   },
+   "cosigns": [
+    {
+     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+     "date": "2026-11-13",
+     "types": [
+      "collab"
+     ],
+     "title": "Call My Phone",
+     "url": "https://musicbrainz.org/recording/11f7f698-c193-473e-8194-1a3f8ce88246",
+     "name": "Lil Baby",
+     "listeners": 1736874
+    }
+   ]
+  },
+  {
    "mbid": "4fbc993f-c578-49e5-ab2a-62869ce85bf6",
    "name": "James Tonic",
-   "listeners": 15388,
+   "listeners": 15476,
    "firstRelease": "2020-10-15",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.96,
-   "growthGain": 146,
+   "growthPct": 1.08,
+   "growthGain": 165,
    "signals": {
     "chart": 0,
-    "cosign": 0.53,
-    "heat": 0.19
+    "cosign": 0.52,
+    "heat": 0.22
    },
    "score": 2.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2741,97 +2835,35 @@
      "types": [
       "collab"
      ],
-     "title": "How It Goes [Censored]",
-     "url": "https://musicbrainz.org/recording/01a32577-dc43-49a1-b6ca-ab886c34934f",
+     "title": "How It Goes",
+     "url": "https://musicbrainz.org/recording/b0abe84b-f432-4da6-b906-7b5dda22ed36",
      "name": "Kodak Black",
-     "listeners": 1968953
+     "listeners": 1972994
     }
    ]
-  },
-  {
-   "mbid": "5df8f26f-6566-4206-9162-d66e00eeecbe",
-   "name": "DJ Bandz",
-   "listeners": 5114,
-   "firstRelease": "2026-06-26",
-   "route": "new",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": null,
-   "growthGain": null,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.61,
-    "heat": 0
-   },
-   "score": 2,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-06-26",
-     "types": [
-      "collab"
-     ],
-     "title": "Dark Days",
-     "url": "https://musicbrainz.org/recording/7f707f84-76cd-481c-b578-81a35dc99346",
-     "name": "Kodak Black",
-     "listeners": 1968953
-    }
-   ]
-  },
-  {
-   "mbid": "6712b63e-5562-4039-a2ed-ba4b08dea8b9",
-   "name": "Holidays in United States",
-   "listeners": 36217,
-   "firstRelease": "2024-05-31",
-   "route": "new",
-   "tier": 2,
-   "genre": "rock",
-   "heat": 157.3,
-   "weekly": 5696,
-   "growthPct": null,
-   "growthGain": null,
-   "signals": {
-    "chart": 0.05,
-    "cosign": 0,
-    "heat": 1
-   },
-   "score": 1.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": []
   },
   {
    "mbid": "0d85678f-1c8c-4820-a7a7-34819d95efda",
    "name": "Control Freak",
-   "listeners": 27869,
+   "listeners": 27928,
    "firstRelease": "2019-03-22",
    "route": "little-known",
    "tier": 2,
    "genre": "electronic",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.25,
-   "growthGain": 70,
+   "growthPct": 0.32,
+   "growthGain": 90,
    "signals": {
     "chart": 0,
-    "cosign": 0.55,
-    "heat": 0.05
+    "cosign": 0.54,
+    "heat": 0.06
    },
    "score": 1.9,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2843,32 +2875,32 @@
      "title": "Cheerleader (Control Freak remix)",
      "url": "https://musicbrainz.org/recording/2958bc47-edfb-4258-895f-c35dbd75de59",
      "name": "Porter Robinson",
-     "listeners": 1413155
+     "listeners": 1415043
     }
    ]
   },
   {
    "mbid": "b38999fd-502c-49be-a85e-1b090827aa00",
    "name": "AYO SK3TCH",
-   "listeners": 9936,
+   "listeners": 9938,
    "firstRelease": "2026-08-07",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.03,
-   "growthGain": 3,
+   "growthPct": 0.05,
+   "growthGain": 5,
    "signals": {
     "chart": 0,
-    "cosign": 0.56,
+    "cosign": 0.55,
     "heat": 0.01
    },
    "score": 1.9,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2880,62 +2912,14 @@
      "title": "Uh Uh Pt. 2",
      "url": "https://musicbrainz.org/recording/96587606-9c2f-43b6-9417-fab6d0863d7b",
      "name": "Ski Mask The Slump God",
-     "listeners": 1354640
-    }
-   ]
-  },
-  {
-   "mbid": "cb9c2a2b-96c2-44d7-bd31-04ef87572b57",
-   "name": "Fridayy",
-   "listeners": 131741,
-   "firstRelease": "2022-10-21",
-   "route": "new",
-   "tier": 2,
-   "genre": "pop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.16,
-   "growthGain": 211,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.55,
-    "heat": 0.03
-   },
-   "score": 1.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-20"
-   },
-   "cosigns": [
-    {
-     "from": "d25f6294-686a-4569-b1b9-fe64bfef2519",
-     "date": "2026-10-30",
-     "types": [
-      "collab"
-     ],
-     "title": "HEAL ME",
-     "url": "https://musicbrainz.org/recording/3ddd7f5f-05a4-48bf-9e55-394a9d4a58d8",
-     "name": "BigXthaPlug",
-     "listeners": 1049234
-    },
-    {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-06-12",
-     "types": [
-      "collab"
-     ],
-     "title": "Better or Worse",
-     "url": "https://musicbrainz.org/recording/a20e5678-5cbe-48f8-8ac8-366bbce8b2ec",
-     "name": "Kodak Black",
-     "listeners": 1968953
+     "listeners": 1355426
     }
    ]
   },
   {
    "mbid": "cea9a5c5-d1ac-4b6f-aa46-b31c370894b3",
    "name": "Bebe Stockwell",
-   "listeners": 54584,
+   "listeners": 54810,
    "firstRelease": "2022-07-15",
    "route": "new",
    "tier": 2,
@@ -2953,7 +2937,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
@@ -2965,20 +2949,20 @@
      "title": "Alex Warren - Finding (More) Family On The Road",
      "url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-oklahoma-city-oklahoma-04-05-2027/event/0C00656B99576487",
      "name": "Alex Warren",
-     "listeners": 1107726
+     "listeners": 1109130
     }
    ]
   },
   {
    "mbid": "2d623e82-73e2-4179-9c44-e963980f2d58",
    "name": "NMIXX",
-   "listeners": 836652,
+   "listeners": 837520,
    "firstRelease": "2022-02-04",
    "route": "new",
    "tier": 2,
    "genre": "pop",
-   "heat": 10.3,
-   "weekly": 8577,
+   "heat": 10.2,
+   "weekly": 8550,
    "growthPct": null,
    "growthGain": null,
    "signals": {
@@ -2990,44 +2974,44 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": []
   },
   {
-   "mbid": "6bdd879f-170f-4620-ada0-8dea2558cab7",
-   "name": "Ayetian",
-   "listeners": 14458,
-   "firstRelease": "2025-02-14",
-   "route": "new",
+   "mbid": "dc18416b-6bc5-4535-9aae-c4f4060a5296",
+   "name": "Nitepunk",
+   "listeners": 50803,
+   "firstRelease": "2017-04-05",
+   "route": "little-known",
    "tier": 2,
    "genre": "electronic",
    "heat": null,
    "weekly": null,
-   "growthPct": null,
-   "growthGain": null,
+   "growthPct": 0.18,
+   "growthGain": 93,
    "signals": {
     "chart": 0,
-    "cosign": 0.52,
-    "heat": 0
+    "cosign": 0.46,
+    "heat": 0.04
    },
-   "score": 1.7,
+   "score": 1.6,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-20"
+    "since": "2026-11-24"
    },
    "cosigns": [
     {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-07-10",
+     "from": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f",
+     "date": "2026-11-06",
      "types": [
       "collab"
      ],
-     "title": "Zzz Out",
-     "url": "https://musicbrainz.org/recording/76167e6f-aefb-4093-a9bf-0e79e3c30f12",
-     "name": "Kodak Black",
-     "listeners": 1968953
+     "title": "Cheerleader (Nitepunk remix)",
+     "url": "https://musicbrainz.org/recording/c51e2d97-99e8-46e1-b406-33fde7304544",
+     "name": "Porter Robinson",
+     "listeners": 1415043
     }
    ]
   }
