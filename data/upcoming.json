@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:09:13.709Z",
+  "generatedAt": "2026-12-02T07:19:36.097Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -74,6 +74,13 @@
       "name": "Ashe",
       "id": "ashe"
     },
+    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
+      "name": "Mariah Carey",
+      "id": "mariah-carey"
+    },
+    "dfa715ac-b536-44df-af43-570d3ea3edec": {
+      "name": "Sugababes"
+    },
     "51e90731-08c0-4f60-89b6-5b78e5844de8": {
       "name": "Zach Bryan",
       "id": "zach-bryan"
@@ -83,13 +90,6 @@
     },
     "61a04f15-0929-4bb6-bd4e-dabdf8e19f68": {
       "name": "Ryan Bingham"
-    },
-    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
-      "name": "Mariah Carey",
-      "id": "mariah-carey"
-    },
-    "dfa715ac-b536-44df-af43-570d3ea3edec": {
-      "name": "Sugababes"
     },
     "a0723a3c-4135-438e-85c5-012712144ede": {
       "name": "Don Toliver",
@@ -123,19 +123,6 @@
     "279ae894-037e-4058-a21a-e44dc8a8ca7d": {
       "name": "Samia"
     },
-    "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74": {
-      "name": "Sleeping With Sirens",
-      "id": "sleeping-with-sirens"
-    },
-    "2b1e0708-7317-4b09-b6a2-6dc6cb9c0479": {
-      "name": "Arm's Length"
-    },
-    "e2e9df76-a950-4b8b-b3d1-981624470657": {
-      "name": "State Champs"
-    },
-    "cd584ea0-0fc5-412b-8598-0244c4025af6": {
-      "name": "Boston Manor"
-    },
     "4ccfc097-7034-4aa7-97c3-b5d4ed52865a": {
       "name": "Claire Rosinkranz"
     },
@@ -149,33 +136,6 @@
     },
     "c834075f-eecf-4c27-8276-d54fc2c0ed86": {
       "name": "Eem Triplin"
-    },
-    "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
-      "name": "Fontaines D.C.",
-      "id": "fontaines-d-c"
-    },
-    "b4b5b5a7-feff-47d0-9458-83d0d135a692": {
-      "name": "Hayley Williams"
-    },
-    "547e23af-e455-41dd-baae-a3b58e065d0c": {
-      "name": "Damien Dempsey",
-      "id": "damien-dempsey"
-    },
-    "3cdb40fe-a63e-4bb9-b40d-17cda5f50979": {
-      "name": "Little Simz"
-    },
-    "9df0c0ec-619e-447d-a155-23e19d9c84ce": {
-      "name": "Viagra Boys"
-    },
-    "7e01053e-e701-4e55-8a29-b8cfdcdee205": {
-      "name": "Iceage"
-    },
-    "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
-      "name": "Bryson Tiller",
-      "id": "bryson-tiller"
-    },
-    "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
-      "name": "Majid Jordan"
     },
     "7eb1ce54-a355-41f9-8d68-e018b096d427": {
       "name": "Harry Styles",
@@ -202,19 +162,12 @@
     "7c7f9c94-dee8-4903-892b-6cf44652e2de": {
       "name": "Tears for Fears"
     },
-    "5df62a88-cac9-490a-b62c-c7c88f4020f4": {
-      "name": "Doja Cat"
+    "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
+      "name": "Bryson Tiller",
+      "id": "bryson-tiller"
     },
-    "355cc194-b8db-4af2-8678-c7ad54213f4b": {
-      "name": "Latto",
-      "id": "latto"
-    },
-    "945d3b69-27cd-45fa-b491-52553a63dead": {
-      "name": "Joyce Manor"
-    },
-    "3cdf1327-39eb-4ffe-9ce3-20599ac6a468": {
-      "name": "Tigers Jaw",
-      "id": "tigers-jaw"
+    "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
+      "name": "Majid Jordan"
     },
     "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
       "name": "The Jacksons",
@@ -261,6 +214,26 @@
     "40c857d5-6ab0-41f4-aa1d-7614a79a0686": {
       "name": "Post Animal"
     },
+    "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
+      "name": "Fontaines D.C.",
+      "id": "fontaines-d-c"
+    },
+    "b4b5b5a7-feff-47d0-9458-83d0d135a692": {
+      "name": "Hayley Williams"
+    },
+    "547e23af-e455-41dd-baae-a3b58e065d0c": {
+      "name": "Damien Dempsey",
+      "id": "damien-dempsey"
+    },
+    "3cdb40fe-a63e-4bb9-b40d-17cda5f50979": {
+      "name": "Little Simz"
+    },
+    "9df0c0ec-619e-447d-a155-23e19d9c84ce": {
+      "name": "Viagra Boys"
+    },
+    "7e01053e-e701-4e55-8a29-b8cfdcdee205": {
+      "name": "Iceage"
+    },
     "609a2ea3-f446-4e31-8eef-9f7591afb55a": {
       "name": "Alex Warren",
       "id": "alex-warren"
@@ -277,54 +250,6 @@
     }
   },
   "cosigns": [
-    {
-      "from": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
-      "to": "c834075f-eecf-4c27-8276-d54fc2c0ed86",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 7,
-      "first": "2026-12-01",
-      "last": "2026-12-11",
-      "next": {
-        "tour": "10 Years of 6LACK Tour",
-        "date": "2026-12-01",
-        "city": "Boston",
-        "url": "https://www.ticketmaster.com/10-years-of-6lack-tour-boston-massachusetts-12-01-2026/event/010064B6A2D3D9EC"
-      }
-    },
-    {
-      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 8,
-      "first": "2026-12-01",
-      "last": "2027-01-27",
-      "next": {
-        "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-01",
-        "city": "Dublin",
-        "url": "https://www.ticketmaster.ie/bryson-tiller-presents-the-neo-trapsoul-dublin-01-12-2026/event/180064B5D994DD36"
-      }
-    },
-    {
-      "from": "5df62a88-cac9-490a-b62c-c7c88f4020f4",
-      "to": "355cc194-b8db-4af2-8678-c7ad54213f4b",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2026-12-01",
-      "last": "2026-12-01",
-      "next": {
-        "tour": "Doja Cat - Tour Ma Vie World Tour",
-        "date": "2026-12-01",
-        "city": "New York",
-        "url": "https://www.ticketmaster.com/doja-cat-tour-ma-vie-world-new-york-new-york-12-01-2026/event/3B00633A23FD3029"
-      }
-    },
     {
       "from": "d89de379-665d-425c-b2e9-41b95d1edb36",
       "to": "2e8ca124-e38a-4dab-93dd-c9f3d415902b",
@@ -390,6 +315,38 @@
       }
     },
     {
+      "from": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
+      "to": "c834075f-eecf-4c27-8276-d54fc2c0ed86",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 6,
+      "first": "2026-12-03",
+      "last": "2026-12-11",
+      "next": {
+        "tour": "10 Years of 6LACK Tour",
+        "date": "2026-12-03",
+        "city": "Chicago",
+        "url": "https://www.ticketmaster.com/10-years-of-6lack-tour-chicago-illinois-12-03-2026/event/040064B54A087CA9"
+      }
+    },
+    {
+      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 7,
+      "first": "2026-12-03",
+      "last": "2027-01-27",
+      "next": {
+        "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
+        "date": "2026-12-03",
+        "city": "Manchester",
+        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-manchester-03-12-2026/event/370064BC9B471DFB"
+      }
+    },
+    {
       "from": "a0723a3c-4135-438e-85c5-012712144ede",
       "to": "7013c772-2236-42f3-8590-2e2292d2ca5e",
       "types": [
@@ -435,22 +392,6 @@
         "date": "2027-01-12",
         "city": "Inglewood",
         "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2"
-      }
-    },
-    {
-      "from": "945d3b69-27cd-45fa-b491-52553a63dead",
-      "to": "3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2027-01-23",
-      "last": "2027-01-23",
-      "next": {
-        "tour": "Joyce Manor",
-        "date": "2027-01-23",
-        "city": "Inglewood",
-        "url": "https://www.ticketmaster.com/joyce-manor-inglewood-california-01-23-2027/event/090064F8E444D2E7"
       }
     },
     {
@@ -582,22 +523,6 @@
       }
     },
     {
-      "from": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
-      "to": "2b1e0708-7317-4b09-b6a2-6dc6cb9c0479",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 5,
-      "first": "2027-03-02",
-      "last": "2027-03-07",
-      "next": {
-        "tour": "Sleeping with Sirens - An Ending In Itself Tour",
-        "date": "2027-03-02",
-        "city": "Bristol",
-        "url": "https://www.ticketmaster.co.uk/sleeping-with-sirens-an-ending-in-bristol-02-03-2027/event/350064C206BFE21C"
-      }
-    },
-    {
       "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
       "to": "29507643-0c6b-444b-8511-53cb1c042403",
       "types": [
@@ -691,38 +616,6 @@
         "date": "2027-04-02",
         "city": "Glendale",
         "url": "https://seatgeek.com/harry-styles-tickets/glendale-arizona-state-farm-stadium-2027-04-02-7-45-pm/concert/18570444"
-      }
-    },
-    {
-      "from": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
-      "to": "e2e9df76-a950-4b8b-b3d1-981624470657",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 3,
-      "first": "2027-04-03",
-      "last": "2027-04-08",
-      "next": {
-        "tour": "An Ending in Itself Tour - Sleeping With Sirens (US)",
-        "date": "2027-04-03",
-        "city": "Brisbane",
-        "url": "https://www.ticketmaster.com.au/an-ending-in-itself-tour-sleeping-brisbane-03-04-2027/event/13006539A57A9E14"
-      }
-    },
-    {
-      "from": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
-      "to": "cd584ea0-0fc5-412b-8598-0244c4025af6",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 3,
-      "first": "2027-04-03",
-      "last": "2027-04-08",
-      "next": {
-        "tour": "An Ending in Itself Tour - Sleeping With Sirens (US)",
-        "date": "2027-04-03",
-        "city": "Brisbane",
-        "url": "https://www.ticketmaster.com.au/an-ending-in-itself-tour-sleeping-brisbane-03-04-2027/event/13006539A57A9E14"
       }
     },
     {

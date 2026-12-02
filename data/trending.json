@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T06:43:41.421Z",
- "chartDate": "2026-12-01",
+ "generatedAt": "2026-12-02T06:41:28.324Z",
+ "chartDate": "2026-12-02",
  "rules": {
   "thin": 5,
   "fill": 20,
@@ -8,6 +8,7 @@
   "lastfmWeight": 0.75
  },
  "thinGenres": [
+  "indie",
   "electronic",
   "rock"
  ],
@@ -19,24 +20,20 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 1112,
+    "points": 1134,
     "songs": 11,
-    "albums": 10,
-    "best": 14,
+    "albums": 11,
+    "best": 6,
     "bestAlbum": 6,
     "top": {
-     "kind": "album",
+     "kind": "song",
      "rank": 6,
-     "title": "HABIBTI (FOMO)",
-     "url": "https://music.apple.com/us/album/habibti-fomo/6818209777",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/45/62/bb4562a3-45a2-539c-b557-a18ea060a476/26UMGIM63616.rgb.jpg/100x100bb.jpg"
+     "title": "Janice STFU",
+     "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 100,
-   "lastfm": {
-    "rank": 4,
-    "listeners": 61347
-   }
+   "score": 100
   },
   {
    "name": "Morgan Wallen",
@@ -45,24 +42,20 @@
    "source": "apple",
    "genre": "country",
    "apple": {
-    "points": 607,
+    "points": 641,
     "songs": 10,
     "albums": 3,
-    "best": 6,
-    "bestAlbum": 12,
+    "best": 7,
+    "bestAlbum": 11,
     "top": {
      "kind": "song",
-     "rank": 6,
+     "rank": 7,
      "title": "Last Thing You Need",
      "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg"
     }
    },
-   "score": 99,
-   "lastfm": {
-    "rank": 432,
-    "listeners": 9997
-   }
+   "score": 99
   },
   {
    "name": "Lil Baby",
@@ -71,10 +64,10 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 522,
+    "points": 556,
     "songs": 8,
     "albums": 2,
-    "best": 17,
+    "best": 15,
     "bestAlbum": 3,
     "top": {
      "kind": "album",
@@ -84,11 +77,7 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/20/5c/a8205c2f-43fa-fb84-8fba-ef55db2275fd/26UM1IM31430.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 98,
-   "lastfm": {
-    "rank": 172,
-    "listeners": 18445
-   }
+   "score": 98
   },
   {
    "name": "Future",
@@ -97,24 +86,20 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 422,
+    "points": 449,
     "songs": 6,
     "albums": 2,
-    "best": 25,
-    "bestAlbum": 48,
+    "best": 22,
+    "bestAlbum": 43,
     "top": {
      "kind": "song",
-     "rank": 25,
+     "rank": 22,
      "title": "WAIT FOR U (feat. Drake & Tems)",
      "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/100x100bb.jpg"
     }
    },
-   "score": 97,
-   "lastfm": {
-    "rank": 38,
-    "listeners": 37982
-   }
+   "score": 97
   },
   {
    "name": "Olivia Rodrigo",
@@ -123,10 +108,10 @@
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 372,
-    "songs": 4,
+    "points": 353,
+    "songs": 3,
     "albums": 3,
-    "best": 21,
+    "best": 20,
     "bestAlbum": 5,
     "top": {
      "kind": "album",
@@ -136,11 +121,7 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 96,
-   "lastfm": {
-    "rank": 5,
-    "listeners": 61223
-   }
+   "score": 96
   },
   {
    "name": "Ella Langley",
@@ -149,11 +130,11 @@
    "source": "apple",
    "genre": "country",
    "apple": {
-    "points": 319,
+    "points": 330,
     "songs": 3,
     "albums": 2,
     "best": 4,
-    "bestAlbum": 24,
+    "bestAlbum": 21,
     "top": {
      "kind": "song",
      "rank": 4,
@@ -162,11 +143,29 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg"
     }
    },
-   "score": 95,
-   "lastfm": {
-    "rank": 585,
-    "listeners": 8091
-   }
+   "score": 95
+  },
+  {
+   "name": "SZA",
+   "mbid": "272989c8-5535-492d-a25c-9f58803e027f",
+   "appleId": "605800394",
+   "source": "apple",
+   "genre": "rnb",
+   "apple": {
+    "points": 232,
+    "songs": 3,
+    "albums": 3,
+    "best": 55,
+    "bestAlbum": 42,
+    "top": {
+     "kind": "album",
+     "rank": 42,
+     "title": "Ctrl (Deluxe)",
+     "url": "https://music.apple.com/us/album/ctrl-deluxe/1628387909",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/62/05/0f620515-5166-410e-64ae-5c209e7f6609/196589231000.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 94
   },
   {
    "name": "Noah Kahan",
@@ -175,10 +174,10 @@
    "source": "apple",
    "genre": "indie",
    "apple": {
-    "points": 244,
+    "points": 224,
     "songs": 3,
     "albums": 2,
-    "best": 54,
+    "best": 53,
     "bestAlbum": 8,
     "top": {
      "kind": "album",
@@ -188,89 +187,7 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/aa/69/f9aa6992-40ca-a756-85ca-b27c48f7c720/26UMGIM02802.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 94,
-   "lastfm": {
-    "rank": 124,
-    "listeners": 21806
-   }
-  },
-  {
-   "name": "SZA",
-   "mbid": "272989c8-5535-492d-a25c-9f58803e027f",
-   "appleId": "605800394",
-   "source": "apple",
-   "genre": "rnb",
-   "apple": {
-    "points": 214,
-    "songs": 3,
-    "albums": 3,
-    "best": 55,
-    "bestAlbum": 44,
-    "top": {
-     "kind": "album",
-     "rank": 44,
-     "title": "Ctrl (Deluxe)",
-     "url": "https://music.apple.com/us/album/ctrl-deluxe/1628387909",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/62/05/0f620515-5166-410e-64ae-5c209e7f6609/196589231000.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 93,
-   "lastfm": {
-    "rank": 37,
-    "listeners": 38050
-   }
-  },
-  {
-   "name": "Taylor Swift",
-   "mbid": "20244d07-534f-4eff-b4d4-930878889970",
-   "appleId": "159260351",
-   "source": "apple",
-   "genre": "pop",
-   "apple": {
-    "points": 185,
-    "songs": 1,
-    "albums": 4,
-    "best": 64,
-    "bestAlbum": 20,
-    "top": {
-     "kind": "album",
-     "rank": 20,
-     "title": "The Life of a Showgirl: The Encore",
-     "url": "https://music.apple.com/us/album/the-life-of-a-showgirl-the-encore/6814997249",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 92,
-   "lastfm": {
-    "rank": 32,
-    "listeners": 40263
-   }
-  },
-  {
-   "name": "Michael Bublé",
-   "mbid": "611700cf-27f0-4dc9-ae80-c513a767853e",
-   "appleId": "799597",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 173,
-    "songs": 1,
-    "albums": 1,
-    "best": 16,
-    "bestAlbum": 13,
-    "top": {
-     "kind": "album",
-     "rank": 13,
-     "title": "Christmas (Deluxe 10th Anniversary Edition)",
-     "url": "https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 91,
-   "lastfm": {
-    "rank": 364,
-    "listeners": 11330
-   }
+   "score": 93
   },
   {
    "name": "KAROL G",
@@ -279,11 +196,11 @@
    "source": "apple",
    "genre": "latin",
    "apple": {
-    "points": 170,
+    "points": 169,
     "songs": 1,
     "albums": 1,
     "best": 9,
-    "bestAlbum": 23,
+    "bestAlbum": 24,
     "top": {
      "kind": "song",
      "rank": 9,
@@ -292,63 +209,51 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 90,
-   "lastfm": {
-    "rank": 503,
-    "listeners": 8990
-   }
+   "score": 92
   },
   {
-   "name": "Ariana Grande",
-   "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-   "appleId": "412778295",
+   "name": "Taylor Swift",
+   "mbid": "20244d07-534f-4eff-b4d4-930878889970",
+   "appleId": "159260351",
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 157,
+    "points": 167,
     "songs": 1,
-    "albums": 1,
-    "best": 19,
-    "bestAlbum": 26,
-    "top": {
-     "kind": "song",
-     "rank": 19,
-     "title": "Santa Tell Me",
-     "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 89,
-   "lastfm": {
-    "rank": 9,
-    "listeners": 54351
-   }
-  },
-  {
-   "name": "Zach Bryan",
-   "mbid": "51e90731-08c0-4f60-89b6-5b78e5844de8",
-   "appleId": "1436413980",
-   "source": "apple",
-   "genre": "country",
-   "apple": {
-    "points": 154,
-    "songs": 1,
-    "albums": 1,
-    "best": 30,
-    "bestAlbum": 18,
+    "albums": 4,
+    "best": 79,
+    "bestAlbum": 19,
     "top": {
      "kind": "album",
-     "rank": 18,
-     "title": "Young Manhood and Other Donatable Organs",
-     "url": "https://music.apple.com/us/album/young-manhood-and-other-donatable-organs/6822944288",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/98/f2/ea98f2b8-5131-29ae-2064-997234ef13bc/093624812647.jpg/100x100bb.jpg"
+     "rank": 19,
+     "title": "The Life of a Showgirl: The Encore",
+     "url": "https://music.apple.com/us/album/the-life-of-a-showgirl-the-encore/6814997249",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 88,
-   "lastfm": {
-    "rank": 443,
-    "listeners": 9844
-   }
+   "score": 91
+  },
+  {
+   "name": "Michael Bublé",
+   "mbid": "611700cf-27f0-4dc9-ae80-c513a767853e",
+   "appleId": "799597",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 164,
+    "songs": 1,
+    "albums": 1,
+    "best": 23,
+    "bestAlbum": 15,
+    "top": {
+     "kind": "album",
+     "rank": 15,
+     "title": "Christmas (Deluxe 10th Anniversary Edition)",
+     "url": "https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 90
   },
   {
    "name": "Rod Wave",
@@ -357,7 +262,7 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 152,
+    "points": 159,
     "songs": 0,
     "albums": 4,
     "best": null,
@@ -370,7 +275,29 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/67/4d/16674d50-a339-71bf-0aea-dc93b7dd8570/196874541357.jpg/100x100bb.jpg"
     }
    },
-   "score": 87
+   "score": 89
+  },
+  {
+   "name": "Ariana Grande",
+   "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+   "appleId": "412778295",
+   "source": "apple",
+   "genre": "pop",
+   "apple": {
+    "points": 158,
+    "songs": 1,
+    "albums": 1,
+    "best": 19,
+    "bestAlbum": 25,
+    "top": {
+     "kind": "song",
+     "rank": 19,
+     "title": "Santa Tell Me",
+     "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 88
   },
   {
    "name": "Mariah Carey",
@@ -379,11 +306,11 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 148,
+    "points": 152,
     "songs": 1,
     "albums": 1,
     "best": 1,
-    "bestAlbum": 53,
+    "bestAlbum": 49,
     "top": {
      "kind": "song",
      "rank": 1,
@@ -392,11 +319,29 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg"
     }
    },
-   "score": 86,
-   "lastfm": {
-    "rank": 101,
-    "listeners": 23711
-   }
+   "score": 87
+  },
+  {
+   "name": "Zach Bryan",
+   "mbid": "51e90731-08c0-4f60-89b6-5b78e5844de8",
+   "appleId": "1436413980",
+   "source": "apple",
+   "genre": "country",
+   "apple": {
+    "points": 146,
+    "songs": 1,
+    "albums": 1,
+    "best": 36,
+    "bestAlbum": 20,
+    "top": {
+     "kind": "album",
+     "rank": 20,
+     "title": "Young Manhood and Other Donatable Organs",
+     "url": "https://music.apple.com/us/album/young-manhood-and-other-donatable-organs/6822944288",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/98/f2/ea98f2b8-5131-29ae-2064-997234ef13bc/093624812647.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 86
   },
   {
    "name": "Wham!",
@@ -405,46 +350,64 @@
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 137,
+    "points": 145,
     "songs": 2,
     "albums": 0,
-    "best": 13,
+    "best": 8,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 13,
+     "rank": 8,
      "title": "Last Christmas (Single Version)",
      "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg"
     }
    },
-   "score": 85,
-   "lastfm": {
-    "rank": 129,
-    "listeners": 21584
-   }
+   "score": 85
   },
   {
-   "name": "YFN Lucci",
-   "mbid": "93cc3f11-751a-48d4-aaaf-ebad6cd0526d",
-   "appleId": "957498371",
+   "name": "Olivia Dean",
+   "mbid": "15e0d608-0869-429b-898d-3d8db3ecedd5",
+   "appleId": "1487253329",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "pop",
    "apple": {
-    "points": 135,
-    "songs": 1,
+    "points": 139,
+    "songs": 2,
     "albums": 1,
-    "best": 65,
-    "bestAlbum": 2,
+    "best": 70,
+    "bestAlbum": 16,
     "top": {
      "kind": "album",
-     "rank": 2,
-     "title": "everything i said i am. / everything she said she is.",
-     "url": "https://music.apple.com/us/album/everything-i-said-i-am-everything-she-said-she-is/6834596383",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e2/4f/34e24f49-2675-8572-e1a9-4f982f2b2ca1/075679546210.jpg/100x100bb.jpg"
+     "rank": 16,
+     "title": "The Art of Loving",
+     "url": "https://music.apple.com/us/album/the-art-of-loving/1817609404",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg"
     }
    },
    "score": 84
+  },
+  {
+   "name": "Don Toliver",
+   "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
+   "appleId": "1237012992",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 133,
+    "songs": 1,
+    "albums": 1,
+    "best": 56,
+    "bestAlbum": 13,
+    "top": {
+     "kind": "album",
+     "rank": 13,
+     "title": "OCTANE",
+     "url": "https://music.apple.com/us/album/octane/1871258329",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/e5/c6/e8e5c690-a958-622e-eb62-0dce6059300e/075679599360.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 82
   },
   {
    "name": "Tate McRae",
@@ -453,24 +416,42 @@
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 125,
+    "points": 124,
     "songs": 1,
     "albums": 1,
-    "best": 15,
+    "best": 16,
     "bestAlbum": 62,
     "top": {
      "kind": "song",
-     "rank": 15,
+     "rank": 16,
      "title": "Housewife",
      "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg"
     }
    },
-   "score": 83,
-   "lastfm": {
-    "rank": 114,
-    "listeners": 22856
-   }
+   "score": 81
+  },
+  {
+   "name": "Justin Bieber",
+   "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+   "appleId": "320569549",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 121,
+    "songs": 1,
+    "albums": 1,
+    "best": 31,
+    "bestAlbum": 50,
+    "top": {
+     "kind": "song",
+     "rank": 31,
+     "title": "Mistletoe",
+     "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 80
   },
   {
    "name": "Kelly Clarkson",
@@ -482,121 +463,39 @@
     "points": 117,
     "songs": 1,
     "albums": 1,
-    "best": 2,
-    "bestAlbum": 83,
+    "best": 3,
+    "bestAlbum": 82,
     "top": {
      "kind": "song",
-     "rank": 2,
+     "rank": 3,
      "title": "Underneath the Tree",
      "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg"
     }
    },
-   "score": 82,
-   "lastfm": {
-    "rank": 198,
-    "listeners": 17333
-   }
-  },
-  {
-   "name": "Jhené Aiko",
-   "mbid": "ceb3f5b7-9f1a-430f-afbe-976fdcf30482",
-   "appleId": "198431322",
-   "source": "apple",
-   "genre": "rnb",
-   "apple": {
-    "points": 111,
-    "songs": 1,
-    "albums": 1,
-    "best": 76,
-    "bestAlbum": 15,
-    "top": {
-     "kind": "album",
-     "rank": 15,
-     "title": "Westside Whimsy",
-     "url": "https://music.apple.com/us/album/westside-whimsy/6810715695",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/51/9f/5f519f49-44c1-6aeb-f289-5b14c677abb1/26UM1IM17017.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 81,
-   "lastfm": {
-    "rank": 234,
-    "listeners": 15364
-   }
-  },
-  {
-   "name": "Justin Bieber",
-   "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
-   "appleId": "320569549",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 107,
-    "songs": 1,
-    "albums": 1,
-    "best": 36,
-    "bestAlbum": 59,
-    "top": {
-     "kind": "song",
-     "rank": 36,
-     "title": "Mistletoe",
-     "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 80,
-   "lastfm": {
-    "rank": 59,
-    "listeners": 31748
-   }
-  },
-  {
-   "name": "ADÉLA",
-   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
-   "appleId": "1765924916",
-   "source": "apple",
-   "genre": "pop",
-   "apple": {
-    "points": 106,
-    "songs": 1,
-    "albums": 1,
-    "best": 40,
-    "bestAlbum": 56,
-    "top": {
-     "kind": "song",
-     "rank": 40,
-     "title": "Nicole Kidman",
-     "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg"
-    }
-   },
    "score": 79
   },
   {
-   "name": "Olivia Dean",
-   "mbid": "15e0d608-0869-429b-898d-3d8db3ecedd5",
-   "appleId": "1487253329",
+   "name": "YFN Lucci",
+   "mbid": "93cc3f11-751a-48d4-aaaf-ebad6cd0526d",
+   "appleId": "957498371",
    "source": "apple",
-   "genre": "pop",
+   "genre": "hip-hop",
    "apple": {
-    "points": 105,
-    "songs": 2,
+    "points": 116,
+    "songs": 1,
     "albums": 1,
     "best": 85,
-    "bestAlbum": 17,
+    "bestAlbum": 1,
     "top": {
      "kind": "album",
-     "rank": 17,
-     "title": "The Art of Loving",
-     "url": "https://music.apple.com/us/album/the-art-of-loving/1817609404",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg"
+     "rank": 1,
+     "title": "everything i said i am. / everything she said she is.",
+     "url": "https://music.apple.com/us/album/everything-i-said-i-am-everything-she-said-she-is/6834596383",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e2/4f/34e24f49-2675-8572-e1a9-4f982f2b2ca1/075679546210.jpg/100x100bb.jpg"
     }
    },
-   "score": 78,
-   "lastfm": {
-    "rank": 307,
-    "listeners": 12919
-   }
+   "score": 78
   },
   {
    "name": "YoungBoy Never Broke Again",
@@ -605,83 +504,62 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 100,
+    "points": 115,
     "songs": 3,
     "albums": 0,
-    "best": 46,
+    "best": 43,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 46,
+     "rank": 43,
      "title": "Kacey Talk",
      "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/100x100bb.jpg"
     }
    },
-   "score": 77,
-   "lastfm": {
-    "rank": 241,
-    "listeners": 15063
-   }
+   "score": 77
   },
   {
-   "name": "Anuel AA",
-   "mbid": "87a75fc3-59e7-4598-925c-8e230bce5db9",
-   "appleId": "996166916",
+   "name": "Jhené Aiko",
+   "mbid": "ceb3f5b7-9f1a-430f-afbe-976fdcf30482",
+   "appleId": "198431322",
    "source": "apple",
-   "genre": "latin",
+   "genre": "rnb",
    "apple": {
-    "points": 100,
-    "songs": 0,
+    "points": 102,
+    "songs": 1,
     "albums": 1,
-    "best": null,
-    "bestAlbum": 1,
+    "best": 82,
+    "bestAlbum": 18,
     "top": {
      "kind": "album",
-     "rank": 1,
-     "title": "Real Hasta La Muerte II",
-     "url": "https://music.apple.com/us/album/real-hasta-la-muerte-ii/6839341139",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg"
+     "rank": 18,
+     "title": "Westside Whimsy",
+     "url": "https://music.apple.com/us/album/westside-whimsy/6810715695",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/51/9f/5f519f49-44c1-6aeb-f289-5b14c677abb1/26UM1IM17017.rgb.jpg/100x100bb.jpg"
     }
    },
    "score": 76
   },
   {
-   "name": "Don Toliver",
-   "mbid": "a0723a3c-4135-438e-85c5-012712144ede",
-   "appleId": "1237012992",
+   "name": "ADÉLA",
+   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+   "appleId": "1765924916",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "pop",
    "apple": {
-    "points": 99,
+    "points": 100,
     "songs": 1,
     "albums": 1,
-    "best": 84,
-    "bestAlbum": 19,
+    "best": 41,
+    "bestAlbum": 61,
     "top": {
-     "kind": "album",
-     "rank": 19,
-     "title": "OCTANE",
-     "url": "https://music.apple.com/us/album/octane/1871258329",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/e5/c6/e8e5c690-a958-622e-eb62-0dce6059300e/075679599360.jpg/100x100bb.jpg"
+     "kind": "song",
+     "rank": 41,
+     "title": "Nicole Kidman",
+     "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg"
     }
-   },
-   "score": 75,
-   "lastfm": {
-    "rank": 47,
-    "listeners": 35100
-   }
-  },
-  {
-   "name": "Deftones",
-   "mbid": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 10,
-    "listeners": 52701,
-    "allTime": 4465699,
-    "ratio": 11.8
    },
    "score": 75
   },
@@ -692,24 +570,64 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 98,
+    "points": 99,
     "songs": 1,
     "albums": 0,
-    "best": 3,
+    "best": 2,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 3,
+     "rank": 2,
      "title": "Jingle Bell Rock",
      "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 74,
-   "lastfm": {
-    "rank": 618,
-    "listeners": 7734
-   }
+   "score": 74
+  },
+  {
+   "name": "Anuel AA",
+   "mbid": "87a75fc3-59e7-4598-925c-8e230bce5db9",
+   "appleId": "996166916",
+   "source": "apple",
+   "genre": "latin",
+   "apple": {
+    "points": 99,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 2,
+    "top": {
+     "kind": "album",
+     "rank": 2,
+     "title": "Real Hasta La Muerte II",
+     "url": "https://music.apple.com/us/album/real-hasta-la-muerte-ii/6839341139",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 73
+  },
+  {
+   "name": "Bad Bunny",
+   "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+   "appleId": "1126808565",
+   "source": "apple",
+   "genre": "latin",
+   "apple": {
+    "points": 98,
+    "songs": 1,
+    "albums": 2,
+    "best": 93,
+    "bestAlbum": 31,
+    "top": {
+     "kind": "album",
+     "rank": 31,
+     "title": "DeBÍ TiRAR MáS FOToS",
+     "url": "https://music.apple.com/us/album/deb%C3%AD-tirar-m%C3%A1s-fotos/1787022393",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/5e/7e/905e7ed5-a8fa-a8f3-cd06-0028fdf3afaa/199066342442.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 72
   },
   {
    "name": "The Ronettes",
@@ -730,88 +648,6 @@
      "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg"
     }
-   },
-   "score": 73,
-   "lastfm": {
-    "rank": 414,
-    "listeners": 10272
-   }
-  },
-  {
-   "name": "Charli xcx",
-   "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 14,
-    "listeners": 49227,
-    "allTime": 3984792,
-    "ratio": 12.4
-   },
-   "score": 73
-  },
-  {
-   "name": "Nat King Cole",
-   "mbid": "fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
-   "appleId": "42616562",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 94,
-    "songs": 1,
-    "albums": 0,
-    "best": 7,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 7,
-     "title": "The Christmas Song (Merry Christmas to You)",
-     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 72,
-   "lastfm": {
-    "rank": 379,
-    "listeners": 10905
-   }
-  },
-  {
-   "name": "Justice",
-   "mbid": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
-   "appleId": "145072812",
-   "source": "apple",
-   "genre": "indie",
-   "apple": {
-    "points": 93,
-    "songs": 1,
-    "albums": 0,
-    "best": 8,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 8,
-     "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-     "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 71,
-   "lastfm": {
-    "rank": 106,
-    "listeners": 23648
-   }
-  },
-  {
-   "name": "TV Girl",
-   "mbid": "38f0c7ac-46eb-49ca-b3ab-c785ccd05a60",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 26,
-    "listeners": 42569,
-    "allTime": 3099090,
-    "ratio": 13.7
    },
    "score": 71
   },
@@ -844,68 +680,25 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 90,
+    "points": 91,
     "songs": 1,
     "albums": 0,
-    "best": 11,
+    "best": 10,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 11,
+     "rank": 10,
      "title": "It's the Most Wonderful Time of the Year",
      "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg"
     }
    },
-   "score": 69,
-   "lastfm": {
-    "rank": 536,
-    "listeners": 8608
-   }
-  },
-  {
-   "name": "Pierce the Veil",
-   "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 34,
-    "listeners": 38710,
-    "allTime": 2276511,
-    "ratio": 17
-   },
    "score": 69
   },
   {
-   "name": "Vince Guaraldi Trio",
-   "mbid": "744b52c8-509b-4451-abfd-a17d18d4bd1d",
-   "appleId": "2084011",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 90,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 11,
-    "top": {
-     "kind": "album",
-     "rank": 11,
-     "title": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
-     "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 68,
-   "lastfm": {
-    "rank": 457,
-    "listeners": 9567
-   }
-  },
-  {
-   "name": "Dean Martin",
-   "mbid": "5e6c760b-42e0-4df4-a221-0269355da00a",
-   "appleId": "266028",
+   "name": "Nat King Cole",
+   "mbid": "fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+   "appleId": "42616562",
    "source": "apple",
    "genre": null,
    "apple": {
@@ -917,16 +710,78 @@
     "top": {
      "kind": "song",
      "rank": 12,
+     "title": "The Christmas Song (Merry Christmas to You)",
+     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 68
+  },
+  {
+   "name": "Vince Guaraldi Trio",
+   "mbid": "744b52c8-509b-4451-abfd-a17d18d4bd1d",
+   "appleId": "2084011",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 89,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 12,
+    "top": {
+     "kind": "album",
+     "rank": 12,
+     "title": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
+     "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 67
+  },
+  {
+   "name": "Justice",
+   "mbid": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+   "appleId": "145072812",
+   "source": "apple",
+   "genre": "indie",
+   "apple": {
+    "points": 88,
+    "songs": 1,
+    "albums": 0,
+    "best": 13,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 13,
+     "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+     "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 66
+  },
+  {
+   "name": "Dean Martin",
+   "mbid": "5e6c760b-42e0-4df4-a221-0269355da00a",
+   "appleId": "266028",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 87,
+    "songs": 1,
+    "albums": 0,
+    "best": 14,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 14,
      "title": "Let It Snow! Let It Snow! Let It Snow!",
      "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 67,
-   "lastfm": {
-    "rank": 350,
-    "listeners": 11715
-   }
+   "score": 65
   },
   {
    "name": "BigXthaPlug",
@@ -935,37 +790,20 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 87,
+    "points": 84,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 14,
+    "bestAlbum": 17,
     "top": {
      "kind": "album",
-     "rank": 14,
+     "rank": 17,
      "title": "BETTER OVER TIME",
      "url": "https://music.apple.com/us/album/better-over-time/6827763091",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/30/e2/f230e2c5-8527-184a-12f7-442f85567061/711209295424.png/100x100bb.jpg"
     }
    },
-   "score": 66,
-   "lastfm": {
-    "rank": 607,
-    "listeners": 7822
-   }
-  },
-  {
-   "name": "Ninajirachi",
-   "mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 73,
-    "listeners": 28294,
-    "allTime": 548744,
-    "ratio": 51.6
-   },
-   "score": 66
+   "score": 64
   },
   {
    "name": "Brenda Lee",
@@ -987,11 +825,7 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg"
     }
    },
-   "score": 65,
-   "lastfm": {
-    "rank": 374,
-    "listeners": 11087
-   }
+   "score": 63
   },
   {
    "name": "KPop Demon Hunters Cast",
@@ -999,67 +833,6 @@
    "appleId": "1820264140",
    "source": "apple",
    "genre": "pop",
-   "apple": {
-    "points": 80,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 21,
-    "top": {
-     "kind": "album",
-     "rank": 21,
-     "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
-     "url": "https://music.apple.com/us/album/kpop-demon-hunters-soundtrack-from-the-netflix-film/1820264137",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 64
-  },
-  {
-   "name": "Title Fight",
-   "mbid": "1154d345-8061-4d04-a52a-6214288523ac",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 131,
-    "listeners": 21498,
-    "allTime": 1337619,
-    "ratio": 16.1
-   },
-   "score": 64
-  },
-  {
-   "name": "Bad Bunny",
-   "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
-   "appleId": "1126808565",
-   "source": "apple",
-   "genre": "latin",
-   "apple": {
-    "points": 80,
-    "songs": 0,
-    "albums": 2,
-    "best": null,
-    "bestAlbum": 38,
-    "top": {
-     "kind": "album",
-     "rank": 38,
-     "title": "DeBÍ TiRAR MáS FOToS",
-     "url": "https://music.apple.com/us/album/deb%C3%AD-tirar-m%C3%A1s-fotos/1787022393",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/5e/7e/905e7ed5-a8fa-a8f3-cd06-0028fdf3afaa/199066342442.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 63,
-   "lastfm": {
-    "rank": 103,
-    "listeners": 23688
-   }
-  },
-  {
-   "name": "Ms. Rachel",
-   "mbid": null,
-   "appleId": "1733956832",
-   "source": "apple",
-   "genre": null,
    "apple": {
     "points": 79,
     "songs": 0,
@@ -1069,51 +842,34 @@
     "top": {
      "kind": "album",
      "rank": 22,
+     "title": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+     "url": "https://music.apple.com/us/album/kpop-demon-hunters-soundtrack-from-the-netflix-film/1820264137",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 62
+  },
+  {
+   "name": "Ms. Rachel",
+   "mbid": null,
+   "appleId": "1733956832",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 78,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 23,
+    "top": {
+     "kind": "album",
+     "rank": 23,
      "title": "I'm So Happy",
      "url": "https://music.apple.com/us/album/im-so-happy/6792048044",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/88/df/0b88df94-ec02-412b-a6bc-9ebef710142b/820233141529.jpg/100x100bb.jpg"
     }
    },
-   "score": 62
-  },
-  {
-   "name": "Che",
-   "mbid": "e10ddbc5-dcae-4bbb-8a32-4c9a7228bfab",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 147,
-    "listeners": 20348,
-    "allTime": 516941,
-    "ratio": 39.4
-   },
-   "score": 62
-  },
-  {
-   "name": "Jonas Brothers",
-   "mbid": "6e019bc6-5c23-4935-94f0-4a896631d846",
-   "appleId": "114342891",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 78,
-    "songs": 1,
-    "albums": 0,
-    "best": 23,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 23,
-     "title": "Like It's Christmas",
-     "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 61,
-   "lastfm": {
-    "rank": 832,
-    "listeners": 6107
-   }
+   "score": 61
   },
   {
    "name": "Gracie Abrams",
@@ -1122,70 +878,49 @@
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 76,
+    "points": 75,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 25,
+    "bestAlbum": 26,
     "top": {
      "kind": "album",
-     "rank": 25,
+     "rank": 26,
      "title": "Daughter from Hell (Deluxe)",
      "url": "https://music.apple.com/us/album/daughter-from-hell-deluxe/6827357170",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 60,
-   "lastfm": {
-    "rank": 245,
-    "listeners": 14888
-   }
-  },
-  {
-   "name": "Sleeping With Sirens",
-   "mbid": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 148,
-    "listeners": 20303,
-    "allTime": 1311243,
-    "ratio": 15.5
-   },
    "score": 60
   },
   {
-   "name": "Ashe",
-   "mbid": "36086094-c2a4-49b9-8572-0fbf12fc3409",
-   "appleId": "1234718215",
+   "name": "Jonas Brothers",
+   "mbid": "6e019bc6-5c23-4935-94f0-4a896631d846",
+   "appleId": "114342891",
    "source": "apple",
-   "genre": "pop",
+   "genre": null,
    "apple": {
-    "points": 75,
+    "points": 74,
     "songs": 1,
     "albums": 0,
-    "best": 26,
+    "best": 27,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 26,
-     "title": "Stop The Wedding!",
-     "url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg"
+     "rank": 27,
+     "title": "Like It's Christmas",
+     "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 59,
-   "lastfm": {
-    "rank": 382,
-    "listeners": 10882
-   }
+   "score": 59
   },
   {
-   "name": "Raq baby",
-   "mbid": null,
-   "appleId": "1712935965",
+   "name": "Steve Lacy",
+   "mbid": "b29020d6-5dbf-4c99-b16f-c009f8a712ff",
+   "appleId": "1210275020",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "indie",
    "apple": {
     "points": 74,
     "songs": 0,
@@ -1195,32 +930,41 @@
     "top": {
      "kind": "album",
      "rank": 27,
-     "title": "B4 Robert (archive tape)",
-     "url": "https://music.apple.com/us/album/b4-robert-archive-tape/6836507853",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/09/15/68091522-1f11-e82a-8641-1190793c97f1/808391417434.jpg/100x100bb.jpg"
+     "title": "Oh yeah?",
+     "url": "https://music.apple.com/us/album/oh-yeah/6773775032",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/b2/46/1cb246db-afae-a599-d377-44a7ea7267fa/196874346976.jpg/100x100bb.jpg"
     }
    },
    "score": 58
   },
   {
-   "name": "The Living Tombstone",
-   "mbid": "3f6ee55e-d523-4dd8-a027-7a6af9909ae1",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 176,
-    "listeners": 18142,
-    "allTime": 1470644,
-    "ratio": 12.3
+   "name": "Ashe",
+   "mbid": "36086094-c2a4-49b9-8572-0fbf12fc3409",
+   "appleId": "1234718215",
+   "source": "apple",
+   "genre": "pop",
+   "apple": {
+    "points": 73,
+    "songs": 1,
+    "albums": 0,
+    "best": 28,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 28,
+     "title": "Stop The Wedding!",
+     "url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg"
+    }
    },
-   "score": 58
+   "score": 57
   },
   {
-   "name": "Steve Lacy",
-   "mbid": "b29020d6-5dbf-4c99-b16f-c009f8a712ff",
-   "appleId": "1210275020",
+   "name": "Baby Lullaby Academy",
+   "mbid": null,
+   "appleId": "940778269",
    "source": "apple",
-   "genre": "indie",
+   "genre": null,
    "apple": {
     "points": 73,
     "songs": 0,
@@ -1230,12 +974,12 @@
     "top": {
      "kind": "album",
      "rank": 28,
-     "title": "Oh yeah?",
-     "url": "https://music.apple.com/us/album/oh-yeah/6773775032",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/b2/46/1cb246db-afae-a599-d377-44a7ea7267fa/196874346976.jpg/100x100bb.jpg"
+     "title": "Baby Lullaby: Relaxing Piano Lullabies and Natural Sleep Aid for Baby Sleep Music",
+     "url": "https://music.apple.com/us/album/baby-lullaby-relaxing-piano-lullabies-and-natural/1065946325",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/cb/17/abcb1725-a2e0-c4bc-8666-136f5782635a/859714545211_cover.jpg/100x100bb.jpg"
     }
    },
-   "score": 57
+   "score": 56
   },
   {
    "name": "Silent Chills",
@@ -1257,27 +1001,14 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/89/2f/29892f37-c23c-5d72-f6e2-09619149b3b3/cover_4062851942317.jpg/100x100bb.jpg"
     }
    },
-   "score": 56
+   "score": 55
   },
   {
-   "name": "KATSEYE",
-   "mbid": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 182,
-    "listeners": 17910,
-    "allTime": 1779741,
-    "ratio": 10.1
-   },
-   "score": 56
-  },
-  {
-   "name": "Baby Lullaby Academy",
+   "name": "Raq baby",
    "mbid": null,
-   "appleId": "940778269",
+   "appleId": "1712935965",
    "source": "apple",
-   "genre": null,
+   "genre": "hip-hop",
    "apple": {
     "points": 71,
     "songs": 0,
@@ -1287,49 +1018,10 @@
     "top": {
      "kind": "album",
      "rank": 30,
-     "title": "Baby Lullaby: Relaxing Piano Lullabies and Natural Sleep Aid for Baby Sleep Music",
-     "url": "https://music.apple.com/us/album/baby-lullaby-relaxing-piano-lullabies-and-natural/1065946325",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/cb/17/abcb1725-a2e0-c4bc-8666-136f5782635a/859714545211_cover.jpg/100x100bb.jpg"
+     "title": "B4 Robert (archive tape)",
+     "url": "https://music.apple.com/us/album/b4-robert-archive-tape/6836507853",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/09/15/68091522-1f11-e82a-8641-1190793c97f1/808391417434.jpg/100x100bb.jpg"
     }
-   },
-   "score": 55
-  },
-  {
-   "name": "The Weeknd",
-   "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
-   "appleId": "479756766",
-   "source": "apple",
-   "genre": "rnb",
-   "apple": {
-    "points": 70,
-    "songs": 1,
-    "albums": 0,
-    "best": 31,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 31,
-     "title": "Wicked Games",
-     "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 54,
-   "lastfm": {
-    "rank": 7,
-    "listeners": 57283
-   }
-  },
-  {
-   "name": "Toby Fox",
-   "mbid": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 183,
-    "listeners": 17908,
-    "allTime": 1330284,
-    "ratio": 13.5
    },
    "score": 54
   },
@@ -1340,54 +1032,6 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 70,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 31,
-    "top": {
-     "kind": "album",
-     "rank": 31,
-     "title": "Brown Noise: Loops for Relaxation, Deep Sleep, Meditation, And Babies",
-     "url": "https://music.apple.com/us/album/brown-noise-loops-for-relaxation-deep-sleep-meditation/1417709876",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/21/1e/77/211e77f4-beed-c073-526c-c182bbed597f/859727751685_cover.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 53
-  },
-  {
-   "name": "Darlene Love",
-   "mbid": "af953ba2-283b-41ef-93bc-b4cfc5feeebc",
-   "appleId": "16326345",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 69,
-    "songs": 1,
-    "albums": 0,
-    "best": 32,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 32,
-     "title": "Christmas (Baby Please Come Home)",
-     "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg"
-    }
-   },
-   "score": 52,
-   "lastfm": {
-    "rank": 623,
-    "listeners": 7703
-   }
-  },
-  {
-   "name": "Remi Wolf",
-   "mbid": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
-   "appleId": "1223869670",
-   "source": "apple",
-   "genre": "pop",
-   "apple": {
     "points": 69,
     "songs": 0,
     "albums": 1,
@@ -1396,36 +1040,41 @@
     "top": {
      "kind": "album",
      "rank": 32,
-     "title": "Mud",
-     "url": "https://music.apple.com/us/album/mud/6800467151",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/c6/db/9ec6db05-040b-4e63-c099-42406602a4e7/26UMGIM96852.rgb.jpg/100x100bb.jpg"
+     "title": "Brown Noise: Loops for Relaxation, Deep Sleep, Meditation, And Babies",
+     "url": "https://music.apple.com/us/album/brown-noise-loops-for-relaxation-deep-sleep-meditation/1417709876",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/21/1e/77/211e77f4-beed-c073-526c-c182bbed597f/859727751685_cover.jpg/100x100bb.jpg"
     }
    },
-   "score": 51,
-   "lastfm": {
-    "rank": 324,
-    "listeners": 12498
-   }
+   "score": 53
   },
   {
-   "name": "Snow Strippers",
-   "mbid": "33243fef-ce1a-4ba7-a81e-ec72e4c5029a",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 222,
-    "listeners": 15772,
-    "allTime": 1060397,
-    "ratio": 14.9
-   },
-   "score": 51
-  },
-  {
-   "name": "Babyface Ray",
-   "mbid": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da",
-   "appleId": "689177365",
+   "name": "PARTYNEXTDOOR",
+   "mbid": "f23ef341-33bd-47c1-b83c-846a78581f05",
+   "appleId": "666648192",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "rnb",
+   "apple": {
+    "points": 68,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 33,
+    "top": {
+     "kind": "album",
+     "rank": 33,
+     "title": "$ome $exy $ongs 4 U",
+     "url": "https://music.apple.com/us/album/%24ome-%24exy-%24ongs-4-u/6814095592",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/51/6a/45516a8c-3c64-19cc-2503-d25c05bab4ee/808391285880.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 52
+  },
+  {
+   "name": "Remi Wolf",
+   "mbid": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
+   "appleId": "1223869670",
+   "source": "apple",
+   "genre": "pop",
    "apple": {
     "points": 67,
     "songs": 0,
@@ -1435,12 +1084,34 @@
     "top": {
      "kind": "album",
      "rank": 34,
-     "title": "Unfuckwitable 2",
-     "url": "https://music.apple.com/us/album/unfuckwitable-2/6830426421",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/d6/87/54d687eb-97bc-9777-8928-db6000f590d6/199316789805_cover.jpg/100x100bb.jpg"
+     "title": "Mud",
+     "url": "https://music.apple.com/us/album/mud/6800467151",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/c6/db/9ec6db05-040b-4e63-c099-42406602a4e7/26UMGIM96852.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 50
+   "score": 51
+  },
+  {
+   "name": "Darlene Love",
+   "mbid": "af953ba2-283b-41ef-93bc-b4cfc5feeebc",
+   "appleId": "16326345",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 66,
+    "songs": 1,
+    "albums": 0,
+    "best": 35,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 35,
+     "title": "Christmas (Baby Please Come Home)",
+     "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg"
+    }
+   },
+   "score": 49
   },
   {
    "name": "Mack Geiger",
@@ -1448,28 +1119,6 @@
    "appleId": "1793284156",
    "source": "apple",
    "genre": "country",
-   "apple": {
-    "points": 66,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 35,
-    "top": {
-     "kind": "album",
-     "rank": 35,
-     "title": "Dying In This House",
-     "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 50
-  },
-  {
-   "name": "Lin‐Manuel Miranda",
-   "mbid": "925c7673-0e85-410f-b7e4-d9705a7aa619",
-   "appleId": "329027198",
-   "source": "apple",
-   "genre": null,
    "apple": {
     "points": 65,
     "songs": 0,
@@ -1479,25 +1128,34 @@
     "top": {
      "kind": "album",
      "rank": 36,
+     "title": "Dying In This House",
+     "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 48
+  },
+  {
+   "name": "Lin‐Manuel Miranda",
+   "mbid": "925c7673-0e85-410f-b7e4-d9705a7aa619",
+   "appleId": "329027198",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 63,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 38,
+    "top": {
+     "kind": "album",
+     "rank": 38,
      "title": "Hamilton: An American Musical (Original Broadway Cast Recording)",
      "url": "https://music.apple.com/us/album/hamilton-an-american-musical-original-broadway-cast/1025210938",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/99/31/f399318c-3f0d-bfd5-7a69-0b78b22a90df/075679921338.jpg/100x100bb.jpg"
     }
    },
-   "score": 49
-  },
-  {
-   "name": "Ayesha Erotica",
-   "mbid": "de5d7601-f6fa-4efa-ae3f-7005a2b89a1b",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 242,
-    "listeners": 15049,
-    "allTime": 1338140,
-    "ratio": 11.2
-   },
-   "score": 49
+   "score": 47
   },
   {
    "name": "Burl Ives",
@@ -1506,82 +1164,17 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 63,
+    "points": 62,
     "songs": 1,
     "albums": 0,
-    "best": 38,
+    "best": 39,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 38,
+     "rank": 39,
      "title": "A Holly Jolly Christmas (Single Version)",
      "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 48,
-   "lastfm": {
-    "rank": 944,
-    "listeners": 5451
-   }
-  },
-  {
-   "name": "PARTYNEXTDOOR",
-   "mbid": "f23ef341-33bd-47c1-b83c-846a78581f05",
-   "appleId": "666648192",
-   "source": "apple",
-   "genre": "rnb",
-   "apple": {
-    "points": 62,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 39,
-    "top": {
-     "kind": "album",
-     "rank": 39,
-     "title": "$ome $exy $ongs 4 U",
-     "url": "https://music.apple.com/us/album/%24ome-%24exy-%24ongs-4-u/6814095592",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/51/6a/45516a8c-3c64-19cc-2503-d25c05bab4ee/808391285880.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 47,
-   "lastfm": {
-    "rank": 133,
-    "listeners": 21401
-   }
-  },
-  {
-   "name": "Porter Robinson",
-   "mbid": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 255,
-    "listeners": 14545,
-    "allTime": 1413155,
-    "ratio": 10.3
-   },
-   "score": 47
-  },
-  {
-   "name": "6LACK",
-   "mbid": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
-   "appleId": "1016633280",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 61,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 40,
-    "top": {
-     "kind": "album",
-     "rank": 40,
-     "title": "Vault 6 - EP",
-     "url": "https://music.apple.com/us/album/vault-6-ep/6836598663",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/f5/5d/50f55dcf-8741-5345-b52e-54aef9f20daf/26UM1IM46954.rgb.jpg/100x100bb.jpg"
     }
    },
    "score": 46
@@ -1593,6 +1186,50 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
+    "points": 62,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 39,
+    "top": {
+     "kind": "album",
+     "rank": 39,
+     "title": "All Eyes on Shiest",
+     "url": "https://music.apple.com/us/album/all-eyes-on-shiest/6803703672",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ef/dc/aeefdc76-2321-4b33-2cce-0904572cb757/075679560063.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 45
+  },
+  {
+   "name": "The Weeknd",
+   "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+   "appleId": "479756766",
+   "source": "apple",
+   "genre": "rnb",
+   "apple": {
+    "points": 61,
+    "songs": 1,
+    "albums": 1,
+    "best": 42,
+    "bestAlbum": 99,
+    "top": {
+     "kind": "song",
+     "rank": 42,
+     "title": "Wicked Games",
+     "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 44
+  },
+  {
+   "name": "Babyface Ray",
+   "mbid": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da",
+   "appleId": "689177365",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
     "points": 60,
     "songs": 0,
     "albums": 1,
@@ -1601,29 +1238,56 @@
     "top": {
      "kind": "album",
      "rank": 41,
-     "title": "All Eyes on Shiest",
-     "url": "https://music.apple.com/us/album/all-eyes-on-shiest/6803703672",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ef/dc/aeefdc76-2321-4b33-2cce-0904572cb757/075679560063.jpg/100x100bb.jpg"
+     "title": "Unfuckwitable 2",
+     "url": "https://music.apple.com/us/album/unfuckwitable-2/6830426421",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/d6/87/54d687eb-97bc-9777-8928-db6000f590d6/199316789805_cover.jpg/100x100bb.jpg"
     }
    },
-   "score": 45,
-   "lastfm": {
-    "rank": 818,
-    "listeners": 6202
-   }
+   "score": 43
   },
   {
-   "name": "Fontaines D.C.",
-   "mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 279,
-    "listeners": 13938,
-    "allTime": 1336787,
-    "ratio": 10.4
+   "name": "J. Cole",
+   "mbid": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+   "appleId": "73705833",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 59,
+    "songs": 1,
+    "albums": 1,
+    "best": 47,
+    "bestAlbum": 96,
+    "top": {
+     "kind": "song",
+     "rank": 47,
+     "title": "Power Trip (feat. Miguel)",
+     "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/100x100bb.jpg"
+    }
    },
-   "score": 45
+   "score": 42
+  },
+  {
+   "name": "Rylo Rodriguez",
+   "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
+   "appleId": "1315498588",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 56,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 45,
+    "top": {
+     "kind": "album",
+     "rank": 45,
+     "title": "S.K.A.T.E.",
+     "url": "https://music.apple.com/us/album/s-k-a-t-e/6786552367",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/fd/64e0fdb9-9cf4-4e76-7493-cf9403d2dab3/26UMGIM85125.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 41
   },
   {
    "name": "Frank Ocean",
@@ -1632,7 +1296,7 @@
    "source": "apple",
    "genre": "pop",
    "apple": {
-    "points": 57,
+    "points": 55,
     "songs": 0,
     "albums": 2,
     "best": null,
@@ -1645,136 +1309,14 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/100x100bb.jpg"
     }
    },
-   "score": 44,
-   "lastfm": {
-    "rank": 17,
-    "listeners": 47759
-   }
-  },
-  {
-   "name": "Dan + Shay",
-   "mbid": "33cf3954-10af-4dcb-985f-9420d1fa4168",
-   "appleId": "690319057",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 56,
-    "songs": 1,
-    "albums": 0,
-    "best": 45,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 45,
-     "title": "Officially Christmas",
-     "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 43
-  },
-  {
-   "name": "Modern Baseball",
-   "mbid": "e3513b4f-2a13-45f5-8ead-e79b1af0bf68",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 288,
-    "listeners": 13537,
-    "allTime": 1001453,
-    "ratio": 13.5
-   },
-   "score": 43
-  },
-  {
-   "name": "Sienna Spiro",
-   "mbid": "ea696191-407a-4bf2-8302-7e05f6c163c5",
-   "appleId": "1745678083",
-   "source": "apple",
-   "genre": "pop",
-   "apple": {
-    "points": 56,
-    "songs": 1,
-    "albums": 1,
-    "best": 95,
-    "bestAlbum": 51,
-    "top": {
-     "kind": "album",
-     "rank": 51,
-     "title": "Visitor (Deluxe)",
-     "url": "https://music.apple.com/us/album/visitor-deluxe/6769552402",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 42
-  },
-  {
-   "name": "J. Cole",
-   "mbid": "875203e1-8e58-4b86-8dcb-7190faf411c5",
-   "appleId": "73705833",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 54,
-    "songs": 1,
-    "albums": 0,
-    "best": 47,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 47,
-     "title": "Power Trip (feat. Miguel)",
-     "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 41,
-   "lastfm": {
-    "rank": 70,
-    "listeners": 28684
-   }
-  },
-  {
-   "name": "Loathe",
-   "mbid": "e9ea0fbc-ccc7-4e98-9290-0a41aa848fa2",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 327,
-    "listeners": 12331,
-    "allTime": 953971,
-    "ratio": 12.9
-   },
-   "score": 41
-  },
-  {
-   "name": "Rylo Rodriguez",
-   "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
-   "appleId": "1315498588",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 54,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 47,
-    "top": {
-     "kind": "album",
-     "rank": 47,
-     "title": "S.K.A.T.E.",
-     "url": "https://music.apple.com/us/album/s-k-a-t-e/6786552367",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/fd/64e0fdb9-9cf4-4e76-7493-cf9403d2dab3/26UMGIM85125.rgb.jpg/100x100bb.jpg"
-    }
-   },
    "score": 40
   },
   {
-   "name": "Eagles",
-   "mbid": "f46bd570-5768-462e-b84c-c7c993bbf47e",
-   "appleId": "1053549",
+   "name": "Whiskey Myers",
+   "mbid": "921e6603-320c-4dde-8611-3049332d2b61",
+   "appleId": "282264074",
    "source": "apple",
-   "genre": null,
+   "genre": "country",
    "apple": {
     "points": 53,
     "songs": 1,
@@ -1784,70 +1326,53 @@
     "top": {
      "kind": "song",
      "rank": 48,
-     "title": "Please Come Home for Christmas",
-     "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/100x100bb.jpg"
+     "title": "Broken Window Serenade",
+     "url": "https://music.apple.com/us/album/broken-window-serenade/1813021356?i=1813021660",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/cf/22/d0cf226c-607d-d97c-61d4-26eabde51f1d/886443002371_Cover.jpg/100x100bb.jpg"
     }
-   },
-   "score": 39,
-   "lastfm": {
-    "rank": 223,
-    "listeners": 15740
-   }
-  },
-  {
-   "name": "Superheaven",
-   "mbid": "16f7e748-59b4-4705-959c-9276be0ebf6a",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 336,
-    "listeners": 12043,
-    "allTime": 1079174,
-    "ratio": 11.2
    },
    "score": 39
   },
   {
-   "name": "Gene Autry",
-   "mbid": "675b7627-6b5d-4a46-a728-785cb24a299e",
-   "appleId": "491366",
+   "name": "Donny Hathaway",
+   "mbid": "3f6ae36d-ffdb-40cf-98e6-8023cb1c41c9",
+   "appleId": "259459",
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 51,
+    "points": 49,
     "songs": 1,
     "albums": 0,
-    "best": 50,
+    "best": 52,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 50,
-     "title": "Frosty the Snowman (with The Cass County Boys) [78rpm Version]",
-     "url": "https://music.apple.com/us/album/frosty-the-snowman-with-the-cass-county-boys-78rpm-version/200299213?i=200300766",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg"
+     "rank": 52,
+     "title": "This Christmas",
+     "url": "https://music.apple.com/us/album/this-christmas/281714087?i=281714391",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/100x100bb.jpg"
     }
    },
    "score": 38
   },
   {
-   "name": "Whiskey Myers",
-   "mbid": "921e6603-320c-4dde-8611-3049332d2b61",
-   "appleId": "282264074",
+   "name": "Sienna Spiro",
+   "mbid": "ea696191-407a-4bf2-8302-7e05f6c163c5",
+   "appleId": "1745678083",
    "source": "apple",
-   "genre": "country",
+   "genre": "pop",
    "apple": {
-    "points": 50,
+    "points": 49,
     "songs": 1,
-    "albums": 0,
-    "best": 51,
-    "bestAlbum": null,
+    "albums": 1,
+    "best": 100,
+    "bestAlbum": 53,
     "top": {
-     "kind": "song",
-     "rank": 51,
-     "title": "Broken Window Serenade",
-     "url": "https://music.apple.com/us/album/broken-window-serenade/1813021356?i=1813021660",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/cf/22/d0cf226c-607d-d97c-61d4-26eabde51f1d/886443002371_Cover.jpg/100x100bb.jpg"
+     "kind": "album",
+     "rank": 53,
+     "title": "Visitor (Deluxe)",
+     "url": "https://music.apple.com/us/album/visitor-deluxe/6769552402",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg"
     }
    },
    "score": 37
@@ -1875,48 +1400,53 @@
    "score": 36
   },
   {
-   "name": "Mom Jeans.",
-   "mbid": "65e60a4a-4e52-48b3-ade4-bdfed2c94b3e",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 387,
-    "listeners": 10784,
-    "allTime": 780402,
-    "ratio": 13.8
-   },
-   "score": 36
-  },
-  {
    "name": "Summer Walker",
    "mbid": "9167f739-da47-4495-9d63-9c13b40114ac",
    "appleId": "990402287",
    "source": "apple",
    "genre": "rnb",
    "apple": {
-    "points": 45,
+    "points": 47,
     "songs": 1,
     "albums": 0,
-    "best": 56,
+    "best": 54,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 56,
+     "rank": 54,
      "title": "Girls Need Love",
      "url": "https://music.apple.com/us/album/girls-need-love/1438765128?i=1438765134",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7c/1e/1a/7c1e1a21-013c-f31d-dc2c-c8118439641d/18UMGIM66021.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 35,
-   "lastfm": {
-    "rank": 436,
-    "listeners": 9914
-   }
+   "score": 35
   },
   {
-   "name": "Donny Hathaway",
-   "mbid": "3f6ae36d-ffdb-40cf-98e6-8023cb1c41c9",
-   "appleId": "259459",
+   "name": "6LACK",
+   "mbid": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
+   "appleId": "1016633280",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 45,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 56,
+    "top": {
+     "kind": "album",
+     "rank": 56,
+     "title": "Vault 6 - EP",
+     "url": "https://music.apple.com/us/album/vault-6-ep/6836598663",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/f5/5d/50f55dcf-8741-5345-b52e-54aef9f20daf/26UM1IM46954.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 34
+  },
+  {
+   "name": "Dan + Shay",
+   "mbid": "33cf3954-10af-4dcb-985f-9420d1fa4168",
+   "appleId": "690319057",
    "source": "apple",
    "genre": null,
    "apple": {
@@ -1928,52 +1458,17 @@
     "top": {
      "kind": "song",
      "rank": 57,
-     "title": "This Christmas",
-     "url": "https://music.apple.com/us/album/this-christmas/281714087?i=281714391",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 34
-  },
-  {
-   "name": "KMFDM",
-   "mbid": "45074d7c-5307-44a8-854f-ae072e1622ae",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 411,
-    "listeners": 10293,
-    "allTime": 876085,
-    "ratio": 11.7
-   },
-   "score": 34
-  },
-  {
-   "name": "NoCap",
-   "mbid": null,
-   "appleId": "1237732480",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 44,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 57,
-    "top": {
-     "kind": "album",
-     "rank": 57,
-     "title": "Heaven on Mars",
-     "url": "https://music.apple.com/us/album/heaven-on-mars/6776432217",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/87/41/ae874195-6c56-cc5a-332b-13e677f4bd66/075679572530.jpg/100x100bb.jpg"
+     "title": "Officially Christmas",
+     "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/100x100bb.jpg"
     }
    },
    "score": 33
   },
   {
-   "name": "Eartha Kitt",
-   "mbid": null,
-   "appleId": "2321181",
+   "name": "Gene Autry",
+   "mbid": "675b7627-6b5d-4a46-a728-785cb24a299e",
+   "appleId": "491366",
    "source": "apple",
    "genre": null,
    "apple": {
@@ -1985,84 +1480,54 @@
     "top": {
      "kind": "song",
      "rank": 58,
-     "title": "Santa Baby",
-     "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/100x100bb.jpg"
+     "title": "Frosty the Snowman (with The Cass County Boys) [78rpm Version]",
+     "url": "https://music.apple.com/us/album/frosty-the-snowman-with-the-cass-county-boys-78rpm-version/200299213?i=200300766",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg"
     }
    },
    "score": 32
   },
   {
-   "name": "Hum",
-   "mbid": "04c5ca8a-4afa-4031-aced-6357440dbc25",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 451,
-    "listeners": 9698,
-    "allTime": 533960,
-    "ratio": 18.2
-   },
-   "score": 32
-  },
-  {
-   "name": "Offset",
-   "mbid": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
-   "appleId": "3973268",
+   "name": "NoCap",
+   "mbid": null,
+   "appleId": "1237732480",
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 38,
+    "points": 43,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 63,
+    "bestAlbum": 58,
     "top": {
      "kind": "album",
-     "rank": 63,
-     "title": "GMFU",
-     "url": "https://music.apple.com/us/album/gmfu/6832783991",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/100x100bb.jpg"
+     "rank": 58,
+     "title": "Heaven on Mars",
+     "url": "https://music.apple.com/us/album/heaven-on-mars/6776432217",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/87/41/ae874195-6c56-cc5a-332b-13e677f4bd66/075679572530.jpg/100x100bb.jpg"
     }
    },
    "score": 31
   },
   {
-   "name": "Bryson Tiller",
-   "mbid": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-   "appleId": "642591128",
+   "name": "Chuck Berry",
+   "mbid": "592a3b6d-c42b-4567-99c9-ecf63bd66499",
+   "appleId": "343170",
    "source": "apple",
-   "genre": "rnb",
-   "apple": {
-    "points": 37,
-    "songs": 1,
-    "albums": 1,
-    "best": 92,
-    "bestAlbum": 73,
-    "top": {
-     "kind": "album",
-     "rank": 73,
-     "title": "T R A P S O U L (Deluxe)",
-     "url": "https://music.apple.com/us/album/t-r-a-p-s-o-u-l-deluxe/1532924004",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/6d/cb/8f6dcb7d-e1a0-ba80-aa36-c0d7a1f2936e/886448736653.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 30,
-   "lastfm": {
-    "rank": 179,
-    "listeners": 18013
-   }
-  },
-  {
-   "name": "Sleep Token",
-   "mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
-   "source": "lastfm",
    "genre": "rock",
-   "lastfm": {
-    "rank": 462,
-    "listeners": 9463,
-    "allTime": 912138,
-    "ratio": 10.4
+   "apple": {
+    "points": 38,
+    "songs": 1,
+    "albums": 0,
+    "best": 63,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 63,
+     "title": "Run Rudolph Run",
+     "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/100x100bb.jpg"
+    }
    },
    "score": 30
   },
@@ -2073,29 +1538,47 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 35,
+    "points": 37,
     "songs": 1,
     "albums": 0,
-    "best": 66,
+    "best": 64,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 66,
+     "rank": 64,
      "title": "Feliz Navidad",
      "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg"
     }
    },
-   "score": 29,
-   "lastfm": {
-    "rank": 919,
-    "listeners": 5611
-   }
+   "score": 29
   },
   {
    "name": "Harry Styles",
    "mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
    "appleId": "471260289",
+   "source": "apple",
+   "genre": "pop",
+   "apple": {
+    "points": 37,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 64,
+    "top": {
+     "kind": "album",
+     "rank": 64,
+     "title": "Kiss All The Time. Disco, Occasionally.",
+     "url": "https://music.apple.com/us/album/kiss-all-the-time-disco-occasionally/1870984032",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 28
+  },
+  {
+   "name": "Rihanna",
+   "mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
+   "appleId": "63346553",
    "source": "apple",
    "genre": "pop",
    "apple": {
@@ -2107,101 +1590,19 @@
     "top": {
      "kind": "album",
      "rank": 66,
-     "title": "Kiss All The Time. Disco, Occasionally.",
-     "url": "https://music.apple.com/us/album/kiss-all-the-time-disco-occasionally/1870984032",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 28,
-   "lastfm": {
-    "rank": 119,
-    "listeners": 22390
-   }
-  },
-  {
-   "name": "A Heartwell Ending",
-   "mbid": "6eaccab1-e6b0-42f3-87ee-6163d6f662dc",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 495,
-    "listeners": 9047,
-    "allTime": 258057,
-    "ratio": 35.1
-   },
-   "score": 28
-  },
-  {
-   "name": "Chuck Berry",
-   "mbid": "592a3b6d-c42b-4567-99c9-ecf63bd66499",
-   "appleId": "343170",
-   "source": "apple",
-   "genre": "rock",
-   "apple": {
-    "points": 34,
-    "songs": 1,
-    "albums": 0,
-    "best": 67,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 67,
-     "title": "Run Rudolph Run",
-     "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 27,
-   "lastfm": {
-    "rank": 876,
-    "listeners": 5847
-   }
-  },
-  {
-   "name": "Rihanna",
-   "mbid": "73e5e69d-3554-40d8-8516-00cb38737a1c",
-   "appleId": "63346553",
-   "source": "apple",
-   "genre": "pop",
-   "apple": {
-    "points": 34,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 67,
-    "top": {
-     "kind": "album",
-     "rank": 67,
      "title": "ANTI (Deluxe)",
      "url": "https://music.apple.com/us/album/anti-deluxe/1440933869",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e9/60/11e9600c-7f3a-424b-1643-97c69f7e8067/16UMGIM03373.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 26,
-   "lastfm": {
-    "rank": 12,
-    "listeners": 50949
-   }
+   "score": 27
   },
   {
-   "name": "bassvictim",
-   "mbid": "4de1756c-e988-4f9f-87bf-bae46f56fefe",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 496,
-    "listeners": 9041,
-    "allTime": 367172,
-    "ratio": 24.6
-   },
-   "score": 26
-  },
-  {
-   "name": "STELLA LEFTY",
-   "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
-   "appleId": "1641742186",
+   "name": "Eagles",
+   "mbid": "f46bd570-5768-462e-b84c-c7c993bbf47e",
+   "appleId": "1053549",
    "source": "apple",
-   "genre": "country",
+   "genre": null,
    "apple": {
     "points": 33,
     "songs": 1,
@@ -2211,17 +1612,39 @@
     "top": {
      "kind": "song",
      "rank": 68,
-     "title": "Boston",
-     "url": "https://music.apple.com/us/album/boston/1884403092?i=1884403093",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg"
+     "title": "Please Come Home for Christmas",
+     "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 26
+  },
+  {
+   "name": "Bryson Tiller",
+   "mbid": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+   "appleId": "642591128",
+   "source": "apple",
+   "genre": "rnb",
+   "apple": {
+    "points": 33,
+    "songs": 1,
+    "albums": 1,
+    "best": 96,
+    "bestAlbum": 73,
+    "top": {
+     "kind": "album",
+     "rank": 73,
+     "title": "T R A P S O U L (Deluxe)",
+     "url": "https://music.apple.com/us/album/t-r-a-p-s-o-u-l-deluxe/1532924004",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/6d/cb/8f6dcb7d-e1a0-ba80-aa36-c0d7a1f2936e/886448736653.jpg/100x100bb.jpg"
     }
    },
    "score": 25
   },
   {
-   "name": "Fatt Smaxk",
-   "mbid": null,
-   "appleId": "1896351038",
+   "name": "Offset",
+   "mbid": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
+   "appleId": "3973268",
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
@@ -2233,23 +1656,10 @@
     "top": {
      "kind": "album",
      "rank": 68,
-     "title": "Smaxk Season 3: Banks House",
-     "url": "https://music.apple.com/us/album/smaxk-season-3-banks-house/6801669602",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/22/08/d9220887-c67d-4c47-330d-3bcfc8b241d8/075679565495.jpg/100x100bb.jpg"
+     "title": "GMFU",
+     "url": "https://music.apple.com/us/album/gmfu/6832783991",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/100x100bb.jpg"
     }
-   },
-   "score": 24
-  },
-  {
-   "name": "Dazey and the Scouts",
-   "mbid": "a7fd3cbf-15cc-4a8a-b59f-587b5784feb2",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 498,
-    "listeners": 9030,
-    "allTime": 731912,
-    "ratio": 12.3
    },
    "score": 24
   },
@@ -2260,24 +1670,20 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 31,
+    "points": 32,
     "songs": 1,
     "albums": 0,
-    "best": 70,
+    "best": 69,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 70,
+     "rank": 69,
      "title": "No Flockin",
      "url": "https://music.apple.com/us/album/no-flockin/1056383797?i=1056384020",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/dc/47/69/dc476925-5b83-ac3a-51fc-72a41aaa6a1d/mzm.rhdremds.jpg/100x100bb.jpg"
     }
    },
-   "score": 23,
-   "lastfm": {
-    "rank": 88,
-    "listeners": 24788
-   }
+   "score": 23
   },
   {
    "name": "2Pac",
@@ -2299,16 +1705,34 @@
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 22,
-   "lastfm": {
-    "rank": 283,
-    "listeners": 13660
-   }
+   "score": 22
   },
   {
-   "name": "Latto",
-   "mbid": "355cc194-b8db-4af2-8678-c7ad54213f4b",
-   "appleId": "419799506",
+   "name": "Eartha Kitt",
+   "mbid": null,
+   "appleId": "2321181",
+   "source": "apple",
+   "genre": null,
+   "apple": {
+    "points": 30,
+    "songs": 1,
+    "albums": 0,
+    "best": 71,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 71,
+     "title": "Santa Baby",
+     "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 21
+  },
+  {
+   "name": "Lil Durk",
+   "mbid": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
+   "appleId": "541282483",
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
@@ -2320,29 +1744,12 @@
     "top": {
      "kind": "album",
      "rank": 71,
-     "title": "Big Mama",
-     "url": "https://music.apple.com/us/album/big-mama/6774372200",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/75/0f/78750f43-51a6-972d-b0e9-127fe0b00d85/196874450932.jpg/100x100bb.jpg"
+     "title": "7220 (Deluxe)",
+     "url": "https://music.apple.com/us/album/7220-deluxe/1631419758",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/d6/b9/53d6b9fb-8353-228d-d846-f13171d94a2d/196589267719.jpg/100x100bb.jpg"
     }
    },
-   "score": 21,
-   "lastfm": {
-    "rank": 848,
-    "listeners": 6020
-   }
-  },
-  {
-   "name": "Fcukers",
-   "mbid": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 516,
-    "listeners": 8805,
-    "allTime": 446689,
-    "ratio": 19.7
-   },
-   "score": 21
+   "score": 20
   },
   {
    "name": "Fuerza Regida",
@@ -2351,189 +1758,42 @@
    "source": "apple",
    "genre": "latin",
    "apple": {
-    "points": 27,
+    "points": 29,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 74,
+    "bestAlbum": 72,
     "top": {
      "kind": "album",
-     "rank": 74,
+     "rank": 72,
      "title": "111XPANTIA",
      "url": "https://music.apple.com/us/album/111xpantia/1804142476",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/0a/a3/510aa39f-7a41-b53c-70a0-6a0df60645bb/196872995978.jpg/100x100bb.jpg"
     }
    },
-   "score": 20,
-   "lastfm": {
-    "rank": 512,
-    "listeners": 8886
-   }
-  },
-  {
-   "name": "Doris Day",
-   "mbid": "3db5dfb1-1b91-4038-8268-ae04d15b6a3e",
-   "appleId": "461709",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 24,
-    "songs": 1,
-    "albums": 0,
-    "best": 77,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 77,
-     "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
-     "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/100x100bb.jpg"
-    }
-   },
    "score": 19
   },
   {
-   "name": "Black Country, New Road",
-   "mbid": "e9403d9c-329b-4108-a26f-564159d441d9",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 539,
-    "listeners": 8563,
-    "allTime": 855934,
-    "ratio": 10
-   },
-   "score": 19
-  },
-  {
-   "name": "Snoh Aalegra",
-   "mbid": "636e0fb6-f2ad-45fc-b385-4d994665e7e3",
-   "appleId": "891968156",
+   "name": "STELLA LEFTY",
+   "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
+   "appleId": "1641742186",
    "source": "apple",
-   "genre": "rnb",
+   "genre": "country",
    "apple": {
-    "points": 23,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 78,
-    "top": {
-     "kind": "album",
-     "rank": 78,
-     "title": "Legendary Love",
-     "url": "https://music.apple.com/us/album/legendary-love/6819862096",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 18,
-   "lastfm": {
-    "rank": 924,
-    "listeners": 5585
-   }
-  },
-  {
-   "name": "Katy Perry",
-   "mbid": "122d63fc-8671-43e4-9752-34e846d62a9c",
-   "appleId": "64387566",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 22,
+    "points": 28,
     "songs": 1,
     "albums": 0,
-    "best": 79,
+    "best": 73,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 79,
-     "title": "Cozy Little Christmas",
-     "url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/100x100bb.jpg"
+     "rank": 73,
+     "title": "Boston",
+     "url": "https://music.apple.com/us/album/boston/1884403092?i=1884403093",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg"
     }
    },
-   "score": 17,
-   "lastfm": {
-    "rank": 53,
-    "listeners": 32884
-   }
-  },
-  {
-   "name": "Her Words Kill",
-   "mbid": "9663449a-b469-4c85-b1b9-6c0d8c5ccfd1",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 549,
-    "listeners": 8471,
-    "allTime": 273094,
-    "ratio": 31
-   },
-   "score": 17
-  },
-  {
-   "name": "Lil Durk",
-   "mbid": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
-   "appleId": "541282483",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 22,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 79,
-    "top": {
-     "kind": "album",
-     "rank": 79,
-     "title": "7220 (Deluxe)",
-     "url": "https://music.apple.com/us/album/7220-deluxe/1631419758",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/d6/b9/53d6b9fb-8353-228d-d846-f13171d94a2d/196589267719.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 16,
-   "lastfm": {
-    "rank": 735,
-    "listeners": 6727
-   }
-  },
-  {
-   "name": "Pentatonix",
-   "mbid": "79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
-   "appleId": "466047278",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 20,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 81,
-    "top": {
-     "kind": "album",
-     "rank": 81,
-     "title": "The Best Of Pentatonix Christmas",
-     "url": "https://music.apple.com/us/album/the-best-of-pentatonix-christmas/1484130985",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/46/7d/b8467deb-c828-1ce9-6573-2e1303608a26/886447949801.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 15,
-   "lastfm": {
-    "rank": 954,
-    "listeners": 5406
-   }
-  },
-  {
-   "name": "The Hellp",
-   "mbid": "ca204bac-2768-4d6f-a5e4-8e8f9080817b",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 563,
-    "listeners": 8294,
-    "allTime": 486317,
-    "ratio": 17.1
-   },
-   "score": 15
+   "score": 18
   },
   {
    "name": "Kendrick Lamar",
@@ -2542,70 +1802,115 @@
    "source": "apple",
    "genre": "hip-hop",
    "apple": {
-    "points": 19,
-    "songs": 0,
+    "points": 27,
+    "songs": 1,
     "albums": 1,
-    "best": null,
-    "bestAlbum": 82,
+    "best": 98,
+    "bestAlbum": 77,
     "top": {
      "kind": "album",
-     "rank": 82,
+     "rank": 77,
      "title": "good kid, m.A.A.d city (Deluxe)",
      "url": "https://music.apple.com/us/album/good-kid-m-a-a-d-city-deluxe/1471264092",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/9e/6a/ac9e6ad5-27a5-baef-0e33-795b2f42c3cf/12UMGIM52990.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 14,
-   "lastfm": {
-    "rank": 6,
-    "listeners": 60254
-   }
+   "score": 16
   },
   {
-   "name": "Bing Crosby",
-   "mbid": "2437980f-513a-44fc-80f1-b90d9d7fcf8f",
-   "appleId": "25687",
+   "name": "Fatt Smaxk",
+   "mbid": null,
+   "appleId": "1896351038",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 26,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 75,
+    "top": {
+     "kind": "album",
+     "rank": 75,
+     "title": "Smaxk Season 3: Banks House",
+     "url": "https://music.apple.com/us/album/smaxk-season-3-banks-house/6801669602",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/22/08/d9220887-c67d-4c47-330d-3bcfc8b241d8/075679565495.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 15
+  },
+  {
+   "name": "Latto",
+   "mbid": "355cc194-b8db-4af2-8678-c7ad54213f4b",
+   "appleId": "419799506",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 25,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 76,
+    "top": {
+     "kind": "album",
+     "rank": 76,
+     "title": "Big Mama",
+     "url": "https://music.apple.com/us/album/big-mama/6774372200",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/75/0f/78750f43-51a6-972d-b0e9-127fe0b00d85/196874450932.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 14
+  },
+  {
+   "name": "Doris Day",
+   "mbid": "3db5dfb1-1b91-4038-8268-ae04d15b6a3e",
+   "appleId": "461709",
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 18,
+    "points": 20,
     "songs": 1,
     "albums": 0,
-    "best": 83,
+    "best": 81,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 83,
-     "title": "White Christmas",
-     "url": "https://music.apple.com/us/album/white-christmas/1425234668?i=1425235073",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/100x99bb.jpg"
+     "rank": 81,
+     "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+     "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/100x100bb.jpg"
     }
-   },
-   "score": 13,
-   "lastfm": {
-    "rank": 418,
-    "listeners": 10225
-   }
-  },
-  {
-   "name": "Oklou",
-   "mbid": "13e2db47-3010-48b8-a8b9-667551f37119",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 604,
-    "listeners": 7850,
-    "allTime": 687808,
-    "ratio": 11.4
    },
    "score": 13
   },
   {
-   "name": "BabyTron",
-   "mbid": "dc1e73d5-4ff6-4c40-bbd6-493f4dd0d047",
-   "appleId": "1473692829",
+   "name": "Sabrina Carpenter",
+   "mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+   "appleId": "390647681",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "pop",
+   "apple": {
+    "points": 16,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 85,
+    "top": {
+     "kind": "album",
+     "rank": 85,
+     "title": "Man’s Best Friend",
+     "url": "https://music.apple.com/us/album/mans-best-friend/1819861154",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bc/ef/ccbcefb5-cf3a-1c55-0173-c37602827c7a/25UMGIM81699.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 12
+  },
+  {
+   "name": "Junior H",
+   "mbid": "af1b83bb-3edc-4443-b771-67a1d235e82b",
+   "appleId": "1442059565",
+   "source": "apple",
+   "genre": "latin",
    "apple": {
     "points": 15,
     "songs": 0,
@@ -2615,23 +1920,19 @@
     "top": {
      "kind": "album",
      "rank": 86,
-     "title": "Bin Reaper IV: Hero Edition",
-     "url": "https://music.apple.com/us/album/bin-reaper-iv-hero-edition/6834183983",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/ee/5b/63ee5bed-3705-161d-20ea-52d26f378513/199316859072_cover.jpg/100x100bb.jpg"
+     "title": "$AD BOYZ 4 LIFE II",
+     "url": "https://music.apple.com/us/album/%24ad-boyz-4-life-ii/1709355600",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/13/2c/d3132c40-fb9c-e02e-50d8-cd66c24f4020/5054197834332.jpg/100x100bb.jpg"
     }
    },
-   "score": 12,
-   "lastfm": {
-    "rank": 875,
-    "listeners": 5852
-   }
+   "score": 11
   },
   {
-   "name": "Sabrina Carpenter",
-   "mbid": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
-   "appleId": "390647681",
+   "name": "Pentatonix",
+   "mbid": "79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
+   "appleId": "466047278",
    "source": "apple",
-   "genre": "pop",
+   "genre": null,
    "apple": {
     "points": 14,
     "songs": 0,
@@ -2641,116 +1942,34 @@
     "top": {
      "kind": "album",
      "rank": 87,
-     "title": "Man’s Best Friend",
-     "url": "https://music.apple.com/us/album/mans-best-friend/1819861154",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bc/ef/ccbcefb5-cf3a-1c55-0173-c37602827c7a/25UMGIM81699.rgb.jpg/100x100bb.jpg"
+     "title": "The Best Of Pentatonix Christmas",
+     "url": "https://music.apple.com/us/album/the-best-of-pentatonix-christmas/1484130985",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/46/7d/b8467deb-c828-1ce9-6573-2e1303608a26/886447949801.jpg/100x100bb.jpg"
     }
    },
-   "score": 11,
-   "lastfm": {
-    "rank": 51,
-    "listeners": 33441
-   }
+   "score": 10
   },
   {
-   "name": "Nova Charisma",
-   "mbid": "b1fb0426-e853-4cdd-b0c3-46764a452114",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 614,
-    "listeners": 7789,
-    "allTime": 119017,
-    "ratio": 65.4
-   },
-   "score": 11
-  },
-  {
-   "name": "Jack Harlow",
-   "mbid": "134cb0bc-06fa-42f7-8078-b0c858349975",
-   "appleId": "1047679432",
+   "name": "BTS",
+   "mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+   "appleId": "883131348",
    "source": "apple",
-   "genre": "hip-hop",
+   "genre": "pop",
    "apple": {
-    "points": 12,
+    "points": 13,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 89,
+    "bestAlbum": 88,
     "top": {
      "kind": "album",
-     "rank": 89,
-     "title": "Sweet Action II",
-     "url": "https://music.apple.com/us/album/sweet-action-ii/6829221591",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3f/e8/443fe891-43ef-1f3d-a2e3-8a2bccae58e0/075679547897.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 10,
-   "lastfm": {
-    "rank": 657,
-    "listeners": 7502
-   }
-  },
-  {
-   "name": "Kristen Anderson-Lopez & Robert Lopez",
-   "mbid": null,
-   "appleId": "456023325",
-   "source": "apple",
-   "genre": null,
-   "apple": {
-    "points": 9,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 92,
-    "top": {
-     "kind": "album",
-     "rank": 92,
-     "title": "Frozen (Original Motion Picture Soundtrack)",
-     "url": "https://music.apple.com/us/album/frozen-original-motion-picture-soundtrack/1440618177",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/5d/31/4c5d3166-3a4b-fb3c-473e-1776ff947466/13DMGIM04437.rgb.jpg/100x100bb.jpg"
+     "rank": 88,
+     "title": "ARIRANG",
+     "url": "https://music.apple.com/us/album/arirang/1868862375",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/100x100bb.jpg"
     }
    },
    "score": 9
-  },
-  {
-   "name": "Clarion",
-   "mbid": "a502b211-d923-4adc-8bfb-23473cc84523",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 626,
-    "listeners": 7690,
-    "allTime": 464863,
-    "ratio": 16.5
-   },
-   "score": 9
-  },
-  {
-   "name": "Travis Scott",
-   "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
-   "appleId": "549236696",
-   "source": "apple",
-   "genre": "hip-hop",
-   "apple": {
-    "points": 7,
-    "songs": 1,
-    "albums": 0,
-    "best": 94,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 94,
-     "title": "Burn This Shit Down (from GTAVI: The Album)",
-     "url": "https://music.apple.com/us/album/burn-this-shit-down-from-gtavi-the-album/6837508827?i=6837508830",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/10/78/6d1078ca-b86e-9d5b-ffef-c3b01937f837/075679545770.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 8,
-   "lastfm": {
-    "rank": 24,
-    "listeners": 43401
-   }
   },
   {
    "name": "Billie Eilish",
@@ -2759,78 +1978,83 @@
    "source": "apple",
    "genre": "indie",
    "apple": {
-    "points": 7,
+    "points": 11,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 94,
+    "bestAlbum": 90,
     "top": {
      "kind": "album",
-     "rank": 94,
+     "rank": 90,
      "title": "HIT ME HARD AND SOFT",
      "url": "https://music.apple.com/us/album/hit-me-hard-and-soft/1739659134",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg"
     }
    },
-   "score": 7,
-   "lastfm": {
-    "rank": 48,
-    "listeners": 34955
-   }
+   "score": 8
   },
   {
-   "name": "Junior H",
-   "mbid": "af1b83bb-3edc-4443-b771-67a1d235e82b",
-   "appleId": "1442059565",
+   "name": "Katy Perry",
+   "mbid": "122d63fc-8671-43e4-9752-34e846d62a9c",
+   "appleId": "64387566",
    "source": "apple",
-   "genre": "latin",
+   "genre": null,
    "apple": {
-    "points": 6,
+    "points": 10,
+    "songs": 1,
+    "albums": 0,
+    "best": 91,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 91,
+     "title": "Cozy Little Christmas",
+     "url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 7
+  },
+  {
+   "name": "Brent Faiyaz",
+   "mbid": "201412c6-7ced-472b-87a9-9259ec3c07d3",
+   "appleId": "960127446",
+   "source": "apple",
+   "genre": "rnb",
+   "apple": {
+    "points": 10,
     "songs": 0,
     "albums": 1,
     "best": null,
-    "bestAlbum": 95,
+    "bestAlbum": 91,
     "top": {
      "kind": "album",
-     "rank": 95,
-     "title": "$AD BOYZ 4 LIFE II",
-     "url": "https://music.apple.com/us/album/%24ad-boyz-4-life-ii/1709355600",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/13/2c/d3132c40-fb9c-e02e-50d8-cd66c24f4020/5054197834332.jpg/100x100bb.jpg"
+     "rank": 91,
+     "title": "Icon (Director's Cut)",
+     "url": "https://music.apple.com/us/album/icon-directors-cut/6797579589",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/52/e4/8d52e477-d687-1c18-0c79-6b83a70f25e0/881392867507.png/100x100bb.jpg"
     }
    },
    "score": 6
   },
   {
-   "name": "Tigers Jaw",
-   "mbid": "3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
-   "source": "lastfm",
-   "genre": "rock",
-   "lastfm": {
-    "rank": 672,
-    "listeners": 7366,
-    "allTime": 532629,
-    "ratio": 13.8
-   },
-   "score": 6
-  },
-  {
-   "name": "Cheema Y",
-   "mbid": null,
-   "appleId": "1533522190",
+   "name": "Bing Crosby",
+   "mbid": "2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+   "appleId": "25687",
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 5,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 96,
+    "points": 9,
+    "songs": 1,
+    "albums": 0,
+    "best": 92,
+    "bestAlbum": null,
     "top": {
-     "kind": "album",
-     "rank": 96,
-     "title": "Area 51",
-     "url": "https://music.apple.com/us/album/area-51/6838298907",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg"
+     "kind": "song",
+     "rank": 92,
+     "title": "White Christmas",
+     "url": "https://music.apple.com/us/album/white-christmas/1425234668?i=1425235073",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/100x99bb.jpg"
     }
    },
    "score": 5
@@ -2842,14 +2066,14 @@
    "source": "apple",
    "genre": null,
    "apple": {
-    "points": 4,
+    "points": 7,
     "songs": 1,
     "albums": 0,
-    "best": 97,
+    "best": 94,
     "bestAlbum": null,
     "top": {
      "kind": "song",
-     "rank": 97,
+     "rank": 94,
      "title": "Santa Claus Is Coming To Town",
      "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/100x100bb.jpg"
@@ -2858,24 +2082,55 @@
    "score": 4
   },
   {
-   "name": "JT Music",
-   "mbid": "835d26ab-15e3-4db2-8422-20602d72c65e",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 727,
-    "listeners": 6791,
-    "allTime": 599145,
-    "ratio": 11.3
+   "name": "Jeezy",
+   "mbid": "dcad99e7-3c3e-4c78-bf8a-68203e17da48",
+   "appleId": "276972832",
+   "source": "apple",
+   "genre": "hip-hop",
+   "apple": {
+    "points": 4,
+    "songs": 1,
+    "albums": 0,
+    "best": 97,
+    "bestAlbum": null,
+    "top": {
+     "kind": "song",
+     "rank": 97,
+     "title": "Leave You Alone (feat. Ne-Yo)",
+     "url": "https://music.apple.com/us/album/leave-you-alone-feat-ne-yo/1440760265?i=1440760661",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/af/43/fa/af43fa66-d1ea-c506-5f8d-e37cd29c4657/11UMGIM40733.rgb.jpg/100x100bb.jpg"
+    }
    },
-   "score": 4
+   "score": 3
   },
   {
-   "name": "Brent Faiyaz",
-   "mbid": "201412c6-7ced-472b-87a9-9259ec3c07d3",
-   "appleId": "960127446",
+   "name": "Chris Brown",
+   "mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+   "appleId": "95705522",
    "source": "apple",
    "genre": "rnb",
+   "apple": {
+    "points": 4,
+    "songs": 0,
+    "albums": 1,
+    "best": null,
+    "bestAlbum": 97,
+    "top": {
+     "kind": "album",
+     "rank": 97,
+     "title": "BROWN (The Chocolate Edition)",
+     "url": "https://music.apple.com/us/album/brown-the-chocolate-edition/6780611205",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/21/fd/8221fd58-b1bc-6469-a619-5091fe45b9c0/196874484470.jpg/100x100bb.jpg"
+    }
+   },
+   "score": 2
+  },
+  {
+   "name": "Luke Combs",
+   "mbid": "c20ee61f-071f-4e65-9c81-45ee931a54ce",
+   "appleId": "815635315",
+   "source": "apple",
+   "genre": "country",
    "apple": {
     "points": 3,
     "songs": 0,
@@ -2885,81 +2140,12 @@
     "top": {
      "kind": "album",
      "rank": 98,
-     "title": "Icon (Director's Cut)",
-     "url": "https://music.apple.com/us/album/icon-directors-cut/6797579589",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/52/e4/8d52e477-d687-1c18-0c79-6b83a70f25e0/881392867507.png/100x100bb.jpg"
+     "title": "The Way I Am",
+     "url": "https://music.apple.com/us/album/the-way-i-am/1862634688",
+     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/b6/e5/4cb6e5b1-2db0-88c0-f025-b79cad3b8fab/196873832111.jpg/100x100bb.jpg"
     }
    },
-   "score": 3,
-   "lastfm": {
-    "rank": 115,
-    "listeners": 22841
-   }
-  },
-  {
-   "name": "Lana Del Rey",
-   "mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
-   "appleId": "464296584",
-   "source": "apple",
-   "genre": "indie",
-   "apple": {
-    "points": 2,
-    "songs": 0,
-    "albums": 1,
-    "best": null,
-    "bestAlbum": 99,
-    "top": {
-     "kind": "album",
-     "rank": 99,
-     "title": "Born to Die",
-     "url": "https://music.apple.com/us/album/born-to-die/1440811595",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/d9/63/5fd96387-45fa-6b94-afd8-7b2c4a24a93b/11UMGIM38959.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 2,
-   "lastfm": {
-    "rank": 16,
-    "listeners": 47827
-   }
-  },
-  {
-   "name": "Jorge Rivera-Herrans",
-   "mbid": "7c12b436-0fa3-473a-b908-6b7c1c9a5f24",
-   "source": "lastfm",
-   "genre": "electronic",
-   "lastfm": {
-    "rank": 926,
-    "listeners": 5575,
-    "allTime": 382331,
-    "ratio": 14.6
-   },
-   "score": 2
-  },
-  {
-   "name": "The Killers",
-   "mbid": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
-   "appleId": "6483093",
-   "source": "apple",
-   "genre": "rock",
-   "apple": {
-    "points": 1,
-    "songs": 1,
-    "albums": 0,
-    "best": 100,
-    "bestAlbum": null,
-    "top": {
-     "kind": "song",
-     "rank": 100,
-     "title": "Mr. Brightside",
-     "url": "https://music.apple.com/us/album/mr-brightside/1526194184?i=1526194192",
-     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg"
-    }
-   },
-   "score": 1,
-   "lastfm": {
-    "rank": 84,
-    "listeners": 25727
-   }
+   "score": 1
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:05:57.543Z",
+  "generatedAt": "2026-12-02T07:16:14.641Z",
   "rule": "Top 5 cosigners of each roster artist, plus everyone in data/trending.json and data/rising.json (light pages)",
   "artists": [
     {
@@ -192,7 +192,7 @@
         "lastfm": "Metric"
       },
       "caveats": {
-        "deezer": "Deezer page has 625 fans vs 3,033,892 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 625 fans vs 3,036,298 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "cosignerOf": [
@@ -280,7 +280,7 @@
         "lastfm": "Skrillex"
       },
       "caveats": {
-        "deezer": "Deezer page has 3 fans vs 3,088,245 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3 fans vs 3,089,540 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "cosignerOf": [
@@ -387,7 +387,7 @@
         "lastfm": "Eyedress"
       },
       "caveats": {
-        "deezer": "Deezer page has 71 fans vs 2,385,246 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 71 fans vs 2,387,932 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "cosignerOf": [
@@ -528,7 +528,7 @@
         "lastfm": "JID"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,684 fans vs 1,454,349 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3,684 fans vs 1,455,268 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "cosignerOf": [
@@ -786,7 +786,6 @@
         "lastfm": "Ninajirachi"
       },
       "extended": true,
-      "trending": true,
       "rising": true,
       "cosignerOf": [
         "porter-robinson"
@@ -805,7 +804,7 @@
         "lastfm": "Totally Enormous Extinct Dinosaurs"
       },
       "caveats": {
-        "deezer": "Deezer page has 6 fans vs 457,764 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 6 fans vs 457,766 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "cosignerOf": [
@@ -876,11 +875,10 @@
         "lastfm": "Morgan Wallen"
       },
       "caveats": {
-        "deezer": "Deezer page has 1,154 fans vs 1,069,798 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 1,154 fans vs 1,072,819 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
-      "rising": true,
       "cosignerOf": []
     },
     {
@@ -933,6 +931,22 @@
       "cosignerOf": []
     },
     {
+      "id": "sza",
+      "name": "SZA",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "272989c8-5535-492d-a25c-9f58803e027f",
+        "wikidata": "Q16210722",
+        "spotify": "7tYKF4w9nC0nq9CsPZTHyP",
+        "deezer": "5531258",
+        "lastfm": "SZA"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
       "id": "noah-kahan",
       "name": "Noah Kahan",
       "genre": null,
@@ -950,16 +964,16 @@
       "cosignerOf": []
     },
     {
-      "id": "sza",
-      "name": "SZA",
+      "id": "karol-g",
+      "name": "KAROL G",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "272989c8-5535-492d-a25c-9f58803e027f",
-        "wikidata": "Q16210722",
-        "spotify": "7tYKF4w9nC0nq9CsPZTHyP",
-        "deezer": "5531258",
-        "lastfm": "SZA"
+        "musicbrainz": "de22adae-f8ac-414f-b653-b0162611bd60",
+        "wikidata": "Q22001324",
+        "spotify": "790FomKkXshlbRYZFtlgla",
+        "deezer": "5297021",
+        "lastfm": "KAROL G"
       },
       "extended": true,
       "trending": true,
@@ -998,16 +1012,16 @@
       "cosignerOf": []
     },
     {
-      "id": "karol-g",
-      "name": "KAROL G",
+      "id": "rod-wave",
+      "name": "Rod Wave",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "de22adae-f8ac-414f-b653-b0162611bd60",
-        "wikidata": "Q22001324",
-        "spotify": "790FomKkXshlbRYZFtlgla",
-        "deezer": "5297021",
-        "lastfm": "KAROL G"
+        "musicbrainz": "cb3d3e49-bf08-4cdb-bfa8-4dc7c458cea1",
+        "wikidata": "Q78754352",
+        "spotify": "45TgXXqMDdF8BkjA83OM7z",
+        "deezer": "12919475",
+        "lastfm": "Rod Wave"
       },
       "extended": true,
       "trending": true,
@@ -1030,38 +1044,6 @@
       "cosignerOf": []
     },
     {
-      "id": "zach-bryan",
-      "name": "Zach Bryan",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "51e90731-08c0-4f60-89b6-5b78e5844de8",
-        "wikidata": "Q106770023",
-        "spotify": "40ZNYROS4zLfyyBSs2PGe2",
-        "deezer": "71855892",
-        "lastfm": "Zach Bryan"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "rod-wave",
-      "name": "Rod Wave",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "cb3d3e49-bf08-4cdb-bfa8-4dc7c458cea1",
-        "wikidata": "Q78754352",
-        "spotify": "45TgXXqMDdF8BkjA83OM7z",
-        "deezer": "12919475",
-        "lastfm": "Rod Wave"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
       "id": "mariah-carey",
       "name": "Mariah Carey",
       "genre": null,
@@ -1072,6 +1054,22 @@
         "spotify": "4iHNK0tOyZPYnBU7nGAgpQ",
         "deezer": "65",
         "lastfm": "Mariah Carey"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "zach-bryan",
+      "name": "Zach Bryan",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "51e90731-08c0-4f60-89b6-5b78e5844de8",
+        "wikidata": "Q106770023",
+        "spotify": "40ZNYROS4zLfyyBSs2PGe2",
+        "deezer": "71855892",
+        "lastfm": "Zach Bryan"
       },
       "extended": true,
       "trending": true,
@@ -1094,16 +1092,32 @@
       "cosignerOf": []
     },
     {
-      "id": "yfn-lucci",
-      "name": "YFN Lucci",
+      "id": "olivia-dean",
+      "name": "Olivia Dean",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "93cc3f11-751a-48d4-aaaf-ebad6cd0526d",
-        "wikidata": "Q28000403",
-        "spotify": "5Berubt6ysOy2LCMyqhmXP",
-        "deezer": "7349332",
-        "lastfm": "YFN Lucci"
+        "musicbrainz": "15e0d608-0869-429b-898d-3d8db3ecedd5",
+        "wikidata": "Q108106738",
+        "spotify": "00x1fYSGhdqScXBRpSj3DW",
+        "deezer": "75659582",
+        "lastfm": "Olivia Dean"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "don-toliver",
+      "name": "Don Toliver",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "a0723a3c-4135-438e-85c5-012712144ede",
+        "wikidata": "Q56513383",
+        "spotify": "4Gso3d4CscCijv0lmajZWs",
+        "deezer": "13631667",
+        "lastfm": "Don Toliver"
       },
       "extended": true,
       "trending": true,
@@ -1126,6 +1140,22 @@
       "cosignerOf": []
     },
     {
+      "id": "justin-bieber",
+      "name": "Justin Bieber",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "wikidata": "Q34086",
+        "spotify": "1uNFoZAHBGtllmzznpCI3s",
+        "deezer": "288166",
+        "lastfm": "Justin Bieber"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
       "id": "kelly-clarkson",
       "name": "Kelly Clarkson",
       "genre": null,
@@ -1138,7 +1168,39 @@
         "lastfm": "Kelly Clarkson"
       },
       "caveats": {
-        "deezer": "Deezer page has 69 fans vs 4,666,900 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 69 fans vs 4,671,493 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "yfn-lucci",
+      "name": "YFN Lucci",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "93cc3f11-751a-48d4-aaaf-ebad6cd0526d",
+        "wikidata": "Q28000403",
+        "spotify": "5Berubt6ysOy2LCMyqhmXP",
+        "deezer": "7349332",
+        "lastfm": "YFN Lucci"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "youngboy-never-broke-again",
+      "name": "YoungBoy Never Broke Again",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "127d8614-0876-4408-886c-6f110b047a78",
+        "wikidata": "Q36490532",
+        "spotify": "7wlFDEWiM5OoIAt8RSli8b",
+        "deezer": "11279454",
+        "lastfm": "YoungBoy Never Broke Again"
       },
       "extended": true,
       "trending": true,
@@ -1155,22 +1217,6 @@
         "spotify": "5ZS223C6JyBfXasXxrRqOk",
         "deezer": "3841221",
         "lastfm": "Jhené Aiko"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "justin-bieber",
-      "name": "Justin Bieber",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e0140a67-e4d1-4f13-8a01-364355bee46e",
-        "wikidata": "Q34086",
-        "spotify": "1uNFoZAHBGtllmzznpCI3s",
-        "deezer": "288166",
-        "lastfm": "Justin Bieber"
       },
       "extended": true,
       "trending": true,
@@ -1194,32 +1240,16 @@
       "cosignerOf": []
     },
     {
-      "id": "olivia-dean",
-      "name": "Olivia Dean",
+      "id": "bobby-helms",
+      "name": "Bobby Helms",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "15e0d608-0869-429b-898d-3d8db3ecedd5",
-        "wikidata": "Q108106738",
-        "spotify": "00x1fYSGhdqScXBRpSj3DW",
-        "deezer": "75659582",
-        "lastfm": "Olivia Dean"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "youngboy-never-broke-again",
-      "name": "YoungBoy Never Broke Again",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "127d8614-0876-4408-886c-6f110b047a78",
-        "wikidata": "Q36490532",
-        "spotify": "7wlFDEWiM5OoIAt8RSli8b",
-        "deezer": "11279454",
-        "lastfm": "YoungBoy Never Broke Again"
+        "musicbrainz": "502b3244-0f7d-470c-99e9-b17fe6bcaabf",
+        "wikidata": "Q888554",
+        "spotify": "38EmEgXkgK51MT2tPY0EoC",
+        "deezer": "16032",
+        "lastfm": "Bobby Helms"
       },
       "extended": true,
       "trending": true,
@@ -1238,55 +1268,23 @@
         "lastfm": "Anuel AA"
       },
       "caveats": {
-        "deezer": "Deezer page has 67 fans vs 665,696 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 67 fans vs 667,552 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "don-toliver",
-      "name": "Don Toliver",
+      "id": "bad-bunny",
+      "name": "Bad Bunny",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "a0723a3c-4135-438e-85c5-012712144ede",
-        "wikidata": "Q56513383",
-        "spotify": "4Gso3d4CscCijv0lmajZWs",
-        "deezer": "13631667",
-        "lastfm": "Don Toliver"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "deftones",
-      "name": "Deftones",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
-        "wikidata": "Q485039",
-        "spotify": "6Ghvu1VvMGScGpOUJBAHNH",
-        "deezer": "535",
-        "lastfm": "Deftones"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "bobby-helms",
-      "name": "Bobby Helms",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "502b3244-0f7d-470c-99e9-b17fe6bcaabf",
-        "wikidata": "Q888554",
-        "spotify": "38EmEgXkgK51MT2tPY0EoC",
-        "deezer": "16032",
-        "lastfm": "Bobby Helms"
+        "musicbrainz": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+        "wikidata": "Q44333953",
+        "spotify": "4q3ewBCX7sLwd24euuV69X",
+        "deezer": "10583405",
+        "lastfm": "Bad Bunny"
       },
       "extended": true,
       "trending": true,
@@ -1303,57 +1301,6 @@
         "spotify": "7CyeXFnOrfC1N6z4naIpgo",
         "deezer": "2334",
         "lastfm": "The Ronettes"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "charli-xcx",
-      "name": "Charli xcx",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
-        "wikidata": "Q5084390",
-        "spotify": "25uiPmTg16RbhZWAqwLBy5",
-        "deezer": "1462230",
-        "lastfm": "Charli xcx"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "nat-king-cole",
-      "name": "Nat King Cole",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
-        "wikidata": "Q137042",
-        "spotify": "7v4imS0moSyGdXyLgVTIV7",
-        "deezer": "160448",
-        "lastfm": "Nat King Cole"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 5,429 fans vs 3,117,329 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "tv-girl",
-      "name": "TV Girl",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "38f0c7ac-46eb-49ca-b3ab-c785ccd05a60",
-        "wikidata": "Q18712591",
-        "spotify": "0Y6dVaC9DZtPNH4591M42W",
-        "deezer": "1683410",
-        "lastfm": "TV Girl"
       },
       "extended": true,
       "trending": true,
@@ -1393,16 +1340,19 @@
       "cosignerOf": []
     },
     {
-      "id": "pierce-the-veil",
-      "name": "Pierce the Veil",
+      "id": "nat-king-cole",
+      "name": "Nat King Cole",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
-        "wikidata": "Q1169219",
-        "spotify": "4iJLPqClelZOBCBifm8Fzv",
-        "deezer": "396349",
-        "lastfm": "Pierce the Veil"
+        "musicbrainz": "fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+        "wikidata": "Q137042",
+        "spotify": "7v4imS0moSyGdXyLgVTIV7",
+        "deezer": "160448",
+        "lastfm": "Nat King Cole"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 5,428 fans vs 3,120,379 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
@@ -1421,7 +1371,7 @@
         "lastfm": "Vince Guaraldi Trio"
       },
       "caveats": {
-        "deezer": "Deezer page has 12,007 fans vs 1,289,817 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 12,014 fans vs 1,292,309 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
@@ -1492,48 +1442,16 @@
       "cosignerOf": []
     },
     {
-      "id": "title-fight",
-      "name": "Title Fight",
+      "id": "gracie-abrams",
+      "name": "Gracie Abrams",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "1154d345-8061-4d04-a52a-6214288523ac",
-        "wikidata": "Q1664881",
-        "spotify": "2CnhqfjUG0qzsru0SMuhrk",
-        "deezer": "389540",
-        "lastfm": "Title Fight"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "bad-bunny",
-      "name": "Bad Bunny",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
-        "wikidata": "Q44333953",
-        "spotify": "4q3ewBCX7sLwd24euuV69X",
-        "deezer": "10583405",
-        "lastfm": "Bad Bunny"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "che",
-      "name": "Che",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e10ddbc5-dcae-4bbb-8a32-4c9a7228bfab",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "Che"
+        "musicbrainz": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
+        "wikidata": "Q106301562",
+        "spotify": "4tuJ0bMpJh08umKkEXKUI5",
+        "deezer": "64874492",
+        "lastfm": "Gracie Abrams"
       },
       "extended": true,
       "trending": true,
@@ -1556,32 +1474,16 @@
       "cosignerOf": []
     },
     {
-      "id": "gracie-abrams",
-      "name": "Gracie Abrams",
+      "id": "steve-lacy",
+      "name": "Steve Lacy",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
-        "wikidata": "Q106301562",
-        "spotify": "4tuJ0bMpJh08umKkEXKUI5",
-        "deezer": "64874492",
-        "lastfm": "Gracie Abrams"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "sleeping-with-sirens",
-      "name": "Sleeping With Sirens",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
-        "wikidata": "Q1972270",
-        "spotify": "3N8Hy6xQnQv1F1XCiyGQqA",
-        "deezer": "389588",
-        "lastfm": "Sleeping With Sirens"
+        "musicbrainz": "b29020d6-5dbf-4c99-b16f-c009f8a712ff",
+        "wikidata": "Q56733980",
+        "spotify": "57vWImR43h4CaDao012Ofp",
+        "deezer": "65574",
+        "lastfm": "Steve Lacy"
       },
       "extended": true,
       "trending": true,
@@ -1604,71 +1506,6 @@
       "cosignerOf": []
     },
     {
-      "id": "the-living-tombstone",
-      "name": "The Living Tombstone",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "3f6ee55e-d523-4dd8-a027-7a6af9909ae1",
-        "wikidata": "Q111265510",
-        "spotify": "0I6yADrmeyvw66g7yjkqIF",
-        "deezer": "4845061",
-        "lastfm": "The Living Tombstone"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "steve-lacy",
-      "name": "Steve Lacy",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "b29020d6-5dbf-4c99-b16f-c009f8a712ff",
-        "wikidata": "Q56733980",
-        "spotify": "57vWImR43h4CaDao012Ofp",
-        "deezer": "65574",
-        "lastfm": "Steve Lacy"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "katseye",
-      "name": "KATSEYE",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
-        "wikidata": "Q123480242",
-        "spotify": "3c0gDdb9lhnHGFtP4prQpn",
-        "deezer": "271210292",
-        "lastfm": "KATSEYE"
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "toby-fox",
-      "name": "Toby Fox",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
-        "wikidata": "Q23919389",
-        "spotify": "57DlMWmbVIf2ssJ8QBpBau",
-        "deezer": "10468691",
-        "lastfm": "Toby Fox"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
       "id": "sleeptherapy",
       "name": "SleepTherapy",
       "genre": null,
@@ -1681,26 +1518,23 @@
         "lastfm": "SleepTherapy"
       },
       "caveats": {
-        "deezer": "Deezer page has 696 fans vs 88,056 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 696 fans vs 88,105 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "darlene-love",
-      "name": "Darlene Love",
+      "id": "partynextdoor",
+      "name": "PARTYNEXTDOOR",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "af953ba2-283b-41ef-93bc-b4cfc5feeebc",
-        "wikidata": "Q270762",
-        "spotify": "391oLRVmoTkumiN79HkTWu",
-        "deezer": "2340",
-        "lastfm": "Darlene Love"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 5,390 fans vs 1,091,653 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "musicbrainz": "f23ef341-33bd-47c1-b83c-846a78581f05",
+        "wikidata": "Q15929398",
+        "spotify": "2HPaUgqeutzr3jx5a9WyDV",
+        "deezer": "4925172",
+        "lastfm": "PARTYNEXTDOOR"
       },
       "extended": true,
       "trending": true,
@@ -1724,36 +1558,19 @@
       "cosignerOf": []
     },
     {
-      "id": "snow-strippers",
-      "name": "Snow Strippers",
+      "id": "darlene-love",
+      "name": "Darlene Love",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "33243fef-ce1a-4ba7-a81e-ec72e4c5029a",
-        "wikidata": null,
-        "spotify": "6TsAG8Ve1icEC8ydeHm3C8",
-        "deezer": "152418882",
-        "lastfm": "Snow Strippers"
+        "musicbrainz": "af953ba2-283b-41ef-93bc-b4cfc5feeebc",
+        "wikidata": "Q270762",
+        "spotify": "391oLRVmoTkumiN79HkTWu",
+        "deezer": "2340",
+        "lastfm": "Darlene Love"
       },
       "caveats": {
-        "deezer": "Deezer page has 10,273 fans vs 1,060,397 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "babyface-ray",
-      "name": "Babyface Ray",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da",
-        "wikidata": "Q115098502",
-        "spotify": "3zZ88AwlTwfCJkowsFCvLA",
-        "deezer": "7973524",
-        "lastfm": "Babyface Ray"
+        "deezer": "Deezer page has 5,391 fans vs 1,095,523 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
@@ -1776,22 +1593,6 @@
       "cosignerOf": []
     },
     {
-      "id": "ayesha-erotica",
-      "name": "Ayesha Erotica",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "de5d7601-f6fa-4efa-ae3f-7005a2b89a1b",
-        "wikidata": "Q123092357",
-        "spotify": "7M5pDtJpCdnftEQZtczYco",
-        "deezer": "11143826",
-        "lastfm": "Ayesha Erotica"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
       "id": "burl-ives",
       "name": "Burl Ives",
       "genre": null,
@@ -1802,38 +1603,6 @@
         "spotify": "0MHgLfmQdutffmvWe5XBTN",
         "deezer": "15612",
         "lastfm": "Burl Ives"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "partynextdoor",
-      "name": "PARTYNEXTDOOR",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "f23ef341-33bd-47c1-b83c-846a78581f05",
-        "wikidata": "Q15929398",
-        "spotify": "2HPaUgqeutzr3jx5a9WyDV",
-        "deezer": "4925172",
-        "lastfm": "PARTYNEXTDOOR"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "6lack",
-      "name": "6LACK",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
-        "wikidata": "Q27886640",
-        "spotify": "4IVAbR2w4JJNJDDRFP3E83",
-        "deezer": "10375188",
-        "lastfm": "6LACK"
       },
       "extended": true,
       "trending": true,
@@ -1856,97 +1625,16 @@
       "cosignerOf": []
     },
     {
-      "id": "fontaines-d-c",
-      "name": "Fontaines D.C.",
+      "id": "babyface-ray",
+      "name": "Babyface Ray",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
-        "wikidata": "Q65056403",
-        "spotify": "3SXwqSqAoBz9WCI9PDQzY6",
-        "deezer": "14175163",
-        "lastfm": "Fontaines D.C."
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "frank-ocean",
-      "name": "Frank Ocean",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e520459c-dff4-491d-a6e4-c97be35e0044",
-        "wikidata": "Q357645",
-        "spotify": "2h93pZq0e7k5yf4dywlkpM",
-        "deezer": "1350335",
-        "lastfm": "Frank Ocean"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "dan-shay",
-      "name": "Dan + Shay",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "33cf3954-10af-4dcb-985f-9420d1fa4168",
-        "wikidata": "Q16959408",
-        "spotify": "7z5WFjZAIYejWy0NI5lv4T",
-        "deezer": "5112746",
-        "lastfm": "Dan + Shay"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "modern-baseball",
-      "name": "Modern Baseball",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e3513b4f-2a13-45f5-8ead-e79b1af0bf68",
-        "wikidata": "Q16952970",
-        "spotify": "1HxXNvsraqrsgfmju1yKk8",
-        "deezer": "5451768",
-        "lastfm": "Modern Baseball"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "sienna-spiro",
-      "name": "Sienna Spiro",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "ea696191-407a-4bf2-8302-7e05f6c163c5",
-        "wikidata": "Q131631266",
-        "spotify": "02gSuSAWEdWa5UOvqzjX6v",
-        "deezer": "265272032",
-        "lastfm": "Sienna Spiro"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "loathe",
-      "name": "Loathe",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e9ea0fbc-ccc7-4e98-9290-0a41aa848fa2",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "Loathe"
+        "musicbrainz": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da",
+        "wikidata": "Q115098502",
+        "spotify": "3zZ88AwlTwfCJkowsFCvLA",
+        "deezer": "7973524",
+        "lastfm": "Babyface Ray"
       },
       "extended": true,
       "trending": true,
@@ -1970,48 +1658,16 @@
       "cosignerOf": []
     },
     {
-      "id": "eagles",
-      "name": "Eagles",
+      "id": "frank-ocean",
+      "name": "Frank Ocean",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "f46bd570-5768-462e-b84c-c7c993bbf47e",
-        "wikidata": "Q189635",
-        "spotify": "0ECwFtbIWEVNwjlrfc6xoL",
-        "deezer": "210",
-        "lastfm": "Eagles"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "superheaven",
-      "name": "Superheaven",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "16f7e748-59b4-4705-959c-9276be0ebf6a",
-        "wikidata": "Q19881990",
-        "spotify": "1IHjrY7ygKbmLVoUV1VcXc",
-        "deezer": "6139052",
-        "lastfm": "Superheaven"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "gene-autry",
-      "name": "Gene Autry",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "675b7627-6b5d-4a46-a728-785cb24a299e",
-        "wikidata": "Q342723",
-        "spotify": "5ixB75BQR3ADoWQkcHQJTs",
-        "deezer": "16401",
-        "lastfm": "Gene Autry"
+        "musicbrainz": "e520459c-dff4-491d-a6e4-c97be35e0044",
+        "wikidata": "Q357645",
+        "spotify": "2h93pZq0e7k5yf4dywlkpM",
+        "deezer": "1350335",
+        "lastfm": "Frank Ocean"
       },
       "extended": true,
       "trending": true,
@@ -2034,19 +1690,36 @@
       "cosignerOf": []
     },
     {
-      "id": "mom-jeans",
-      "name": "Mom Jeans.",
+      "id": "donny-hathaway",
+      "name": "Donny Hathaway",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "65e60a4a-4e52-48b3-ade4-bdfed2c94b3e",
-        "wikidata": "Q48799368",
-        "spotify": "6PsktPFR0UZptKdSqmlS5h",
-        "deezer": "13336375",
-        "lastfm": "Mom Jeans."
+        "musicbrainz": "3f6ae36d-ffdb-40cf-98e6-8023cb1c41c9",
+        "wikidata": "Q507864",
+        "spotify": "0HU0U9kdXEHZVxUNbuQe8S",
+        "deezer": "4613",
+        "lastfm": "Donny Hathaway"
       },
       "extended": true,
       "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "sienna-spiro",
+      "name": "Sienna Spiro",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "ea696191-407a-4bf2-8302-7e05f6c163c5",
+        "wikidata": "Q131631266",
+        "spotify": "02gSuSAWEdWa5UOvqzjX6v",
+        "deezer": "265272032",
+        "lastfm": "Sienna Spiro"
+      },
+      "extended": true,
+      "trending": true,
+      "rising": true,
       "cosignerOf": []
     },
     {
@@ -2066,99 +1739,67 @@
       "cosignerOf": []
     },
     {
-      "id": "donny-hathaway",
-      "name": "Donny Hathaway",
+      "id": "6lack",
+      "name": "6LACK",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "3f6ae36d-ffdb-40cf-98e6-8023cb1c41c9",
-        "wikidata": "Q507864",
-        "spotify": "0HU0U9kdXEHZVxUNbuQe8S",
-        "deezer": "4613",
-        "lastfm": "Donny Hathaway"
+        "musicbrainz": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
+        "wikidata": "Q27886640",
+        "spotify": "4IVAbR2w4JJNJDDRFP3E83",
+        "deezer": "10375188",
+        "lastfm": "6LACK"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "kmfdm",
-      "name": "KMFDM",
+      "id": "dan-shay",
+      "name": "Dan + Shay",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "45074d7c-5307-44a8-854f-ae072e1622ae",
-        "wikidata": "Q1351424",
-        "spotify": "3V4IvzRQYP5mzuVtkcHgVa",
-        "deezer": "2109",
-        "lastfm": "KMFDM"
+        "musicbrainz": "33cf3954-10af-4dcb-985f-9420d1fa4168",
+        "wikidata": "Q16959408",
+        "spotify": "7z5WFjZAIYejWy0NI5lv4T",
+        "deezer": "5112746",
+        "lastfm": "Dan + Shay"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "hum",
-      "name": "Hum",
+      "id": "gene-autry",
+      "name": "Gene Autry",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "04c5ca8a-4afa-4031-aced-6357440dbc25",
-        "wikidata": "Q2839847",
-        "spotify": "6sM2JCBjZprP7JLMTZZSxX",
-        "deezer": "10736",
-        "lastfm": "Hum"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "offset",
-      "name": "Offset",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
-        "wikidata": "Q30612480",
-        "spotify": "4DdkRBBYG6Yk9Ka8tdJ9BW",
-        "deezer": "68334",
-        "lastfm": "Offset"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "bryson-tiller",
-      "name": "Bryson Tiller",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-        "wikidata": "Q21066641",
-        "spotify": "2EMAnMvWE2eb56ToJVfCWs",
-        "deezer": "341718001",
-        "lastfm": "Bryson Tiller"
+        "musicbrainz": "675b7627-6b5d-4a46-a728-785cb24a299e",
+        "wikidata": "Q342723",
+        "spotify": "5ixB75BQR3ADoWQkcHQJTs",
+        "deezer": "16401",
+        "lastfm": "Gene Autry"
       },
       "caveats": {
-        "deezer": "Deezer page has 12 fans vs 1,825,615 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 4,862 fans vs 924,763 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "sleep-token",
-      "name": "Sleep Token",
+      "id": "chuck-berry",
+      "name": "Chuck Berry",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "775ad383-ac2d-479a-af9d-b561442cb749",
-        "wikidata": "Q96405837",
-        "spotify": "2n2RSaZqBuUUukhbLlpnE6",
-        "deezer": "11025166",
-        "lastfm": "Sleep Token"
+        "musicbrainz": "592a3b6d-c42b-4567-99c9-ecf63bd66499",
+        "wikidata": "Q5921",
+        "spotify": "293zczrfYafIItmnmM3coR",
+        "deezer": "2833",
+        "lastfm": "Chuck Berry"
       },
       "extended": true,
       "trending": true,
@@ -2197,89 +1838,54 @@
       "cosignerOf": []
     },
     {
-      "id": "a-heartwell-ending",
-      "name": "A Heartwell Ending",
+      "id": "eagles",
+      "name": "Eagles",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "6eaccab1-e6b0-42f3-87ee-6163d6f662dc",
-        "wikidata": null,
-        "spotify": "0F7x26QGWIimVu4XnOiXkA",
-        "deezer": null,
-        "lastfm": "A Heartwell Ending"
+        "musicbrainz": "f46bd570-5768-462e-b84c-c7c993bbf47e",
+        "wikidata": "Q189635",
+        "spotify": "0ECwFtbIWEVNwjlrfc6xoL",
+        "deezer": "210",
+        "lastfm": "Eagles"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "chuck-berry",
-      "name": "Chuck Berry",
+      "id": "bryson-tiller",
+      "name": "Bryson Tiller",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "592a3b6d-c42b-4567-99c9-ecf63bd66499",
-        "wikidata": "Q5921",
-        "spotify": "293zczrfYafIItmnmM3coR",
-        "deezer": "2833",
-        "lastfm": "Chuck Berry"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "bassvictim",
-      "name": "bassvictim",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "4de1756c-e988-4f9f-87bf-bae46f56fefe",
-        "wikidata": "Q138058344",
-        "spotify": "7f8ydynRRnrJBqWxevKLcM",
-        "deezer": "247998312",
-        "lastfm": "bassvictim"
+        "musicbrainz": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+        "wikidata": "Q21066641",
+        "spotify": "2EMAnMvWE2eb56ToJVfCWs",
+        "deezer": "341718001",
+        "lastfm": "Bryson Tiller"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,000 fans vs 367,172 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 12 fans vs 1,827,839 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
-      "rising": true,
       "cosignerOf": []
     },
     {
-      "id": "stella-lefty",
-      "name": "STELLA LEFTY",
+      "id": "offset",
+      "name": "Offset",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "e881b225-42b1-41d9-9d5e-eff55568585b",
-        "wikidata": "Q139917009",
-        "spotify": "6hp2uD84OrQ3u3ukmTjLz2",
-        "deezer": "181157207",
-        "lastfm": "Stella Lefty"
+        "musicbrainz": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
+        "wikidata": "Q30612480",
+        "spotify": "4DdkRBBYG6Yk9Ka8tdJ9BW",
+        "deezer": "68334",
+        "lastfm": "Offset"
       },
       "extended": true,
       "trending": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "dazey-and-the-scouts",
-      "name": "Dazey and the Scouts",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "a7fd3cbf-15cc-4a8a-b59f-587b5784feb2",
-        "wikidata": null,
-        "spotify": "3J8YGHzxEZzHRYVxGmQCvJ",
-        "deezer": null,
-        "lastfm": "Dazey and the Scouts"
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
       "cosignerOf": []
     },
     {
@@ -2315,39 +1921,19 @@
       "cosignerOf": []
     },
     {
-      "id": "latto",
-      "name": "Latto",
+      "id": "lil-durk",
+      "name": "Lil Durk",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "355cc194-b8db-4af2-8678-c7ad54213f4b",
-        "wikidata": "Q65029930",
-        "spotify": "3MdXrJWsbVzdn6fe5JYkSQ",
-        "deezer": "223069705",
-        "lastfm": "Latto"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 22 fans vs 1,003,131 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "musicbrainz": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
+        "wikidata": "Q2899818",
+        "spotify": "3hcs9uc56yIGFCSy9leWe7",
+        "deezer": "3977201",
+        "lastfm": "Lil Durk"
       },
       "extended": true,
       "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "fcukers",
-      "name": "Fcukers",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
-        "wikidata": "Q130223625",
-        "spotify": "3UtzOHYm3lQALkKzVD4wyO",
-        "deezer": "207442797",
-        "lastfm": "Fcukers"
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
       "cosignerOf": []
     },
     {
@@ -2361,6 +1947,42 @@
         "spotify": "0ys2OFYzWYB5hRDLCsBqxt",
         "deezer": "13916083",
         "lastfm": "Fuerza Regida"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "stella-lefty",
+      "name": "STELLA LEFTY",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "e881b225-42b1-41d9-9d5e-eff55568585b",
+        "wikidata": "Q139917009",
+        "spotify": "6hp2uD84OrQ3u3ukmTjLz2",
+        "deezer": "181157207",
+        "lastfm": "Stella Lefty"
+      },
+      "extended": true,
+      "trending": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "latto",
+      "name": "Latto",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "355cc194-b8db-4af2-8678-c7ad54213f4b",
+        "wikidata": "Q65029930",
+        "spotify": "3MdXrJWsbVzdn6fe5JYkSQ",
+        "deezer": "223069705",
+        "lastfm": "Latto"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 22 fans vs 1,004,611 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "trending": true,
@@ -2383,172 +2005,6 @@
       "cosignerOf": []
     },
     {
-      "id": "black-country-new-road",
-      "name": "Black Country, New Road",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "e9403d9c-329b-4108-a26f-564159d441d9",
-        "wikidata": "Q66759333",
-        "spotify": "3PP6ghmOlDl2jaKaH0avUN",
-        "deezer": "57777292",
-        "lastfm": "Black Country, New Road"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "snoh-aalegra",
-      "name": "Snoh Aalegra",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "636e0fb6-f2ad-45fc-b385-4d994665e7e3",
-        "wikidata": "Q4970416",
-        "spotify": "1A9o3Ljt67pFZ89YtPPL5X",
-        "deezer": "6068162",
-        "lastfm": "Snoh Aalegra"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "katy-perry",
-      "name": "Katy Perry",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "122d63fc-8671-43e4-9752-34e846d62a9c",
-        "wikidata": "Q42493",
-        "spotify": "6jJ0s89eD6GaHleKKya26X",
-        "deezer": "144227",
-        "lastfm": "Katy Perry"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "her-words-kill",
-      "name": "Her Words Kill",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "9663449a-b469-4c85-b1b9-6c0d8c5ccfd1",
-        "wikidata": null,
-        "spotify": "1QywY8Wu8fwOk929Rs4uAd",
-        "deezer": "182733347",
-        "lastfm": "Her Words Kill"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 1,582 fans vs 273,094 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "lil-durk",
-      "name": "Lil Durk",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
-        "wikidata": "Q2899818",
-        "spotify": "3hcs9uc56yIGFCSy9leWe7",
-        "deezer": "3977201",
-        "lastfm": "Lil Durk"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "pentatonix",
-      "name": "Pentatonix",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
-        "wikidata": "Q3374926",
-        "spotify": "26AHtbjWKiwYzsoGoUZq53",
-        "deezer": "1534419",
-        "lastfm": "Pentatonix"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "the-hellp",
-      "name": "The Hellp",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "ca204bac-2768-4d6f-a5e4-8e8f9080817b",
-        "wikidata": null,
-        "spotify": "5DslL3PUa3BcRlCCEP64A4",
-        "deezer": "67354302",
-        "lastfm": "The Hellp"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 2,784 fans vs 486,317 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "bing-crosby",
-      "name": "Bing Crosby",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "2437980f-513a-44fc-80f1-b90d9d7fcf8f",
-        "wikidata": "Q72984",
-        "spotify": "6ZjFtWeHP9XN7FeKSUe80S",
-        "deezer": "614",
-        "lastfm": "Bing Crosby"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "oklou",
-      "name": "Oklou",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "13e2db47-3010-48b8-a8b9-667551f37119",
-        "wikidata": "Q64746371",
-        "spotify": "6dNdRaKppFJ5vT29LnuHWZ",
-        "deezer": "11060562",
-        "lastfm": "Oklou"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "babytron",
-      "name": "BabyTron",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "dc1e73d5-4ff6-4c40-bbd6-493f4dd0d047",
-        "wikidata": "Q114297165",
-        "spotify": "0sKsReKseslDlhxmbN6wLk",
-        "deezer": "68856692",
-        "lastfm": "BabyTron"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
       "id": "sabrina-carpenter",
       "name": "Sabrina Carpenter",
       "genre": null,
@@ -2559,74 +2015,6 @@
         "spotify": "74KM79TiuVKeVCqs8QtB0B",
         "deezer": "1176900",
         "lastfm": "Sabrina Carpenter"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "nova-charisma",
-      "name": "Nova Charisma",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "b1fb0426-e853-4cdd-b0c3-46764a452114",
-        "wikidata": null,
-        "spotify": "38eA1ThaS4uXfJjh8N8OaX",
-        "deezer": "71000492",
-        "lastfm": "Nova Charisma"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 596 fans vs 116,822 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "trending": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "jack-harlow",
-      "name": "Jack Harlow",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "134cb0bc-06fa-42f7-8078-b0c858349975",
-        "wikidata": "Q59727812",
-        "spotify": "2LIk90788K0zvyj2JJVwkJ",
-        "deezer": "9093938",
-        "lastfm": "Jack Harlow"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "clarion",
-      "name": "Clarion",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "a502b211-d923-4adc-8bfb-23473cc84523",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "Clarion"
-      },
-      "extended": true,
-      "trending": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "billie-eilish",
-      "name": "Billie Eilish",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
-        "wikidata": "Q29564107",
-        "spotify": "6qqNVTkY8uBg9cP3Jd7DAH",
-        "deezer": "9635624",
-        "lastfm": "Billie Eilish"
       },
       "extended": true,
       "trending": true,
@@ -2649,48 +2037,64 @@
       "cosignerOf": []
     },
     {
-      "id": "tigers-jaw",
-      "name": "Tigers Jaw",
+      "id": "pentatonix",
+      "name": "Pentatonix",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
-        "wikidata": "Q7801565",
-        "spotify": "0tLaqkKW7K6tc3QF9SM0M8",
-        "deezer": "419677",
-        "lastfm": "Tigers Jaw"
+        "musicbrainz": "79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
+        "wikidata": "Q3374926",
+        "spotify": "26AHtbjWKiwYzsoGoUZq53",
+        "deezer": "1534419",
+        "lastfm": "Pentatonix"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "the-jacksons",
-      "name": "The Jacksons",
+      "id": "bts",
+      "name": "BTS",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
-        "wikidata": "Q43267",
-        "spotify": "2yrbLiuBmc9j81lTX3XUuI",
-        "deezer": "75332",
-        "lastfm": "The Jacksons"
+        "musicbrainz": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+        "wikidata": "Q13580495",
+        "spotify": "3Nrfpe0tUJi4K4DXYWgMUX",
+        "deezer": "6982223",
+        "lastfm": "BTS"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "jt-music",
-      "name": "JT Music",
+      "id": "billie-eilish",
+      "name": "Billie Eilish",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "835d26ab-15e3-4db2-8422-20602d72c65e",
-        "wikidata": "Q53121102",
-        "spotify": "5qvrAlKjc0Sqrqz6v2wBGk",
-        "deezer": "11641995",
-        "lastfm": "JT Music"
+        "musicbrainz": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+        "wikidata": "Q29564107",
+        "spotify": "6qqNVTkY8uBg9cP3Jd7DAH",
+        "deezer": "9635624",
+        "lastfm": "Billie Eilish"
+      },
+      "extended": true,
+      "trending": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "katy-perry",
+      "name": "Katy Perry",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "122d63fc-8671-43e4-9752-34e846d62a9c",
+        "wikidata": "Q42493",
+        "spotify": "6jJ0s89eD6GaHleKKya26X",
+        "deezer": "144227",
+        "lastfm": "Katy Perry"
       },
       "extended": true,
       "trending": true,
@@ -2713,84 +2117,83 @@
       "cosignerOf": []
     },
     {
-      "id": "lana-del-rey",
-      "name": "Lana Del Rey",
+      "id": "bing-crosby",
+      "name": "Bing Crosby",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "b7539c32-53e7-4908-bda3-81449c367da6",
-        "wikidata": "Q37150",
-        "spotify": "00FQb4jTyendYWaN8pK0wa",
-        "deezer": "1424821",
-        "lastfm": "Lana Del Rey"
+        "musicbrainz": "2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "wikidata": "Q72984",
+        "spotify": "6ZjFtWeHP9XN7FeKSUe80S",
+        "deezer": "614",
+        "lastfm": "Bing Crosby"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "jorge-rivera-herrans",
-      "name": "Jorge Rivera-Herrans",
+      "id": "the-jacksons",
+      "name": "The Jacksons",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "7c12b436-0fa3-473a-b908-6b7c1c9a5f24",
-        "wikidata": null,
-        "spotify": "2kdmTOXncgNHSuYVMhdd5I",
-        "deezer": "193471597",
-        "lastfm": "Jorge Rivera-Herrans"
+        "musicbrainz": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
+        "wikidata": "Q43267",
+        "spotify": "2yrbLiuBmc9j81lTX3XUuI",
+        "deezer": "75332",
+        "lastfm": "The Jacksons"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "the-killers",
-      "name": "The Killers",
+      "id": "jeezy",
+      "name": "Jeezy",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
-        "wikidata": "Q220730",
-        "spotify": "0C0XlULifJtAgn6ZNCW2eu",
-        "deezer": "897",
-        "lastfm": "The Killers"
+        "musicbrainz": "dcad99e7-3c3e-4c78-bf8a-68203e17da48",
+        "wikidata": "Q342447",
+        "spotify": "4yBK75WVCQXej1p04GWqxH",
+        "deezer": "1338623",
+        "lastfm": "Jeezy"
       },
       "extended": true,
       "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "21-savage",
-      "name": "21 Savage",
+      "id": "chris-brown",
+      "name": "Chris Brown",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "37b2cb82-ef79-4d46-a184-a549450aa231",
-        "wikidata": "Q25095399",
-        "spotify": "1URnnhqYAYcrqrcwql10ft",
-        "deezer": "6853403",
-        "lastfm": "21 Savage"
+        "musicbrainz": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+        "wikidata": "Q155700",
+        "spotify": "7bXgB6jMjp9ATFy66eO08Z",
+        "deezer": "102",
+        "lastfm": "Chris Brown"
       },
       "extended": true,
+      "trending": true,
       "cosignerOf": []
     },
     {
-      "id": "wale",
-      "name": "Wale",
+      "id": "luke-combs",
+      "name": "Luke Combs",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "e34e41f2-f480-45d3-8190-a3ce5ab34fab",
-        "wikidata": "Q458519",
-        "spotify": "67nwj3Y5sZQLl72VNUHEYE",
-        "deezer": "237351991",
-        "lastfm": "Wale"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 11 fans vs 2,378,788 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "musicbrainz": "c20ee61f-071f-4e65-9c81-45ee931a54ce",
+        "wikidata": "Q23884740",
+        "spotify": "718COspgdWOnwOFpJHRZHS",
+        "deezer": "9626504",
+        "lastfm": "Luke Combs"
       },
       "extended": true,
+      "trending": true,
       "cosignerOf": []
     },
     {
@@ -2804,21 +2207,6 @@
         "spotify": "66lH4jAE7pqPlOlzUKbwA0",
         "deezer": "5057",
         "lastfm": "Miranda Lambert"
-      },
-      "extended": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "tim-mcgraw",
-      "name": "Tim McGraw",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "7e5cfc9a-e9e1-46f1-b81a-861b12049488",
-        "wikidata": "Q356487",
-        "spotify": "6roFdX1y5BYSbp60OTJWMd",
-        "deezer": "333",
-        "lastfm": "Tim McGraw"
       },
       "extended": true,
       "cosignerOf": []
@@ -2900,7 +2288,26 @@
         "lastfm": "The Long Faces"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,943 fans vs 570,016 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3,952 fans vs 572,826 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "tiffany-day",
+      "name": "Tiffany Day",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
+        "wikidata": "Q139037843",
+        "spotify": "5D5Qbe1lf3aMnLsPSzXItu",
+        "deezer": "14582191",
+        "lastfm": "Tiffany Day"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 3,549 fans vs 542,843 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -2938,19 +2345,32 @@
       "cosignerOf": []
     },
     {
-      "id": "tiffany-day",
-      "name": "Tiffany Day",
+      "id": "katseye",
+      "name": "KATSEYE",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
-        "wikidata": "Q139037843",
-        "spotify": "5D5Qbe1lf3aMnLsPSzXItu",
-        "deezer": "14582191",
-        "lastfm": "Tiffany Day"
+        "musicbrainz": "abbf7d85-9a7f-4a6c-80bd-bf71f2c7d520",
+        "wikidata": "Q123480242",
+        "spotify": "3c0gDdb9lhnHGFtP4prQpn",
+        "deezer": "271210292",
+        "lastfm": "KATSEYE"
       },
-      "caveats": {
-        "deezer": "Deezer page has 3,536 fans vs 540,163 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "osamason",
+      "name": "OsamaSon",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "35214d53-009b-45d9-8a00-6664325b9e2a",
+        "wikidata": "Q124338068",
+        "spotify": "0uj6QiPsPfK8ywLC7uwBE1",
+        "deezer": "141771412",
+        "lastfm": "OsamaSon"
       },
       "extended": true,
       "rising": true,
@@ -2969,7 +2389,23 @@
         "lastfm": "Lucy Bedroque"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,991 fans vs 432,215 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3,998 fans vs 433,893 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "che",
+      "name": "Che",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "e10ddbc5-dcae-4bbb-8a32-4c9a7228bfab",
+        "wikidata": null,
+        "spotify": null,
+        "deezer": null,
+        "lastfm": "Che"
       },
       "extended": true,
       "rising": true,
@@ -2988,7 +2424,7 @@
         "lastfm": "Frost Children"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,967 fans vs 406,292 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3,979 fans vs 408,037 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3007,7 +2443,23 @@
         "lastfm": "F3miii"
       },
       "caveats": {
-        "deezer": "Deezer page has 1,710 fans vs 629,160 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 1,718 fans vs 631,301 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "cameron-winter",
+      "name": "Cameron Winter",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb",
+        "wikidata": "Q134691738",
+        "spotify": "0kGweFvHWUfh6oLnookVeO",
+        "deezer": "71668762",
+        "lastfm": "Cameron Winter"
       },
       "extended": true,
       "rising": true,
@@ -3061,22 +2513,6 @@
       "cosignerOf": []
     },
     {
-      "id": "cameron-winter",
-      "name": "Cameron Winter",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb",
-        "wikidata": "Q134691738",
-        "spotify": "0kGweFvHWUfh6oLnookVeO",
-        "deezer": "71668762",
-        "lastfm": "Cameron Winter"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
       "id": "tomorrow-x-together",
       "name": "TOMORROW X TOGETHER",
       "genre": null,
@@ -3093,16 +2529,19 @@
       "cosignerOf": []
     },
     {
-      "id": "xg",
-      "name": "XG",
+      "id": "matt-martians",
+      "name": "Matt Martians",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "8dfe067c-ae90-472e-80f2-fcee9be4e158",
-        "wikidata": "Q111419721",
-        "spotify": "0LOK81e9H5lr61HlGGHqwA",
-        "deezer": "174061317",
-        "lastfm": "XG"
+        "musicbrainz": "1018344f-abc8-4c62-b4fd-37a30fd2dc6f",
+        "wikidata": "Q6349249",
+        "spotify": "7ycsWk9ae4pTAlWH8j6Hf9",
+        "deezer": "10149140",
+        "lastfm": "Matt Martians"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 2,559 fans vs 437,532 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3125,6 +2564,76 @@
       "cosignerOf": []
     },
     {
+      "id": "geese",
+      "name": "Geese",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "16a8a6cc-57d9-4a13-9fb9-c87e359c5abe",
+        "wikidata": null,
+        "spotify": null,
+        "deezer": null,
+        "lastfm": "Geese"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "nova-charisma",
+      "name": "Nova Charisma",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "b1fb0426-e853-4cdd-b0c3-46764a452114",
+        "wikidata": null,
+        "spotify": "38eA1ThaS4uXfJjh8N8OaX",
+        "deezer": "71000492",
+        "lastfm": "Nova Charisma"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 597 fans vs 119,017 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "dazey-and-the-scouts",
+      "name": "Dazey and the Scouts",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "a7fd3cbf-15cc-4a8a-b59f-587b5784feb2",
+        "wikidata": null,
+        "spotify": "3J8YGHzxEZzHRYVxGmQCvJ",
+        "deezer": "12279722",
+        "lastfm": "Dazey and the Scouts"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "snow-strippers",
+      "name": "Snow Strippers",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "33243fef-ce1a-4ba7-a81e-ec72e4c5029a",
+        "wikidata": null,
+        "spotify": "6TsAG8Ve1icEC8ydeHm3C8",
+        "deezer": "152418882",
+        "lastfm": "Snow Strippers"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 10,290 fans vs 1,062,365 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
       "id": "john-mayer",
       "name": "John Mayer",
       "genre": null,
@@ -3140,35 +2649,16 @@
       "cosignerOf": []
     },
     {
-      "id": "matt-martians",
-      "name": "Matt Martians",
+      "id": "xg",
+      "name": "XG",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "1018344f-abc8-4c62-b4fd-37a30fd2dc6f",
-        "wikidata": "Q6349249",
-        "spotify": "7ycsWk9ae4pTAlWH8j6Hf9",
-        "deezer": "10149140",
-        "lastfm": "Matt Martians"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 2,554 fans vs 436,189 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "geese",
-      "name": "Geese",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "16a8a6cc-57d9-4a13-9fb9-c87e359c5abe",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "Geese"
+        "musicbrainz": "8dfe067c-ae90-472e-80f2-fcee9be4e158",
+        "wikidata": "Q111419721",
+        "spotify": "0LOK81e9H5lr61HlGGHqwA",
+        "deezer": "174061317",
+        "lastfm": "XG"
       },
       "extended": true,
       "rising": true,
@@ -3187,7 +2677,7 @@
         "lastfm": "Sidney Gish"
       },
       "caveats": {
-        "deezer": "Deezer page has 3,775 fans vs 636,817 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 3,781 fans vs 638,400 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3206,23 +2696,7 @@
         "lastfm": "Rosa Walton"
       },
       "caveats": {
-        "deezer": "Deezer page has 2,054 fans vs 602,914 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "hearts2hearts",
-      "name": "Hearts2Hearts",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "066080a4-84c7-46c6-91d3-dc10d572749b",
-        "wikidata": "Q131746784",
-        "spotify": "1ZLU77nRzQIaP23mVSYpCQ",
-        "deezer": "303043121",
-        "lastfm": "Hearts2Hearts"
+        "deezer": "Deezer page has 2,059 fans vs 604,519 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3261,6 +2735,22 @@
       "cosignerOf": []
     },
     {
+      "id": "hearts2hearts",
+      "name": "Hearts2Hearts",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "066080a4-84c7-46c6-91d3-dc10d572749b",
+        "wikidata": "Q131746784",
+        "spotify": "1ZLU77nRzQIaP23mVSYpCQ",
+        "deezer": "303043121",
+        "lastfm": "Hearts2Hearts"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
       "id": "ethel-cain",
       "name": "Ethel Cain",
       "genre": null,
@@ -3271,22 +2761,6 @@
         "spotify": "0avMDS4HyoCEP6RqZJWpY2",
         "deezer": "70590892",
         "lastfm": "Ethel Cain"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "magdalena-bay",
-      "name": "Magdalena Bay",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
-        "wikidata": "Q97123456",
-        "spotify": "1oPRcJUkloHaRLYx0olBLJ",
-        "deezer": "10468777",
-        "lastfm": "Magdalena Bay"
       },
       "extended": true,
       "rising": true,
@@ -3309,6 +2783,22 @@
       "cosignerOf": []
     },
     {
+      "id": "magdalena-bay",
+      "name": "Magdalena Bay",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+        "wikidata": "Q97123456",
+        "spotify": "1oPRcJUkloHaRLYx0olBLJ",
+        "deezer": "10468777",
+        "lastfm": "Magdalena Bay"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
       "id": "destroy-lonely",
       "name": "Destroy Lonely",
       "genre": null,
@@ -3319,54 +2809,6 @@
         "spotify": "1HPW4jeRjXBFRoUnSvBzoD",
         "deezer": "14063641",
         "lastfm": "Destroy Lonely"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "lizzy-mcalpine",
-      "name": "Lizzy McAlpine",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "ee0b11de-0c8a-4267-9886-198f4579e1db",
-        "wikidata": "Q106570290",
-        "spotify": "1GmsPCcpKgF9OhlNXjOsbS",
-        "deezer": "14157839",
-        "lastfm": "Lizzy McAlpine"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "luvcat",
-      "name": "Luvcat",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "fdda77a2-1c94-4d0c-ad87-6d7e74a0c091",
-        "wikidata": null,
-        "spotify": "2IprcYDAYTYzCl4AJH3AuT",
-        "deezer": "264916052",
-        "lastfm": "Luvcat"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "yung-lean",
-      "name": "Yung Lean",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "44923a7d-f59e-46f2-8bc7-9f49b7ed0a00",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "Yung Lean"
       },
       "extended": true,
       "rising": true,
@@ -3389,31 +2831,16 @@
       "cosignerOf": []
     },
     {
-      "id": "rosalia",
-      "name": "ROSALÍA",
+      "id": "lizzy-mcalpine",
+      "name": "Lizzy McAlpine",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
-        "wikidata": "Q28843759",
-        "spotify": "7ltDVBr6mKbRvohxheJ9h1",
-        "deezer": "554792",
-        "lastfm": "ROSALÍA"
-      },
-      "extended": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "esdeekid",
-      "name": "EsDeeKid",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "3d253cbd-fb66-4752-a8d1-f9b0db75bcea",
-        "wikidata": "Q136490481",
-        "spotify": "0EyhkwP3UnwGFBy6xwKjSy",
-        "deezer": "271613792",
-        "lastfm": "EsDeeKid"
+        "musicbrainz": "ee0b11de-0c8a-4267-9886-198f4579e1db",
+        "wikidata": "Q106570290",
+        "spotify": "1GmsPCcpKgF9OhlNXjOsbS",
+        "deezer": "14157839",
+        "lastfm": "Lizzy McAlpine"
       },
       "extended": true,
       "rising": true,
@@ -3436,19 +2863,47 @@
       "cosignerOf": []
     },
     {
-      "id": "susannah-joffe",
-      "name": "Susannah Joffe",
+      "id": "fontaines-d-c",
+      "name": "Fontaines D.C.",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "02452937-d06b-4e9f-966d-8477bae38ddc",
-        "wikidata": null,
-        "spotify": "3JGxLjd5coSPknSlbYyNLw",
-        "deezer": "51237172",
-        "lastfm": "Susannah Joffe"
+        "musicbrainz": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
+        "wikidata": "Q65056403",
+        "spotify": "3SXwqSqAoBz9WCI9PDQzY6",
+        "deezer": "14175163",
+        "lastfm": "Fontaines D.C."
       },
-      "caveats": {
-        "deezer": "Deezer page has 1,934 fans vs 576,604 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "rosalia",
+      "name": "ROSALÍA",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+        "wikidata": "Q28843759",
+        "spotify": "7ltDVBr6mKbRvohxheJ9h1",
+        "deezer": "554792",
+        "lastfm": "ROSALÍA"
+      },
+      "extended": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "luvcat",
+      "name": "Luvcat",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "fdda77a2-1c94-4d0c-ad87-6d7e74a0c091",
+        "wikidata": null,
+        "spotify": "2IprcYDAYTYzCl4AJH3AuT",
+        "deezer": "264916052",
+        "lastfm": "Luvcat"
       },
       "extended": true,
       "rising": true,
@@ -3471,6 +2926,22 @@
       "cosignerOf": []
     },
     {
+      "id": "esdeekid",
+      "name": "EsDeeKid",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "3d253cbd-fb66-4752-a8d1-f9b0db75bcea",
+        "wikidata": "Q136490481",
+        "spotify": "0EyhkwP3UnwGFBy6xwKjSy",
+        "deezer": "271613792",
+        "lastfm": "EsDeeKid"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
       "id": "rusino",
       "name": "rusino",
       "genre": null,
@@ -3487,35 +2958,71 @@
       "cosignerOf": []
     },
     {
-      "id": "osamason",
-      "name": "OsamaSon",
+      "id": "kiiikiii",
+      "name": "KiiiKiii",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "35214d53-009b-45d9-8a00-6664325b9e2a",
-        "wikidata": "Q124338068",
-        "spotify": "0uj6QiPsPfK8ywLC7uwBE1",
-        "deezer": "141771412",
-        "lastfm": "OsamaSon"
+        "musicbrainz": "bdbc7927-6ff5-4a64-a2dd-9756323008e1",
+        "wikidata": "Q132526762",
+        "spotify": "63sat2XSMKdwKfqspmYQKP",
+        "deezer": "302287801",
+        "lastfm": "KiiiKiii"
       },
       "extended": true,
       "rising": true,
       "cosignerOf": []
     },
     {
-      "id": "yung-miami",
-      "name": "Yung Miami",
+      "id": "susannah-joffe",
+      "name": "Susannah Joffe",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
-        "wikidata": "Q97959266",
-        "spotify": "4iEnj3rUplZ3tKiHR8TaDN",
-        "deezer": "65549992",
-        "lastfm": "Yung Miami"
+        "musicbrainz": "02452937-d06b-4e9f-966d-8477bae38ddc",
+        "wikidata": null,
+        "spotify": "3JGxLjd5coSPknSlbYyNLw",
+        "deezer": "51237172",
+        "lastfm": "Susannah Joffe"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 1,939 fans vs 578,111 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "21-savage",
+      "name": "21 Savage",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "wikidata": "Q25095399",
+        "spotify": "1URnnhqYAYcrqrcwql10ft",
+        "deezer": "6853403",
+        "lastfm": "21 Savage"
+      },
+      "extended": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "wale",
+      "name": "Wale",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "e34e41f2-f480-45d3-8190-a3ce5ab34fab",
+        "wikidata": "Q458519",
+        "spotify": "67nwj3Y5sZQLl72VNUHEYE",
+        "deezer": "237351991",
+        "lastfm": "Wale"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 11 fans vs 2,380,402 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
       "cosignerOf": []
     },
     {
@@ -3550,22 +3057,6 @@
       "cosignerOf": []
     },
     {
-      "id": "emma-ogier",
-      "name": "Emma Ogier",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
-        "wikidata": null,
-        "spotify": "7lVBH2nQlHcpcU4RiY7izm",
-        "deezer": null,
-        "lastfm": "Emma Ogier"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
       "id": "lucki",
       "name": "LUCKI",
       "genre": null,
@@ -3591,6 +3082,38 @@
         "spotify": "41GfvEtCZu3KXaThpF01c1",
         "deezer": "243491891",
         "lastfm": "bleood"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "emma-ogier",
+      "name": "Emma Ogier",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
+        "wikidata": null,
+        "spotify": "7lVBH2nQlHcpcU4RiY7izm",
+        "deezer": null,
+        "lastfm": "Emma Ogier"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "yung-miami",
+      "name": "Yung Miami",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
+        "wikidata": "Q97959266",
+        "spotify": "4iEnj3rUplZ3tKiHR8TaDN",
+        "deezer": "65549992",
+        "lastfm": "Yung Miami"
       },
       "extended": true,
       "rising": true,
@@ -3629,37 +3152,6 @@
       "cosignerOf": []
     },
     {
-      "id": "mez",
-      "name": "Mez",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "6ce817bd-600d-494d-bd53-2a5f770cf0c6",
-        "wikidata": "Q20873442",
-        "spotify": "30C5wgn4celhRP3Tytv7R6",
-        "deezer": null,
-        "lastfm": "Mez"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "anderson-paak",
-      "name": "Anderson .Paak",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "d02dd67e-f655-4600-bc47-f789f59e7367",
-        "wikidata": "Q20810369",
-        "spotify": "3jK9MiCrA42lLAdMGUZpwa",
-        "deezer": "6474027",
-        "lastfm": "Anderson .Paak"
-      },
-      "extended": true,
-      "cosignerOf": []
-    },
-    {
       "id": "femtanyl",
       "name": "femtanyl",
       "genre": null,
@@ -3676,6 +3168,56 @@
       "cosignerOf": []
     },
     {
+      "id": "bassvictim",
+      "name": "bassvictim",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "4de1756c-e988-4f9f-87bf-bae46f56fefe",
+        "wikidata": "Q138058344",
+        "spotify": "7f8ydynRRnrJBqWxevKLcM",
+        "deezer": "247998312",
+        "lastfm": "bassvictim"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 3,006 fans vs 368,208 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "yung-hood",
+      "name": "Yung Hood",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "f46e60e0-0e31-4a94-8c38-bcf49edf41e9",
+        "wikidata": null,
+        "spotify": "3OTNDa1tTW4HSiGfxZuJkI",
+        "deezer": null,
+        "lastfm": "Yung Hood"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "wikidata": "Q6096",
+        "spotify": "7hJcb9fa4alzcOq3EaNPoG",
+        "deezer": "3",
+        "lastfm": "Snoop Dogg"
+      },
+      "extended": true,
+      "cosignerOf": []
+    },
+    {
       "id": "pfg",
       "name": "PFG",
       "genre": null,
@@ -3688,23 +3230,7 @@
         "lastfm": "Pfg"
       },
       "caveats": {
-        "deezer": "Deezer page has 75 fans vs 11,433 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "artist",
-      "name": "亜蘭知子",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "ad1aaeab-67a6-4bbf-8676-9450e95ff234",
-        "wikidata": "Q11373892",
-        "spotify": "2flF63KTodI9rSqbP5gCnp",
-        "deezer": "557698",
-        "lastfm": "亜蘭知子"
+        "deezer": "Deezer page has 75 fans vs 11,522 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3723,39 +3249,39 @@
         "lastfm": "smokedope2016"
       },
       "caveats": {
-        "deezer": "Deezer page has 2,691 fans vs 354,919 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 2,697 fans vs 355,626 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
       "cosignerOf": []
     },
     {
-      "id": "yves",
-      "name": "Yves",
+      "id": "murdagang-pb",
+      "name": "MurdaGang PB",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "8339c0c3-7a04-4b19-8ca3-b149e0d09222",
-        "wikidata": "Q58825704",
-        "spotify": "6AkddQqEu75QRbsCo12zce",
-        "deezer": "225205255",
-        "lastfm": "Yves"
+        "musicbrainz": "5197e374-8429-4369-87a6-be8cdfdd49c4",
+        "wikidata": null,
+        "spotify": "5vdwkO2Let6z32D2Oa9MEr",
+        "deezer": null,
+        "lastfm": "MurdaGang PB"
       },
       "extended": true,
       "rising": true,
       "cosignerOf": []
     },
     {
-      "id": "kiiikiii",
-      "name": "KiiiKiii",
+      "id": "fcukers",
+      "name": "Fcukers",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "bdbc7927-6ff5-4a64-a2dd-9756323008e1",
-        "wikidata": "Q132526762",
-        "spotify": "63sat2XSMKdwKfqspmYQKP",
-        "deezer": "302287801",
-        "lastfm": "KiiiKiii"
+        "musicbrainz": "5e23e428-d9f5-4679-bd7c-8254d6f0a437",
+        "wikidata": "Q130223625",
+        "spotify": "3UtzOHYm3lQALkKzVD4wyO",
+        "deezer": "207442797",
+        "lastfm": "Fcukers"
       },
       "extended": true,
       "rising": true,
@@ -3774,7 +3300,42 @@
         "lastfm": "venturing"
       },
       "caveats": {
-        "deezer": "Deezer page has 855 fans vs 189,243 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 856 fans vs 189,811 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "rosama",
+      "name": "Ro$ama",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "06490edd-a77b-421f-987d-8ec856b452f5",
+        "wikidata": null,
+        "spotify": "6sacEP77oivRMuZRlOuSCr",
+        "deezer": "75152002",
+        "lastfm": "Ro$ama"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "lelo",
+      "name": "Lelo",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "2f18a4c9-1d22-48f7-aba2-fc755c38a514",
+        "wikidata": null,
+        "spotify": "6RcgNRwyY9YNTXd9luk8JW",
+        "deezer": "789405",
+        "lastfm": "Lelo"
+      },
+      "caveats": {
+        "deezer": "Deezer page has 2,428 fans vs 377,162 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3813,6 +3374,21 @@
       "cosignerOf": []
     },
     {
+      "id": "toby-fox",
+      "name": "Toby Fox",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
+        "wikidata": "Q23919389",
+        "spotify": "57DlMWmbVIf2ssJ8QBpBau",
+        "deezer": "10468691",
+        "lastfm": "Toby Fox"
+      },
+      "extended": true,
+      "cosignerOf": []
+    },
+    {
       "id": "damien-dempsey",
       "name": "Damien Dempsey",
       "genre": null,
@@ -3829,51 +3405,16 @@
       "cosignerOf": []
     },
     {
-      "id": "lelo",
-      "name": "Lelo",
+      "id": "yves",
+      "name": "Yves",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "2f18a4c9-1d22-48f7-aba2-fc755c38a514",
-        "wikidata": null,
-        "spotify": "6RcgNRwyY9YNTXd9luk8JW",
-        "deezer": "789405",
-        "lastfm": "Lelo"
-      },
-      "caveats": {
-        "deezer": "Deezer page has 2,425 fans vs 376,270 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "james-tonic",
-      "name": "James Tonic",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "4fbc993f-c578-49e5-ab2a-62869ce85bf6",
-        "wikidata": null,
-        "spotify": "7eDGkEF3YrLdMyc2dSrW3z",
-        "deezer": "70135882",
-        "lastfm": "James Tonic"
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "dj-bandz",
-      "name": "DJ Bandz",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "5df8f26f-6566-4206-9162-d66e00eeecbe",
-        "wikidata": null,
-        "spotify": null,
-        "deezer": null,
-        "lastfm": "DJ Bandz"
+        "musicbrainz": "8339c0c3-7a04-4b19-8ca3-b149e0d09222",
+        "wikidata": "Q58825704",
+        "spotify": "6AkddQqEu75QRbsCo12zce",
+        "deezer": "225205255",
+        "lastfm": "Yves"
       },
       "extended": true,
       "rising": true,
@@ -3892,7 +3433,39 @@
         "lastfm": "Holidays in United States"
       },
       "caveats": {
-        "deezer": "Deezer page has 118 fans vs 36,217 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+        "deezer": "Deezer page has 122 fans vs 38,671 Last.fm listeners: probably a duplicate page, so it's left out of the score."
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "montana-700",
+      "name": "Montana 700",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "0c1c3edc-384a-4774-ad13-1aa767fcf68a",
+        "wikidata": null,
+        "spotify": "0KpToBdtK9KP6TZPFK2zbw",
+        "deezer": "166934227",
+        "lastfm": "Montana 700"
+      },
+      "extended": true,
+      "rising": true,
+      "cosignerOf": []
+    },
+    {
+      "id": "james-tonic",
+      "name": "James Tonic",
+      "genre": null,
+      "hometown": null,
+      "ids": {
+        "musicbrainz": "4fbc993f-c578-49e5-ab2a-62869ce85bf6",
+        "wikidata": null,
+        "spotify": "7eDGkEF3YrLdMyc2dSrW3z",
+        "deezer": "70135882",
+        "lastfm": "James Tonic"
       },
       "extended": true,
       "rising": true,
@@ -3927,23 +3500,7 @@
         "lastfm": "AYO SK3TCH"
       },
       "caveats": {
-        "deezer": "Deezer page has 16 fans vs 9,936 Last.fm listeners: probably a duplicate page, so it's left out of the score."
-      },
-      "extended": true,
-      "rising": true,
-      "cosignerOf": []
-    },
-    {
-      "id": "fridayy",
-      "name": "Fridayy",
-      "genre": null,
-      "hometown": null,
-      "ids": {
-        "musicbrainz": "cb9c2a2b-96c2-44d7-bd31-04ef87572b57",
-        "wikidata": "Q115120677",
-        "spotify": "7sP4SQ0WY6jfps1I19Ot7i",
-        "deezer": "64607052",
-        "lastfm": "Fridayy"
+        "deezer": "Deezer page has 16 fans vs 9,938 Last.fm listeners: probably a duplicate page, so it's left out of the score."
       },
       "extended": true,
       "rising": true,
@@ -3997,16 +3554,16 @@
       "cosignerOf": []
     },
     {
-      "id": "ayetian",
-      "name": "Ayetian",
+      "id": "nitepunk",
+      "name": "Nitepunk",
       "genre": null,
       "hometown": null,
       "ids": {
-        "musicbrainz": "6bdd879f-170f-4620-ada0-8dea2558cab7",
+        "musicbrainz": "dc18416b-6bc5-4535-9aae-c4f4060a5296",
         "wikidata": null,
-        "spotify": "5FrdcC0audM19v7r1GQx4P",
-        "deezer": "168242537",
-        "lastfm": "Ayetian"
+        "spotify": "6iPbI11utXY9CVhX6SPXEg",
+        "deezer": "7918218",
+        "lastfm": "Nitepunk"
       },
       "extended": true,
       "rising": true,

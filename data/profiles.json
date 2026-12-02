@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:09:13.746Z",
+  "generatedAt": "2026-12-02T07:19:36.139Z",
   "source": "MusicBrainz (https://musicbrainz.org), CC0",
   "artists": {
     "travis-scott": {
@@ -1100,6 +1100,23 @@
         "UCecnyZYofHiBVDJpx1XNYOQ"
       ]
     },
+    "sza": {
+      "type": "Person",
+      "hometown": {
+        "text": "St. Louis, MO",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/759f9567-9107-40ef-a825-e57824a62e70"
+      },
+      "genre": "Contemporary R&B",
+      "apple": [
+        "605800394"
+      ],
+      "youtube": [
+        "UCO5IQ70V7l-XpHW40HwaGsw",
+        "UCeKDV9JgivrXehVluw5bKFA"
+      ]
+    },
     "noah-kahan": {
       "type": "Person",
       "hometown": {
@@ -1117,21 +1134,22 @@
         "UCwGXlFP4Ba5do7KoxRJYgVQ"
       ]
     },
-    "sza": {
+    "karol-g": {
       "type": "Person",
       "hometown": {
-        "text": "St. Louis, MO",
-        "country": "US",
+        "text": "Medellín, Colombia",
+        "country": "CO",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/759f9567-9107-40ef-a825-e57824a62e70"
+        "area": "https://musicbrainz.org/area/9d093595-9e75-44f7-8900-3bfaa6da8e3c"
       },
-      "genre": "Contemporary R&B",
+      "genre": "Reggaeton",
       "apple": [
-        "605800394"
+        "290814601"
       ],
       "youtube": [
-        "UCO5IQ70V7l-XpHW40HwaGsw",
-        "UCeKDV9JgivrXehVluw5bKFA"
+        "UCz9yS18zJGQObwUL_K-ICnw",
+        "UCZuPJZ2kGFdlbQu1qotZaHw",
+        "UC7n3gWRN0vQzgiOKc51aZ4w"
       ]
     },
     "taylor-swift": {
@@ -1169,22 +1187,21 @@
         "UCJWJd67r42sByfpOe6S__zw"
       ]
     },
-    "karol-g": {
+    "rod-wave": {
       "type": "Person",
       "hometown": {
-        "text": "Medellín, Colombia",
-        "country": "CO",
+        "text": "St. Petersburg, FL",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/9d093595-9e75-44f7-8900-3bfaa6da8e3c"
+        "area": "https://musicbrainz.org/area/6170a824-ce9d-48d7-b28f-9e493e220436"
       },
-      "genre": "Reggaeton",
+      "genre": "Trap",
       "apple": [
-        "290814601"
+        "1140623439"
       ],
       "youtube": [
-        "UCz9yS18zJGQObwUL_K-ICnw",
-        "UCZuPJZ2kGFdlbQu1qotZaHw",
-        "UC7n3gWRN0vQzgiOKc51aZ4w"
+        "UCenjunBhBhvKjfDAESnoppw",
+        "UChWPNW87QHcXAsw2mzlsYNw"
       ]
     },
     "ariana-grande": {
@@ -1206,40 +1223,6 @@
         "UC8LGdwL1UOSq1bhohwYo3Sg"
       ]
     },
-    "zach-bryan": {
-      "type": "Person",
-      "hometown": {
-        "text": "Okinawa, Japan",
-        "country": "JP",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/ff6ef0b9-0b41-4697-bd55-8619ad4a196c"
-      },
-      "genre": "Country",
-      "apple": [
-        "1436413980"
-      ],
-      "youtube": [
-        "UCwK3C8Vgphad4PweezfUBAQ",
-        "UC8MtL8JEv9VHEU_ICCNplPA"
-      ]
-    },
-    "rod-wave": {
-      "type": "Person",
-      "hometown": {
-        "text": "St. Petersburg, FL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/6170a824-ce9d-48d7-b28f-9e493e220436"
-      },
-      "genre": "Trap",
-      "apple": [
-        "1140623439"
-      ],
-      "youtube": [
-        "UCenjunBhBhvKjfDAESnoppw",
-        "UChWPNW87QHcXAsw2mzlsYNw"
-      ]
-    },
     "mariah-carey": {
       "type": "Person",
       "hometown": {
@@ -1258,6 +1241,23 @@
         "UCKRnq8aBOCanYlffje7HyvA"
       ]
     },
+    "zach-bryan": {
+      "type": "Person",
+      "hometown": {
+        "text": "Okinawa, Japan",
+        "country": "JP",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/ff6ef0b9-0b41-4697-bd55-8619ad4a196c"
+      },
+      "genre": "Country",
+      "apple": [
+        "1436413980"
+      ],
+      "youtube": [
+        "UCwK3C8Vgphad4PweezfUBAQ",
+        "UC8MtL8JEv9VHEU_ICCNplPA"
+      ]
+    },
     "wham": {
       "type": "Group",
       "hometown": {
@@ -1273,107 +1273,6 @@
       "youtube": [
         "UCpVKXA1YEpLtD_keJogkCwg",
         "UCT41vlFeZ_asAUCY7BOiJVQ"
-      ]
-    },
-    "yfn-lucci": {
-      "type": "Person",
-      "hometown": {
-        "text": "Atlanta, GA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/26e0e534-19ea-4645-bfb3-1aa4e83a4046"
-      },
-      "genre": "Hip Hop",
-      "apple": [
-        "957498371"
-      ],
-      "youtube": [
-        "UCGhqRGnTE34MXy9LMI9Q4bQ"
-      ]
-    },
-    "tate-mcrae": {
-      "type": "Person",
-      "hometown": {
-        "text": "Calgary, Canada",
-        "country": "CA",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f88bfae6-8a35-4bed-bd37-8ea16ba2b9c6"
-      },
-      "genre": "Pop",
-      "apple": [
-        "1446365464"
-      ],
-      "youtube": [
-        "UCQh6LB206jF3JxpCDD-fp5Q",
-        "UCz86IA7ooUetFnUGa_YlsVw"
-      ]
-    },
-    "kelly-clarkson": {
-      "type": "Person",
-      "hometown": {
-        "text": "Fort Worth, TX",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/ae96202a-e993-45de-adfe-a8c6b66a781d"
-      },
-      "genre": "Pop",
-      "apple": [
-        "316265"
-      ],
-      "youtube": [
-        "UC6QdZ-5j9t_836_xJPAaRSw",
-        "UCoRUmyNL8KEYftmxRA2n3SQ",
-        "UCpXP9-cHlJCMapSYCSZThbw"
-      ]
-    },
-    "jhene-aiko": {
-      "type": "Person",
-      "hometown": {
-        "text": "Los Angeles, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
-      },
-      "genre": "Contemporary R&B",
-      "apple": [
-        "198431322"
-      ],
-      "youtube": [
-        "UCcHl3bzvpMh74okqhV5UPOw"
-      ]
-    },
-    "justin-bieber": {
-      "type": "Person",
-      "hometown": {
-        "text": "London, Canada",
-        "country": "CA",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/db3634e7-5414-41dd-be0b-68ae71798dcd"
-      },
-      "genre": "Pop",
-      "apple": [
-        "320569549"
-      ],
-      "youtube": [
-        "UCHkj014U2CQ2Nv0UZeYpE_A",
-        "UCIwFjwMjI0y7PDBVEO9-bkQ",
-        "UCGvj8kfUV5Q6lzECIrGY19g"
-      ]
-    },
-    "adela": {
-      "type": "Person",
-      "hometown": {
-        "text": "Bratislava, Slovakia",
-        "country": "SK",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/ed091849-62dd-4d10-9d40-50594afb1b15"
-      },
-      "genre": "Pop",
-      "apple": [
-        "1765924916"
-      ],
-      "youtube": [
-        "UC8l-1aRnL7mYR-TG_RmZw7w"
       ]
     },
     "olivia-dean": {
@@ -1394,6 +1293,92 @@
         "UCT3cEUoL1X0_BxN6q7LVH1w"
       ]
     },
+    "don-toliver": {
+      "type": "Person",
+      "hometown": {
+        "text": "Houston, TX",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/c920948b-83e3-40b7-8fe9-9ab5abaac55b"
+      },
+      "genre": "Alternative R&B",
+      "apple": [
+        "1237012992"
+      ],
+      "youtube": [
+        "UCgT01FILdWB9BsXBXKjpQ7A",
+        "UCSzWQmDsKG37iKN2vw1G-2Q"
+      ]
+    },
+    "tate-mcrae": {
+      "type": "Person",
+      "hometown": {
+        "text": "Calgary, Canada",
+        "country": "CA",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/f88bfae6-8a35-4bed-bd37-8ea16ba2b9c6"
+      },
+      "genre": "Pop",
+      "apple": [
+        "1446365464"
+      ],
+      "youtube": [
+        "UCQh6LB206jF3JxpCDD-fp5Q",
+        "UCz86IA7ooUetFnUGa_YlsVw"
+      ]
+    },
+    "justin-bieber": {
+      "type": "Person",
+      "hometown": {
+        "text": "London, Canada",
+        "country": "CA",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/db3634e7-5414-41dd-be0b-68ae71798dcd"
+      },
+      "genre": "Pop",
+      "apple": [
+        "320569549"
+      ],
+      "youtube": [
+        "UCHkj014U2CQ2Nv0UZeYpE_A",
+        "UCIwFjwMjI0y7PDBVEO9-bkQ",
+        "UCGvj8kfUV5Q6lzECIrGY19g"
+      ]
+    },
+    "kelly-clarkson": {
+      "type": "Person",
+      "hometown": {
+        "text": "Fort Worth, TX",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/ae96202a-e993-45de-adfe-a8c6b66a781d"
+      },
+      "genre": "Pop",
+      "apple": [
+        "316265"
+      ],
+      "youtube": [
+        "UC6QdZ-5j9t_836_xJPAaRSw",
+        "UCoRUmyNL8KEYftmxRA2n3SQ",
+        "UCpXP9-cHlJCMapSYCSZThbw"
+      ]
+    },
+    "yfn-lucci": {
+      "type": "Person",
+      "hometown": {
+        "text": "Atlanta, GA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/26e0e534-19ea-4645-bfb3-1aa4e83a4046"
+      },
+      "genre": "Hip Hop",
+      "apple": [
+        "957498371"
+      ],
+      "youtube": [
+        "UCGhqRGnTE34MXy9LMI9Q4bQ"
+      ]
+    },
     "youngboy-never-broke-again": {
       "type": "Person",
       "hometown": {
@@ -1409,6 +1394,52 @@
       "youtube": [
         "UClW4jraMKz6Qj69lJf-tODA"
       ]
+    },
+    "jhene-aiko": {
+      "type": "Person",
+      "hometown": {
+        "text": "Los Angeles, CA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
+      },
+      "genre": "Contemporary R&B",
+      "apple": [
+        "198431322"
+      ],
+      "youtube": [
+        "UCcHl3bzvpMh74okqhV5UPOw"
+      ]
+    },
+    "adela": {
+      "type": "Person",
+      "hometown": {
+        "text": "Bratislava, Slovakia",
+        "country": "SK",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/ed091849-62dd-4d10-9d40-50594afb1b15"
+      },
+      "genre": "Pop",
+      "apple": [
+        "1765924916"
+      ],
+      "youtube": [
+        "UC8l-1aRnL7mYR-TG_RmZw7w"
+      ]
+    },
+    "bobby-helms": {
+      "type": "Person",
+      "hometown": {
+        "text": "Helmsburg, IN",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/25311b2d-59f7-4f3d-93d5-ab20f6a0c219"
+      },
+      "genre": "Christmas Music",
+      "apple": [
+        "1579400"
+      ],
+      "youtube": []
     },
     "anuel-aa": {
       "type": "Person",
@@ -1428,53 +1459,21 @@
         "UCbBaYg2UToDaoOwo-R6xi4g"
       ]
     },
-    "don-toliver": {
+    "bad-bunny": {
       "type": "Person",
       "hometown": {
-        "text": "Houston, TX",
-        "country": "US",
+        "text": "San Juan, Puerto Rico",
+        "country": "PR",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/c920948b-83e3-40b7-8fe9-9ab5abaac55b"
+        "area": "https://musicbrainz.org/area/c3503bb7-f32d-4536-a1af-b2623f54ab4f"
       },
-      "genre": "Alternative R&B",
+      "genre": "Reggaeton",
       "apple": [
-        "1237012992"
+        "1126808565"
       ],
       "youtube": [
-        "UCgT01FILdWB9BsXBXKjpQ7A",
-        "UCSzWQmDsKG37iKN2vw1G-2Q"
+        "UCmBA_wu8xGg1OfOkfW13Q0Q"
       ]
-    },
-    "deftones": {
-      "type": "Group",
-      "hometown": {
-        "text": "Sacramento, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/21879fba-fe4e-4dbc-99e8-cad9142e5618"
-      },
-      "genre": "Alternative Metal",
-      "apple": [
-        "1092903"
-      ],
-      "youtube": [
-        "UCQDsiRE--IQe5ycCLeetIxQ",
-        "UCXQtyZ6gWbOYR5B8Sc2sr3g"
-      ]
-    },
-    "bobby-helms": {
-      "type": "Person",
-      "hometown": {
-        "text": "Helmsburg, IN",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/25311b2d-59f7-4f3d-93d5-ab20f6a0c219"
-      },
-      "genre": "Christmas Music",
-      "apple": [
-        "1579400"
-      ],
-      "youtube": []
     },
     "the-ronettes": {
       "type": "Group",
@@ -1489,57 +1488,6 @@
         "16326351"
       ],
       "youtube": []
-    },
-    "charli-xcx": {
-      "type": "Person",
-      "hometown": {
-        "text": "Cambridge, UK",
-        "country": "GB",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/11ba7f4f-3fb9-4b4b-a72f-ab1cd9c37d99"
-      },
-      "genre": "Electropop",
-      "apple": [
-        "432942256"
-      ],
-      "youtube": [
-        "UCOvEMf00DnwdkpOCRWdc6uA",
-        "UCI4YNnmHjXFaaKvfdmpWvJQ"
-      ]
-    },
-    "nat-king-cole": {
-      "type": "Person",
-      "hometown": {
-        "text": "Montgomery, AL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/2054b43f-446c-45fd-b53e-f8bf23656dd1"
-      },
-      "genre": "Jazz",
-      "apple": [
-        "42616562"
-      ],
-      "youtube": [
-        "UCD6Zqo7lr1j2EdF2WdG-pAQ",
-        "UCirPLQsYtHWBmalEbX1LcAA"
-      ]
-    },
-    "tv-girl": {
-      "type": "Group",
-      "hometown": {
-        "text": "San Diego, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/82f3a697-ba65-404d-a1ed-360147af7d10"
-      },
-      "genre": "Electronic",
-      "apple": [
-        "468460706"
-      ],
-      "youtube": [
-        "UCakexY9Khc2vKLgrf29svzQ",
-        "UCDSlLh6JoiawDyU6DVc2VFg"
-      ]
     },
     "belly-gang-kushington": {
       "type": "Person",
@@ -1574,21 +1522,21 @@
         "UCFhZg4_QmTTNs5ohg-8RENQ"
       ]
     },
-    "pierce-the-veil": {
-      "type": "Group",
+    "nat-king-cole": {
+      "type": "Person",
       "hometown": {
-        "text": "San Diego, CA",
+        "text": "Montgomery, AL",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/82f3a697-ba65-404d-a1ed-360147af7d10"
+        "area": "https://musicbrainz.org/area/2054b43f-446c-45fd-b53e-f8bf23656dd1"
       },
-      "genre": "Post-Hardcore",
+      "genre": "Jazz",
       "apple": [
-        "258668501"
+        "42616562"
       ],
       "youtube": [
-        "UCyipvkWkNpmEQPGovalDjFA",
-        "UCgo9dlUzeF35B9dcnCXzQ1Q"
+        "UCD6Zqo7lr1j2EdF2WdG-pAQ",
+        "UCirPLQsYtHWBmalEbX1LcAA"
       ]
     },
     "vince-guaraldi-trio": {
@@ -1675,59 +1623,6 @@
         "UCuCy0Nk0SoKPyioObCZwgSw"
       ]
     },
-    "title-fight": {
-      "type": "Group",
-      "hometown": {
-        "text": "Kingston, PA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/393fb47d-e039-489d-83ad-821e8020e3fa"
-      },
-      "genre": "Post-Hardcore",
-      "apple": [
-        "262589827"
-      ],
-      "youtube": []
-    },
-    "bad-bunny": {
-      "type": "Person",
-      "hometown": {
-        "text": "San Juan, Puerto Rico",
-        "country": "PR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/c3503bb7-f32d-4536-a1af-b2623f54ab4f"
-      },
-      "genre": "Reggaeton",
-      "apple": [
-        "1126808565"
-      ],
-      "youtube": [
-        "UCmBA_wu8xGg1OfOkfW13Q0Q"
-      ]
-    },
-    "che": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
-    },
-    "jonas-brothers": {
-      "type": "Group",
-      "hometown": {
-        "text": "Wyckoff, NJ",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/aeb49c21-5bb0-4ce7-a175-a25be92a8a3e"
-      },
-      "genre": "Teen Pop",
-      "apple": [
-        "114342891"
-      ],
-      "youtube": [
-        "UCFvXnyAhluG3sa6p3eOs_LA"
-      ]
-    },
     "gracie-abrams": {
       "type": "Person",
       "hometown": {
@@ -1746,55 +1641,20 @@
         "UCwXDwwxNVRXPcPk7ABkakdA"
       ]
     },
-    "sleeping-with-sirens": {
+    "jonas-brothers": {
       "type": "Group",
       "hometown": {
-        "text": "Orlando, FL",
+        "text": "Wyckoff, NJ",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/ec1e55f4-03df-4ba1-a314-1ab959aa3fd6"
+        "area": "https://musicbrainz.org/area/aeb49c21-5bb0-4ce7-a175-a25be92a8a3e"
       },
-      "genre": "Post-Hardcore",
+      "genre": "Teen Pop",
       "apple": [
-        "360773035"
+        "114342891"
       ],
       "youtube": [
-        "UC2P1n0rQG2PtWe7-xEi306g",
-        "UCkP07NVH4ur70nk-qk5vi9Q"
-      ]
-    },
-    "ashe": {
-      "type": "Person",
-      "hometown": {
-        "text": "San Jose, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f95f42b0-59a6-410d-a08e-3db77f4aea8a"
-      },
-      "genre": "Pop",
-      "apple": [
-        "1234718215"
-      ],
-      "youtube": [
-        "UCYx21h__0wVW2wBWX7sQP1A",
-        "UCu4DT36ncDBhuBo1w_vZsFg"
-      ]
-    },
-    "the-living-tombstone": {
-      "type": "Group",
-      "hometown": {
-        "text": "Israel",
-        "country": "IL",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/03691455-bb46-37e3-91d2-cb064a35ffcc"
-      },
-      "genre": "Electronic",
-      "apple": [
-        "527025941"
-      ],
-      "youtube": [
-        "UCFYMDSW-BzeYZKFSxROw3Rg",
-        "UC5EH9egdct4dmAo3AHwzPBA"
+        "UCFvXnyAhluG3sa6p3eOs_LA"
       ]
     },
     "steve-lacy": {
@@ -1815,39 +1675,21 @@
         "UCju-DqP7JNtCnMWFXhLgPHQ"
       ]
     },
-    "katseye": {
-      "type": "Group",
-      "hometown": {
-        "text": "Los Angeles, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
-      },
-      "genre": "Dance-Pop",
-      "apple": [
-        "1754284416"
-      ],
-      "youtube": [
-        "UCA61H4fWOMHikLcUFKyQUog",
-        "UCX9kfYB9t0tnd6DYUC2iuKg"
-      ]
-    },
-    "toby-fox": {
+    "ashe": {
       "type": "Person",
       "hometown": {
-        "text": "Boston, MA",
+        "text": "San Jose, CA",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/e331bfdf-b908-429c-a79b-710cf9c06abb"
+        "area": "https://musicbrainz.org/area/f95f42b0-59a6-410d-a08e-3db77f4aea8a"
       },
-      "genre": "Electronic",
+      "genre": "Pop",
       "apple": [
-        "1060915053"
+        "1234718215"
       ],
       "youtube": [
-        "UC26hbdeqyPRl7VsnK1UhFPw",
-        "UC-KrlyqF3j82_BQgRU22G-g",
-        "UCntaczLM_lWH85oZp6rRX1w"
+        "UCYx21h__0wVW2wBWX7sQP1A",
+        "UCu4DT36ncDBhuBo1w_vZsFg"
       ]
     },
     "sleeptherapy": {
@@ -1856,119 +1698,6 @@
       "genre": "New Age",
       "apple": [
         "993038489"
-      ],
-      "youtube": []
-    },
-    "darlene-love": {
-      "type": "Person",
-      "hometown": {
-        "text": "Los Angeles, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
-      },
-      "genre": "Pop",
-      "apple": [
-        "16326345"
-      ],
-      "youtube": []
-    },
-    "remi-wolf": {
-      "type": "Person",
-      "hometown": {
-        "text": "Palo Alto, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/865e1aac-afed-44d2-8164-b71468328fcd"
-      },
-      "genre": "Alternative Pop",
-      "apple": [
-        "1223869670"
-      ],
-      "youtube": [
-        "UC5jtIev24b3CWoUkCj1CIsg"
-      ]
-    },
-    "snow-strippers": {
-      "type": "Group",
-      "hometown": {
-        "text": "Florida, FL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/d2918f1a-c51e-4a4a-ad7f-cdd88877b25f"
-      },
-      "genre": "Electronic",
-      "apple": [
-        "1597165659"
-      ],
-      "youtube": [
-        "UCwZi8_BHr7eI1FEX4Kq6Zqw",
-        "UCo0Nz4f4R0N9UPXToVnGoqA"
-      ]
-    },
-    "babyface-ray": {
-      "type": "Person",
-      "hometown": {
-        "text": "Detroit, MI",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/b03ff310-d8e2-45cf-9455-769f76641eb2"
-      },
-      "genre": "Detroit Trap",
-      "apple": [
-        "689177365"
-      ],
-      "youtube": [
-        "UCJPyo4ENRsY1zPwHRGA1iXg"
-      ]
-    },
-    "lin-manuel-miranda": {
-      "type": "Person",
-      "hometown": {
-        "text": "Manhattan, NY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/261962ea-d8c2-4eaf-a80c-f14376ffadb0"
-      },
-      "genre": "Musical",
-      "apple": [
-        "329027198"
-      ],
-      "youtube": [
-        "UChwAKuNBC2Bc0G26tlZBI4w",
-        "UCAFIersvPYEQzT7XPRWUj8g"
-      ]
-    },
-    "ayesha-erotica": {
-      "type": "Person",
-      "hometown": {
-        "text": "Huntington Beach, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/a7e6070e-3afd-423e-bd10-faf0d53e4778"
-      },
-      "genre": "Electronic",
-      "apple": [
-        "1161864926"
-      ],
-      "youtube": [
-        "UCYAMwiLVv2LHYF8grFi1PeQ",
-        "UCQ47TkU3Px2299FQ91aqarg",
-        "UCWZRkJpcFYXTwHSwG-OFE-g",
-        "UCVLvS--q_kll3JUxj0mBiJw"
-      ]
-    },
-    "burl-ives": {
-      "type": "Person",
-      "hometown": {
-        "text": "Jasper County, IL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/3157acdd-fbb8-4c1f-b19b-030233c728e4"
-      },
-      "genre": "Christmas Music",
-      "apple": [
-        "355906"
       ],
       "youtube": []
     },
@@ -1989,23 +1718,66 @@
         "UCV8G0JqlvVKkHxNyeog8Ftg"
       ]
     },
-    "6lack": {
+    "remi-wolf": {
       "type": "Person",
       "hometown": {
-        "text": "Baltimore, MD",
+        "text": "Palo Alto, CA",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/2fb5445d-3987-49fe-957a-f730a7acc4a2"
+        "area": "https://musicbrainz.org/area/865e1aac-afed-44d2-8164-b71468328fcd"
       },
-      "genre": "Hip Hop",
+      "genre": "Alternative Pop",
       "apple": [
-        "1016633280"
+        "1223869670"
       ],
       "youtube": [
-        "UCZCtgYHcNe944o9cca11Y9g",
-        "UCgerUw6uCKCZIYvD5sz5ZNg",
-        "UCYRLqThkOVjysBOM6fgkqmQ"
+        "UC5jtIev24b3CWoUkCj1CIsg"
       ]
+    },
+    "darlene-love": {
+      "type": "Person",
+      "hometown": {
+        "text": "Los Angeles, CA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
+      },
+      "genre": "Pop",
+      "apple": [
+        "16326345"
+      ],
+      "youtube": []
+    },
+    "lin-manuel-miranda": {
+      "type": "Person",
+      "hometown": {
+        "text": "Manhattan, NY",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/261962ea-d8c2-4eaf-a80c-f14376ffadb0"
+      },
+      "genre": "Musical",
+      "apple": [
+        "329027198"
+      ],
+      "youtube": [
+        "UChwAKuNBC2Bc0G26tlZBI4w",
+        "UCAFIersvPYEQzT7XPRWUj8g"
+      ]
+    },
+    "burl-ives": {
+      "type": "Person",
+      "hometown": {
+        "text": "Jasper County, IL",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/3157acdd-fbb8-4c1f-b19b-030233c728e4"
+      },
+      "genre": "Christmas Music",
+      "apple": [
+        "355906"
+      ],
+      "youtube": []
     },
     "pooh-shiesty": {
       "type": "Person",
@@ -2024,22 +1796,35 @@
         "UCTBIIbIs83IBsy4E1BQxYBw"
       ]
     },
-    "fontaines-d-c": {
-      "type": "Group",
+    "babyface-ray": {
+      "type": "Person",
       "hometown": {
-        "text": "Dublin, Ireland",
-        "country": "IE",
+        "text": "Detroit, MI",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/462e7952-4fa9-43cd-bc24-2c5c9cd5dd47"
+        "area": "https://musicbrainz.org/area/b03ff310-d8e2-45cf-9455-769f76641eb2"
       },
-      "genre": "Post-Punk",
+      "genre": "Detroit Trap",
       "apple": [
-        "1341828470"
+        "689177365"
       ],
       "youtube": [
-        "UCVtO4Hc3qiKScQBad51RAIQ",
-        "UC0nEcTGDKDsdF4KcCh3-NUQ"
+        "UCJPyo4ENRsY1zPwHRGA1iXg"
       ]
+    },
+    "rylo-rodriguez": {
+      "type": "Person",
+      "hometown": {
+        "text": "Mobile, AL",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/39d41edd-5b4e-496e-a080-077283989dd0"
+      },
+      "genre": "Hip Hop",
+      "apple": [
+        "1315498588"
+      ],
+      "youtube": []
     },
     "frank-ocean": {
       "type": "Person",
@@ -2058,36 +1843,36 @@
         "UCqf-kTp9ERV5T1rPayno7LA"
       ]
     },
-    "dan-shay": {
+    "whiskey-myers": {
       "type": "Group",
       "hometown": {
-        "text": "Nashville, TN",
+        "text": "Palestine, TX",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/e68879f9-bd95-41ff-96ba-c082ff37cc74"
+        "area": "https://musicbrainz.org/area/3f5e93e9-98bb-4c44-b9bf-684845f48a4f"
       },
-      "genre": "Country Pop",
+      "genre": "Southern Rock",
       "apple": [
-        "690319057"
+        "282264074"
       ],
       "youtube": [
-        "UCx8v-goujcpBVF7QKALgp3g"
+        "UCmXowOTCAsI37IahflB80Mw"
       ]
     },
-    "modern-baseball": {
-      "type": "Group",
+    "donny-hathaway": {
+      "type": "Person",
       "hometown": {
-        "text": "Philadelphia, PA",
+        "text": "Chicago, IL",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/0eeb01c2-6e31-46ad-96b8-319749f731d2"
+        "area": "https://musicbrainz.org/area/29a709d8-0320-493e-8d0c-f2c386662b7f"
       },
-      "genre": "Emo",
+      "genre": "Soul",
       "apple": [
-        "586410858"
+        "259459"
       ],
       "youtube": [
-        "UCJqIgdx_-6AZgKvMGx4gNRw"
+        "UC4eOTxe9XeQ9nuC-wDX6qQw"
       ]
     },
     "sienna-spiro": {
@@ -2107,112 +1892,6 @@
         "UCf5GUgSQC4CU8idz_OH8jqQ"
       ]
     },
-    "loathe": {
-      "type": "Group",
-      "hometown": {
-        "text": "Malta",
-        "country": "MT",
-        "kind": "area",
-        "area": "https://musicbrainz.org/area/050c94f7-1413-3a34-bb90-4a94f3bb2084"
-      },
-      "genre": "Death Metal",
-      "apple": [],
-      "youtube": []
-    },
-    "rylo-rodriguez": {
-      "type": "Person",
-      "hometown": {
-        "text": "Mobile, AL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/39d41edd-5b4e-496e-a080-077283989dd0"
-      },
-      "genre": "Hip Hop",
-      "apple": [
-        "1315498588"
-      ],
-      "youtube": []
-    },
-    "eagles": {
-      "type": "Group",
-      "hometown": {
-        "text": "Los Angeles, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
-      },
-      "genre": "Rock",
-      "apple": [
-        "1053549"
-      ],
-      "youtube": [
-        "UCPTypnDNlOZVnD7MY30_YBw",
-        "UC49r4GNHHpc-eQ9hmD2Rg6A"
-      ]
-    },
-    "superheaven": {
-      "type": "Group",
-      "hometown": {
-        "text": "Doylestown, PA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/3c9c0781-4365-41d0-a3e9-847e2020a699"
-      },
-      "genre": "Alternative Rock",
-      "apple": [
-        "899726705"
-      ],
-      "youtube": [
-        "UC-0ZI1IYz0z2mM7P_Kwwq-A",
-        "UCO_D-USTTOQuhWRea2-kneQ"
-      ]
-    },
-    "gene-autry": {
-      "type": "Person",
-      "hometown": {
-        "text": "Tioga, TX",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/dba43793-1bfe-4168-b92f-075c879ad536"
-      },
-      "genre": "Country",
-      "apple": [
-        "491366"
-      ],
-      "youtube": []
-    },
-    "whiskey-myers": {
-      "type": "Group",
-      "hometown": {
-        "text": "Palestine, TX",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/3f5e93e9-98bb-4c44-b9bf-684845f48a4f"
-      },
-      "genre": "Southern Rock",
-      "apple": [
-        "282264074"
-      ],
-      "youtube": [
-        "UCmXowOTCAsI37IahflB80Mw"
-      ]
-    },
-    "mom-jeans": {
-      "type": "Group",
-      "hometown": {
-        "text": "Berkeley, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f9719692-c39a-4d9c-bf8c-dd4035b09534"
-      },
-      "genre": "Emo",
-      "apple": [
-        "1126562395"
-      ],
-      "youtube": [
-        "UCLWPfP0J0bBv7P3Yd3pp7ew"
-      ]
-    },
     "summer-walker": {
       "type": "Person",
       "hometown": {
@@ -2230,102 +1909,71 @@
         "UCSpNS4dJ8wIScwMqatIdiQw"
       ]
     },
-    "donny-hathaway": {
+    "6lack": {
       "type": "Person",
       "hometown": {
-        "text": "Chicago, IL",
+        "text": "Baltimore, MD",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/29a709d8-0320-493e-8d0c-f2c386662b7f"
-      },
-      "genre": "Soul",
-      "apple": [
-        "259459"
-      ],
-      "youtube": [
-        "UC4eOTxe9XeQ9nuC-wDX6qQw"
-      ]
-    },
-    "kmfdm": {
-      "type": "Group",
-      "hometown": {
-        "text": "Paris, France",
-        "country": "FR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/dc10c22b-e510-4006-8b7f-fecb4f36436e"
-      },
-      "genre": "Industrial Rock",
-      "apple": [
-        "5544454"
-      ],
-      "youtube": [
-        "UC1SuwvYIRGVHmfZG4HQ-4TA",
-        "UCZ2V545mkkJIeQxtCfi47NQ"
-      ]
-    },
-    "hum": {
-      "type": "Group",
-      "hometown": {
-        "text": "Champaign, IL",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/14e7a419-ac00-4569-a2e9-c74f9ed47ff2"
-      },
-      "genre": "Alternative Rock",
-      "apple": [
-        "509823"
-      ],
-      "youtube": []
-    },
-    "offset": {
-      "type": "Person",
-      "hometown": {
-        "text": "Lawrenceville, GA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/4222b62f-c051-4813-8eae-77aaff46b7a1"
+        "area": "https://musicbrainz.org/area/2fb5445d-3987-49fe-957a-f730a7acc4a2"
       },
       "genre": "Hip Hop",
       "apple": [
-        "3973268"
+        "1016633280"
       ],
       "youtube": [
-        "UCLRm9H9a-2bAna0E-r5n8pg",
-        "UCHnnN7-fplQL9W8G_pTkSxg"
+        "UCZCtgYHcNe944o9cca11Y9g",
+        "UCgerUw6uCKCZIYvD5sz5ZNg",
+        "UCYRLqThkOVjysBOM6fgkqmQ"
       ]
     },
-    "bryson-tiller": {
-      "type": "Person",
-      "hometown": {
-        "text": "Louisville, KY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/b21e4552-050d-4c0c-ac5a-031108eb0c47"
-      },
-      "genre": "Contemporary R&B",
-      "apple": [
-        "642591128"
-      ],
-      "youtube": [
-        "UCCnPBkdur_5DHdsLI2pQ1qw",
-        "UC7O6XpyxQ9AUoKE-S-ixq5Q"
-      ]
-    },
-    "sleep-token": {
+    "dan-shay": {
       "type": "Group",
       "hometown": {
-        "text": "London, UK",
-        "country": "GB",
+        "text": "Nashville, TN",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f03d09b3-39dc-4083-afd6-159e3f0d462f"
+        "area": "https://musicbrainz.org/area/e68879f9-bd95-41ff-96ba-c082ff37cc74"
       },
-      "genre": "Progressive Metal",
+      "genre": "Country Pop",
       "apple": [
-        "1153723033"
+        "690319057"
       ],
       "youtube": [
-        "UC-FsT1b7rc-mKVOjikjw5jg",
-        "UCjS9WiKfJgltFPDecfIHtDg"
+        "UCx8v-goujcpBVF7QKALgp3g"
+      ]
+    },
+    "gene-autry": {
+      "type": "Person",
+      "hometown": {
+        "text": "Tioga, TX",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/dba43793-1bfe-4168-b92f-075c879ad536"
+      },
+      "genre": "Country",
+      "apple": [
+        "491366"
+      ],
+      "youtube": []
+    },
+    "chuck-berry": {
+      "type": "Person",
+      "hometown": {
+        "text": "St. Louis, MO",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/759f9567-9107-40ef-a825-e57824a62e70"
+      },
+      "genre": "Rock And Roll",
+      "apple": [
+        "343170"
+      ],
+      "youtube": [
+        "UCjsrlAJyfzPeBIPbinoCnSQ",
+        "UCk0YBqtXKF9p-nfyjVoW9Cg",
+        "UCUfKmP9mv1yUkxlE5DDX5Zg",
+        "UC4lSAGYiQVrDIqE_cQf6GQQ"
       ]
     },
     "jose-feliciano": {
@@ -2361,81 +2009,56 @@
         "UCZFWPqqPkFlNwIxcpsLOwew"
       ]
     },
-    "a-heartwell-ending": {
+    "eagles": {
       "type": "Group",
       "hometown": {
-        "text": "Long Beach, CA",
+        "text": "Los Angeles, CA",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/e183ffae-1d35-4c78-b552-957535e40af1"
+        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
       },
-      "genre": null,
+      "genre": "Rock",
       "apple": [
-        "168815027"
-      ],
-      "youtube": []
-    },
-    "chuck-berry": {
-      "type": "Person",
-      "hometown": {
-        "text": "St. Louis, MO",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/759f9567-9107-40ef-a825-e57824a62e70"
-      },
-      "genre": "Rock And Roll",
-      "apple": [
-        "343170"
+        "1053549"
       ],
       "youtube": [
-        "UCjsrlAJyfzPeBIPbinoCnSQ",
-        "UCk0YBqtXKF9p-nfyjVoW9Cg",
-        "UCUfKmP9mv1yUkxlE5DDX5Zg",
-        "UC4lSAGYiQVrDIqE_cQf6GQQ"
+        "UCPTypnDNlOZVnD7MY30_YBw",
+        "UC49r4GNHHpc-eQ9hmD2Rg6A"
       ]
     },
-    "bassvictim": {
-      "type": "Group",
-      "hometown": {
-        "text": "London, UK",
-        "country": "GB",
-        "kind": "area",
-        "area": "https://musicbrainz.org/area/f03d09b3-39dc-4083-afd6-159e3f0d462f"
-      },
-      "genre": "Electroclash",
-      "apple": [
-        "1704163385"
-      ],
-      "youtube": []
-    },
-    "stella-lefty": {
+    "bryson-tiller": {
       "type": "Person",
       "hometown": {
-        "text": "Winnetka, IL",
+        "text": "Louisville, KY",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/cf42e6fb-c513-4fcf-b956-7a3680fe3b71"
+        "area": "https://musicbrainz.org/area/b21e4552-050d-4c0c-ac5a-031108eb0c47"
       },
-      "genre": "Indie Pop",
+      "genre": "Contemporary R&B",
       "apple": [
-        "1641742186"
+        "642591128"
       ],
       "youtube": [
-        "UCTXWFnISFBHXsfR-ghjU3qA",
-        "UCJ6xgoGldjpinfNH5febxZA"
+        "UCCnPBkdur_5DHdsLI2pQ1qw",
+        "UC7O6XpyxQ9AUoKE-S-ixq5Q"
       ]
     },
-    "dazey-and-the-scouts": {
-      "type": "Group",
+    "offset": {
+      "type": "Person",
       "hometown": {
-        "text": "Boston, MA",
+        "text": "Lawrenceville, GA",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/e331bfdf-b908-429c-a79b-710cf9c06abb"
+        "area": "https://musicbrainz.org/area/4222b62f-c051-4813-8eae-77aaff46b7a1"
       },
-      "genre": "Punk",
-      "apple": [],
-      "youtube": []
+      "genre": "Hip Hop",
+      "apple": [
+        "3973268"
+      ],
+      "youtube": [
+        "UCLRm9H9a-2bAna0E-r5n8pg",
+        "UCHnnN7-fplQL9W8G_pTkSxg"
+      ]
     },
     "kodak-black": {
       "type": "Person",
@@ -2473,37 +2096,21 @@
         "UC5RrGzC-JXglhFW5NhT4r6w"
       ]
     },
-    "latto": {
+    "lil-durk": {
       "type": "Person",
       "hometown": {
-        "text": "Columbus, OH",
+        "text": "Chicago, IL",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/18187bcb-18e6-4075-903e-fb976db17a55"
+        "area": "https://musicbrainz.org/area/29a709d8-0320-493e-8d0c-f2c386662b7f"
       },
-      "genre": "Pop Rap",
+      "genre": "Hip Hop",
       "apple": [
-        "419799506"
+        "541282483"
       ],
       "youtube": [
-        "UCRQ6wJbGwbF9Wmvp5HfT7Pg"
-      ]
-    },
-    "fcukers": {
-      "type": "Group",
-      "hometown": {
-        "text": "New York, NY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/74e50e58-5deb-4b99-93a2-decbb365c07f"
-      },
-      "genre": "Electro House",
-      "apple": [
-        "1679474991"
-      ],
-      "youtube": [
-        "UC3LrEJlr7JKuaxoVkfzwf2g",
-        "UCdKVIBxvgZRKg-GMiCaFlsA"
+        "UCSWKNHx2g_yk9VlErHqJaMw",
+        "UCaxOQZrF5llUMp-JjesUz1A"
       ]
     },
     "fuerza-regida": {
@@ -2523,6 +2130,39 @@
         "UC3UBC2hxTTTfI2g6BOcyhPg"
       ]
     },
+    "stella-lefty": {
+      "type": "Person",
+      "hometown": {
+        "text": "Winnetka, IL",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/cf42e6fb-c513-4fcf-b956-7a3680fe3b71"
+      },
+      "genre": "Indie Pop",
+      "apple": [
+        "1641742186"
+      ],
+      "youtube": [
+        "UCTXWFnISFBHXsfR-ghjU3qA",
+        "UCJ6xgoGldjpinfNH5febxZA"
+      ]
+    },
+    "latto": {
+      "type": "Person",
+      "hometown": {
+        "text": "Columbus, OH",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/18187bcb-18e6-4075-903e-fb976db17a55"
+      },
+      "genre": "Pop Rap",
+      "apple": [
+        "419799506"
+      ],
+      "youtube": [
+        "UCRQ6wJbGwbF9Wmvp5HfT7Pg"
+      ]
+    },
     "doris-day": {
       "type": "Person",
       "hometown": {
@@ -2537,38 +2177,87 @@
       ],
       "youtube": []
     },
-    "black-country-new-road": {
-      "type": "Group",
-      "hometown": {
-        "text": "Cambridge, UK",
-        "country": "GB",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/11ba7f4f-3fb9-4b4b-a72f-ab1cd9c37d99"
-      },
-      "genre": "Post-Rock",
-      "apple": [
-        "1449884900"
-      ],
-      "youtube": [
-        "UCWN_Fs7lSjB3T81g-Tw3ZHA"
-      ]
-    },
-    "snoh-aalegra": {
+    "sabrina-carpenter": {
       "type": "Person",
       "hometown": {
-        "text": "Uppsala, Sweden",
-        "country": "SE",
+        "text": "Bucks County, PA",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/4955495c-004d-4c7f-ba17-d9df26388cd0"
+        "area": "https://musicbrainz.org/area/2b680a86-d543-47cd-9361-68ed5ee5a710"
       },
-      "genre": "Alternative R&B",
+      "genre": "Pop",
       "apple": [
-        "891968156"
+        "390647681"
       ],
       "youtube": [
-        "UC8cW5MHsFc5S3A2_X9bDfRQ",
-        "UC-30WnrKJbIedeH_ephNPCw",
-        "UChVibCOlzk9GwJZfbYJOY8A"
+        "UCPKWE1H6xhxwPlqUlKgHb_w",
+        "UCz51ZodJbYUNfkdPHOjJKKw"
+      ]
+    },
+    "junior-h": {
+      "type": "Person",
+      "hometown": {
+        "text": "Guanajuato, Mexico",
+        "country": "MX",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/69da5d57-738f-4107-99a1-d6e454074ae8"
+      },
+      "genre": "Corrido Tumbado",
+      "apple": [
+        "1442059565"
+      ],
+      "youtube": [
+        "UCRRmSKkhOKEO6vIBaxG-ejA"
+      ]
+    },
+    "pentatonix": {
+      "type": "Group",
+      "hometown": {
+        "text": "Arlington, TX",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/bc468dff-11c5-47d0-b5f3-353acbcd14c0"
+      },
+      "genre": "Pop",
+      "apple": [
+        "466047278"
+      ],
+      "youtube": [
+        "UCmv1CLT6ZcFdTJMHxaR9XeA"
+      ]
+    },
+    "bts": {
+      "type": "Group",
+      "hometown": {
+        "text": "Seoul, South Korea",
+        "country": "KR",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/aa03e165-4c73-4959-91c0-a99f9fa8ecab"
+      },
+      "genre": "K-Pop",
+      "apple": [
+        "883131348"
+      ],
+      "youtube": [
+        "UCiPNSjTu0sFVUUFfhPCdEsA",
+        "UCLkAepWjdylmXSltofFvsYQ"
+      ]
+    },
+    "billie-eilish": {
+      "type": "Person",
+      "hometown": {
+        "text": "Los Angeles, CA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
+      },
+      "genre": "Electropop",
+      "apple": [
+        "1065981054"
+      ],
+      "youtube": [
+        "UCiGm_E4ZwYSHV3bcW1pnSeQ",
+        "UCERrDZ8oN0U_n9MphMKERcg"
       ]
     },
     "katy-perry": {
@@ -2589,69 +2278,21 @@
         "UCYvmuw-JtVrTZQ-7Y4kd63Q"
       ]
     },
-    "her-words-kill": {
-      "type": "Group",
-      "hometown": {
-        "text": "City of St Albans, UK",
-        "country": "GB",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/d107417f-3659-4b21-92cf-b840af98c506"
-      },
-      "genre": "Emo",
-      "apple": [
-        "1662153614"
-      ],
-      "youtube": []
-    },
-    "lil-durk": {
+    "brent-faiyaz": {
       "type": "Person",
       "hometown": {
-        "text": "Chicago, IL",
+        "text": "Columbia, MD",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/29a709d8-0320-493e-8d0c-f2c386662b7f"
+        "area": "https://musicbrainz.org/area/526098e1-95a1-43a9-9c56-2f144ba7652a"
       },
-      "genre": "Hip Hop",
+      "genre": "R&B",
       "apple": [
-        "541282483"
+        "960127446"
       ],
       "youtube": [
-        "UCSWKNHx2g_yk9VlErHqJaMw",
-        "UCaxOQZrF5llUMp-JjesUz1A"
-      ]
-    },
-    "pentatonix": {
-      "type": "Group",
-      "hometown": {
-        "text": "Arlington, TX",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/bc468dff-11c5-47d0-b5f3-353acbcd14c0"
-      },
-      "genre": "Pop",
-      "apple": [
-        "466047278"
-      ],
-      "youtube": [
-        "UCmv1CLT6ZcFdTJMHxaR9XeA"
-      ]
-    },
-    "the-hellp": {
-      "type": "Group",
-      "hometown": {
-        "text": "Durango, CO",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/740f008c-2810-426e-81e2-3ada58e0122e"
-      },
-      "genre": "Electroclash",
-      "apple": [
-        "1143680187"
-      ],
-      "youtube": [
-        "UC5PUh3epnGcjBpDjfIdzcjw",
-        "UCk_MIURrCTTBoXoMFJsOQQw",
-        "UCKZnP6eiq4ViJexUgEK1IzQ"
+        "UCtdVC7nSYNOpKroA5JicNig",
+        "UCRBHVPw68XPbJnsl2Cf_eUw"
       ]
     },
     "bing-crosby": {
@@ -2668,145 +2309,6 @@
       ],
       "youtube": [
         "UCaBR-PYmU1mo2FMNzYZjYEg"
-      ]
-    },
-    "oklou": {
-      "type": "Person",
-      "hometown": {
-        "text": "Poitiers, France",
-        "country": "FR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/bb1ecf71-4feb-494a-86e9-53b82bc3778a"
-      },
-      "genre": "Ambient Pop",
-      "apple": [
-        "1156489245"
-      ],
-      "youtube": [
-        "UCPmfaXPGbC03r30Q5eR5atw",
-        "UCnMXElXr66dmFHgZGcjTBSg"
-      ]
-    },
-    "babytron": {
-      "type": "Person",
-      "hometown": {
-        "text": "Ypsilanti, MI",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/9dcb041d-6107-45e1-a447-be986dddfde5"
-      },
-      "genre": "Hip Hop",
-      "apple": [
-        "1473692829"
-      ],
-      "youtube": [
-        "UCHB3KMZ3GQulpgtiln_yvGw"
-      ]
-    },
-    "sabrina-carpenter": {
-      "type": "Person",
-      "hometown": {
-        "text": "Bucks County, PA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/2b680a86-d543-47cd-9361-68ed5ee5a710"
-      },
-      "genre": "Pop",
-      "apple": [
-        "390647681"
-      ],
-      "youtube": [
-        "UCPKWE1H6xhxwPlqUlKgHb_w",
-        "UCz51ZodJbYUNfkdPHOjJKKw"
-      ]
-    },
-    "nova-charisma": {
-      "type": "Group",
-      "hometown": {
-        "text": "London, UK",
-        "country": "GB",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f03d09b3-39dc-4083-afd6-159e3f0d462f"
-      },
-      "genre": "Post-Hardcore",
-      "apple": [
-        "1475303576"
-      ],
-      "youtube": [
-        "UCslTHYVuFoPZzggcZNSz5rA"
-      ]
-    },
-    "jack-harlow": {
-      "type": "Person",
-      "hometown": {
-        "text": "Louisville, KY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/b21e4552-050d-4c0c-ac5a-031108eb0c47"
-      },
-      "genre": "Hip Hop",
-      "apple": [
-        "1047679432"
-      ],
-      "youtube": [
-        "UC6vZl7Qj7JglLDmN_7Or-ZQ",
-        "UCKIOM0Wi1qNV8HFLArK-uYQ"
-      ]
-    },
-    "clarion": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
-    },
-    "billie-eilish": {
-      "type": "Person",
-      "hometown": {
-        "text": "Los Angeles, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
-      },
-      "genre": "Electropop",
-      "apple": [
-        "1065981054"
-      ],
-      "youtube": [
-        "UCiGm_E4ZwYSHV3bcW1pnSeQ",
-        "UCERrDZ8oN0U_n9MphMKERcg"
-      ]
-    },
-    "junior-h": {
-      "type": "Person",
-      "hometown": {
-        "text": "Guanajuato, Mexico",
-        "country": "MX",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/69da5d57-738f-4107-99a1-d6e454074ae8"
-      },
-      "genre": "Corrido Tumbado",
-      "apple": [
-        "1442059565"
-      ],
-      "youtube": [
-        "UCRRmSKkhOKEO6vIBaxG-ejA"
-      ]
-    },
-    "tigers-jaw": {
-      "type": "Group",
-      "hometown": {
-        "text": "Scranton, PA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/65ceae54-78eb-4063-979c-328ca8906d46"
-      },
-      "genre": "Emo",
-      "apple": [
-        "266702551"
-      ],
-      "youtube": [
-        "UC5LogF3cSx64B4Bf3HE2TJg"
       ]
     },
     "the-jacksons": {
@@ -2827,123 +2329,55 @@
         "UC61njVWfh29aExlrfE-2B5w"
       ]
     },
-    "jt-music": {
-      "type": "Group",
-      "hometown": {
-        "text": "United States",
-        "country": "US",
-        "kind": "area",
-        "area": "https://musicbrainz.org/area/489ce91b-6658-3307-9877-795b68554c98"
-      },
-      "genre": "Electronic",
-      "apple": [
-        "302108325",
-        "1315142385"
-      ],
-      "youtube": [
-        "UCzTdZz7z2sPRGCImodwOw0g"
-      ]
-    },
-    "brent-faiyaz": {
+    "jeezy": {
       "type": "Person",
       "hometown": {
-        "text": "Columbia, MD",
+        "text": "Columbia, SC",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/526098e1-95a1-43a9-9c56-2f144ba7652a"
-      },
-      "genre": "R&B",
-      "apple": [
-        "960127446"
-      ],
-      "youtube": [
-        "UCtdVC7nSYNOpKroA5JicNig",
-        "UCRBHVPw68XPbJnsl2Cf_eUw"
-      ]
-    },
-    "lana-del-rey": {
-      "type": "Person",
-      "hometown": {
-        "text": "Manhattan, NY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/261962ea-d8c2-4eaf-a80c-f14376ffadb0"
-      },
-      "genre": "Indie Pop",
-      "apple": [
-        "345693933",
-        "464296584",
-        "292696958"
-      ],
-      "youtube": [
-        "UCqk3CdGN_j8IR9z4uBbVPSg",
-        "UCyqq-aiu3vEHuf5NhwmOJcw"
-      ]
-    },
-    "jorge-rivera-herrans": {
-      "type": "Person",
-      "hometown": {
-        "text": "Dorado, Puerto Rico",
-        "country": "PR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/f88818c9-5413-475d-9555-5182f8bf9eec"
-      },
-      "genre": "Musical",
-      "apple": [
-        "1660193130"
-      ],
-      "youtube": [
-        "UCvayv7u6HrpENlleXekJ2fg"
-      ]
-    },
-    "the-killers": {
-      "type": "Group",
-      "hometown": {
-        "text": "Las Vegas, NV",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/cd22d0ba-c79b-45b3-a8e0-617b240df5f0"
-      },
-      "genre": "Alternative Rock",
-      "apple": [
-        "6483093"
-      ],
-      "youtube": [
-        "UCjB3CzA-MwHrDzuXGweNiMg",
-        "UCkhyoTaWKuB-Rdbb6Z3Z5DA",
-        "UCneQ7UWyu9USLDgMya6T7IA"
-      ]
-    },
-    "21-savage": {
-      "type": "Person",
-      "hometown": {
-        "text": "Plaistow, UK",
-        "country": "GB",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/45b501e3-0c55-4f24-9fde-a822a9c92350"
-      },
-      "genre": "Trap",
-      "apple": [
-        "894820464"
-      ],
-      "youtube": [
-        "UCOjEHmBKwdS7joWpW0VrXkg"
-      ]
-    },
-    "wale": {
-      "type": "Person",
-      "hometown": {
-        "text": "Washington, D.C., DC",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/af59135f-38b5-4ea4-b4e2-dd28c5f0bad7"
+        "area": "https://musicbrainz.org/area/2776df1e-d042-41d6-856e-76c8e1a277b1"
       },
       "genre": "Hip Hop",
       "apple": [
-        "129335935"
+        "19627204",
+        "276972832"
       ],
       "youtube": [
-        "UCN5dSZVxZtDULZ-ogtbEh4Q"
+        "UCOtQCJMkhhR5p71J4fkyRQg"
+      ]
+    },
+    "chris-brown": {
+      "type": "Person",
+      "hometown": {
+        "text": "Tappahannock, VA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/97d811ed-0575-4e68-b899-d0bd7e0017ad"
+      },
+      "genre": "Pop",
+      "apple": [
+        "95705522"
+      ],
+      "youtube": [
+        "UCcYrdFJF7hmPXRNaWdrko4w",
+        "UCm1dsgJNnhaLkY3uAdqN4mA"
+      ]
+    },
+    "luke-combs": {
+      "type": "Person",
+      "hometown": {
+        "text": "Charlotte, NC",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/a647136e-1680-4456-bd3a-750752331141"
+      },
+      "genre": "Country",
+      "apple": [
+        "815635315"
+      ],
+      "youtube": [
+        "UCwLK17rpMFUfktQEcMzSyWg",
+        "UCOSIXyYdT93OzpRnAuWaKjQ"
       ]
     },
     "miranda-lambert": {
@@ -2963,24 +2397,6 @@
         "UCJQplYDHQjYbmADXC-_y27Q",
         "UCMNJ63oR69YW1zL5-fB1muA",
         "UCGFTsgFIv10i0u--5rl8C9A"
-      ]
-    },
-    "tim-mcgraw": {
-      "type": "Person",
-      "hometown": {
-        "text": "Delhi, LA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/67d6789d-24ef-4257-9c05-ef586becbdfd"
-      },
-      "genre": "Country",
-      "apple": [
-        "3496236"
-      ],
-      "youtube": [
-        "UC2mK990tp7umnN6Y-DEGpDg",
-        "UCVUnFlqqMl0dVjU1XegF8lQ",
-        "UC9UQ96xNXcV6DUiBlJRTvjA"
       ]
     },
     "underscores": {
@@ -3065,6 +2481,22 @@
         "UCATzVJ3w7ZEeMA4BhvQqDwQ"
       ]
     },
+    "tiffany-day": {
+      "type": "Person",
+      "hometown": {
+        "text": "Toronto, Canada",
+        "country": "CA",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/74b24e62-d2fe-42d2-9d96-31f2da756c77"
+      },
+      "genre": "Bedroom Pop",
+      "apple": [
+        "1125468067"
+      ],
+      "youtube": [
+        "UCrnrw9LKaE4Y4d2ErsFHoiA"
+      ]
+    },
     "illit": {
       "type": "Group",
       "hometown": {
@@ -3098,20 +2530,37 @@
         "UCs-QBT4qkj_YiQw1ZntDO3g"
       ]
     },
-    "tiffany-day": {
-      "type": "Person",
+    "katseye": {
+      "type": "Group",
       "hometown": {
-        "text": "Toronto, Canada",
-        "country": "CA",
+        "text": "Los Angeles, CA",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/74b24e62-d2fe-42d2-9d96-31f2da756c77"
+        "area": "https://musicbrainz.org/area/1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
       },
-      "genre": "Bedroom Pop",
+      "genre": "Dance-Pop",
       "apple": [
-        "1125468067"
+        "1754284416"
       ],
       "youtube": [
-        "UCrnrw9LKaE4Y4d2ErsFHoiA"
+        "UCA61H4fWOMHikLcUFKyQUog",
+        "UCX9kfYB9t0tnd6DYUC2iuKg"
+      ]
+    },
+    "osamason": {
+      "type": "Person",
+      "hometown": {
+        "text": "Columbus, OH",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/18187bcb-18e6-4075-903e-fb976db17a55"
+      },
+      "genre": "Dark Plugg",
+      "apple": [
+        "1580316111"
+      ],
+      "youtube": [
+        "UCyLjTgYrVIFO2_VSAEO43tA"
       ]
     },
     "lucy-bedroque": {
@@ -3131,6 +2580,13 @@
         "UCFIT0GqFr2l356NmQ-NykBw",
         "UCR887qBoGNDa-AuCUeAb0yw"
       ]
+    },
+    "che": {
+      "type": null,
+      "hometown": null,
+      "genre": null,
+      "apple": [],
+      "youtube": []
     },
     "frost-children": {
       "type": "Group",
@@ -3160,6 +2616,20 @@
       "genre": "Alternative R&B",
       "apple": [
         "1506627251"
+      ],
+      "youtube": []
+    },
+    "cameron-winter": {
+      "type": "Person",
+      "hometown": {
+        "text": "Brooklyn, NY",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/a71b0d32-7752-49e9-8594-2247ad6ac12c"
+      },
+      "genre": "Chamber Folk",
+      "apple": [
+        "1505481050"
       ],
       "youtube": []
     },
@@ -3214,20 +2684,6 @@
         "UCHqD2OBWbcWGmCve99uw47A"
       ]
     },
-    "cameron-winter": {
-      "type": "Person",
-      "hometown": {
-        "text": "Brooklyn, NY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/a71b0d32-7752-49e9-8594-2247ad6ac12c"
-      },
-      "genre": "Chamber Folk",
-      "apple": [
-        "1505481050"
-      ],
-      "youtube": []
-    },
     "tomorrow-x-together": {
       "type": "Group",
       "hometown": {
@@ -3245,22 +2701,19 @@
         "UCdeb5b3bAxn1OXXFFeuCaHg"
       ]
     },
-    "xg": {
-      "type": "Group",
+    "matt-martians": {
+      "type": "Person",
       "hometown": {
-        "text": "Tokyo, Japan",
-        "country": "JP",
+        "text": "Atlanta, GA",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/8dc97297-ac95-4d33-82bc-e07fab26fb5f"
+        "area": "https://musicbrainz.org/area/26e0e534-19ea-4645-bfb3-1aa4e83a4046"
       },
-      "genre": "Pop Rap",
+      "genre": null,
       "apple": [
-        "1609409493"
+        "468152632"
       ],
-      "youtube": [
-        "UC12HMtO5MYph9dCZZ7yygng",
-        "UCafINmoeAbZbK5M4dtQzBww"
-      ]
+      "youtube": []
     },
     "aespa": {
       "type": "Group",
@@ -3276,6 +2729,62 @@
       ],
       "youtube": [
         "UC9GtSLeksfK4yuJ_g1lgQbg"
+      ]
+    },
+    "geese": {
+      "type": "Group",
+      "hometown": null,
+      "genre": null,
+      "apple": [],
+      "youtube": []
+    },
+    "nova-charisma": {
+      "type": "Group",
+      "hometown": {
+        "text": "London, UK",
+        "country": "GB",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/f03d09b3-39dc-4083-afd6-159e3f0d462f"
+      },
+      "genre": "Post-Hardcore",
+      "apple": [
+        "1475303576"
+      ],
+      "youtube": [
+        "UCslTHYVuFoPZzggcZNSz5rA"
+      ]
+    },
+    "dazey-and-the-scouts": {
+      "type": "Group",
+      "hometown": {
+        "text": "Boston, MA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/e331bfdf-b908-429c-a79b-710cf9c06abb"
+      },
+      "genre": "Punk",
+      "apple": [
+        "1225093213"
+      ],
+      "youtube": [
+        "UCsaySIT81UOfAL6nsrxV16Q"
+      ]
+    },
+    "snow-strippers": {
+      "type": "Group",
+      "hometown": {
+        "text": "Florida, FL",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/d2918f1a-c51e-4a4a-ad7f-cdd88877b25f"
+      },
+      "genre": "Electronic",
+      "apple": [
+        "1597165659"
+      ],
+      "youtube": [
+        "UCwZi8_BHr7eI1FEX4Kq6Zqw",
+        "UCo0Nz4f4R0N9UPXToVnGoqA"
       ]
     },
     "john-mayer": {
@@ -3295,26 +2804,22 @@
         "UCi1mYtUWs0JRkPl6bNVRL_Q"
       ]
     },
-    "matt-martians": {
-      "type": "Person",
-      "hometown": {
-        "text": "Atlanta, GA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/26e0e534-19ea-4645-bfb3-1aa4e83a4046"
-      },
-      "genre": null,
-      "apple": [
-        "468152632"
-      ],
-      "youtube": []
-    },
-    "geese": {
+    "xg": {
       "type": "Group",
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
+      "hometown": {
+        "text": "Tokyo, Japan",
+        "country": "JP",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/8dc97297-ac95-4d33-82bc-e07fab26fb5f"
+      },
+      "genre": "Pop Rap",
+      "apple": [
+        "1609409493"
+      ],
+      "youtube": [
+        "UC12HMtO5MYph9dCZZ7yygng",
+        "UCafINmoeAbZbK5M4dtQzBww"
+      ]
     },
     "sidney-gish": {
       "type": "Person",
@@ -3343,22 +2848,6 @@
         "1098722439"
       ],
       "youtube": []
-    },
-    "hearts2hearts": {
-      "type": "Group",
-      "hometown": {
-        "text": "Seoul, South Korea",
-        "country": "KR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/aa03e165-4c73-4959-91c0-a99f9fa8ecab"
-      },
-      "genre": "K-Pop",
-      "apple": [
-        "1793698498"
-      ],
-      "youtube": [
-        "UC7Q3HUnJA3nvjZR2JeMn2Cw"
-      ]
     },
     "newjeans": {
       "type": "Group",
@@ -3391,6 +2880,22 @@
       ],
       "youtube": []
     },
+    "hearts2hearts": {
+      "type": "Group",
+      "hometown": {
+        "text": "Seoul, South Korea",
+        "country": "KR",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/aa03e165-4c73-4959-91c0-a99f9fa8ecab"
+      },
+      "genre": "K-Pop",
+      "apple": [
+        "1793698498"
+      ],
+      "youtube": [
+        "UC7Q3HUnJA3nvjZR2JeMn2Cw"
+      ]
+    },
     "ethel-cain": {
       "type": "Person",
       "hometown": {
@@ -3406,6 +2911,22 @@
       "youtube": [
         "UCdRxl_zUkt98NQtGaVvdqBQ",
         "UCBbh9rRZc-Qm4Dk5CJFbFng"
+      ]
+    },
+    "big-thief": {
+      "type": "Group",
+      "hometown": {
+        "text": "Brooklyn, NY",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/a71b0d32-7752-49e9-8594-2247ad6ac12c"
+      },
+      "genre": "Indie Rock",
+      "apple": [
+        "1083255351"
+      ],
+      "youtube": [
+        "UCvN64FqCG5hi2cTsOLH2lqQ"
       ]
     },
     "magdalena-bay": {
@@ -3425,22 +2946,6 @@
         "UCuW8oZH4asLgvJ9FstClVzQ"
       ]
     },
-    "big-thief": {
-      "type": "Group",
-      "hometown": {
-        "text": "Brooklyn, NY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/a71b0d32-7752-49e9-8594-2247ad6ac12c"
-      },
-      "genre": "Indie Rock",
-      "apple": [
-        "1083255351"
-      ],
-      "youtube": [
-        "UCvN64FqCG5hi2cTsOLH2lqQ"
-      ]
-    },
     "destroy-lonely": {
       "type": "Person",
       "hometown": {
@@ -3456,6 +2961,13 @@
       "youtube": [
         "UCylvCifeaY7gi1zjhRfpcMg"
       ]
+    },
+    "cortis": {
+      "type": null,
+      "hometown": null,
+      "genre": null,
+      "apple": [],
+      "youtube": []
     },
     "lizzy-mcalpine": {
       "type": "Person",
@@ -3473,33 +2985,34 @@
         "UCn-fhn3NbPzOeM39yv4k5hw"
       ]
     },
-    "luvcat": {
-      "type": "Person",
+    "hot-freaks": {
+      "type": "Group",
       "hometown": {
-        "text": "Liverpool, UK",
-        "country": "GB",
+        "text": "Ghent, Belgium",
+        "country": "BE",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/c249c30e-88ab-4b2f-a745-96a25bd7afee"
+        "area": "https://musicbrainz.org/area/45125c6a-db29-4300-bd26-9ff9ed24a3e7"
       },
       "genre": null,
+      "apple": [],
+      "youtube": []
+    },
+    "fontaines-d-c": {
+      "type": "Group",
+      "hometown": {
+        "text": "Dublin, Ireland",
+        "country": "IE",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/462e7952-4fa9-43cd-bc24-2c5c9cd5dd47"
+      },
+      "genre": "Post-Punk",
       "apple": [
-        "1749529768"
+        "1341828470"
       ],
-      "youtube": []
-    },
-    "yung-lean": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
-    },
-    "cortis": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
+      "youtube": [
+        "UCVtO4Hc3qiKScQBad51RAIQ",
+        "UC0nEcTGDKDsdF4KcCh3-NUQ"
+      ]
     },
     "rosalia": {
       "type": "Person",
@@ -3518,33 +3031,17 @@
         "UCy2bCk5KnIfjmWYFHMZcd5w"
       ]
     },
-    "esdeekid": {
+    "luvcat": {
       "type": "Person",
       "hometown": {
         "text": "Liverpool, UK",
         "country": "GB",
-        "kind": "area",
+        "kind": "begin-area",
         "area": "https://musicbrainz.org/area/c249c30e-88ab-4b2f-a745-96a25bd7afee"
-      },
-      "genre": "Jerk",
-      "apple": [
-        "1754179834"
-      ],
-      "youtube": [
-        "UC8jLPGsRRCTaK-PAWIfCrpg"
-      ]
-    },
-    "susannah-joffe": {
-      "type": "Person",
-      "hometown": {
-        "text": "Austin, TX",
-        "country": "US",
-        "kind": "area",
-        "area": "https://musicbrainz.org/area/58d2816b-daf9-4fc5-962c-06967f14a5e5"
       },
       "genre": null,
       "apple": [
-        "1497474765"
+        "1749529768"
       ],
       "youtube": []
     },
@@ -3564,6 +3061,22 @@
         "UCkrDEGNM3mqZXHk2MfnOjMw"
       ]
     },
+    "esdeekid": {
+      "type": "Person",
+      "hometown": {
+        "text": "Liverpool, UK",
+        "country": "GB",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/c249c30e-88ab-4b2f-a745-96a25bd7afee"
+      },
+      "genre": "Jerk",
+      "apple": [
+        "1754179834"
+      ],
+      "youtube": [
+        "UC8jLPGsRRCTaK-PAWIfCrpg"
+      ]
+    },
     "rusino": {
       "type": "Person",
       "hometown": {
@@ -3580,35 +3093,67 @@
         "UCjuAuVO76nZ0mjYzdz3961Q"
       ]
     },
-    "osamason": {
-      "type": "Person",
+    "kiiikiii": {
+      "type": "Group",
       "hometown": {
-        "text": "Columbus, OH",
-        "country": "US",
+        "text": "Seoul, South Korea",
+        "country": "KR",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/18187bcb-18e6-4075-903e-fb976db17a55"
+        "area": "https://musicbrainz.org/area/aa03e165-4c73-4959-91c0-a99f9fa8ecab"
       },
-      "genre": "Dark Plugg",
+      "genre": "K-Pop",
       "apple": [
-        "1580316111"
+        "1795471746"
       ],
       "youtube": [
-        "UCyLjTgYrVIFO2_VSAEO43tA"
+        "UCaHwGJXFb28TekZMf7iFg5Q"
       ]
     },
-    "yung-miami": {
+    "susannah-joffe": {
       "type": "Person",
       "hometown": {
-        "text": "Miami, FL",
+        "text": "Austin, TX",
+        "country": "US",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/58d2816b-daf9-4fc5-962c-06967f14a5e5"
+      },
+      "genre": null,
+      "apple": [
+        "1497474765"
+      ],
+      "youtube": []
+    },
+    "21-savage": {
+      "type": "Person",
+      "hometown": {
+        "text": "Plaistow, UK",
+        "country": "GB",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/45b501e3-0c55-4f24-9fde-a822a9c92350"
+      },
+      "genre": "Trap",
+      "apple": [
+        "894820464"
+      ],
+      "youtube": [
+        "UCOjEHmBKwdS7joWpW0VrXkg"
+      ]
+    },
+    "wale": {
+      "type": "Person",
+      "hometown": {
+        "text": "Washington, D.C., DC",
         "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/4a9aeb42-3763-4234-8fb8-1167ac1dfdfe"
+        "area": "https://musicbrainz.org/area/af59135f-38b5-4ea4-b4e2-dd28c5f0bad7"
       },
       "genre": "Hip Hop",
       "apple": [
-        "1476226954"
+        "129335935"
       ],
-      "youtube": []
+      "youtube": [
+        "UCN5dSZVxZtDULZ-ogtbEh4Q"
+      ]
     },
     "tezzus": {
       "type": "Person",
@@ -3635,15 +3180,6 @@
         "UCuwdplPbuTFZj_64d03tSBA",
         "UCm6WwhIkHJFRGQd7ttnr9lQ"
       ]
-    },
-    "emma-ogier": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [
-        "1571801234"
-      ],
-      "youtube": []
     },
     "lucki": {
       "type": "Person",
@@ -3675,6 +3211,29 @@
       ],
       "youtube": []
     },
+    "emma-ogier": {
+      "type": null,
+      "hometown": null,
+      "genre": null,
+      "apple": [
+        "1571801234"
+      ],
+      "youtube": []
+    },
+    "yung-miami": {
+      "type": "Person",
+      "hometown": {
+        "text": "Miami, FL",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/4a9aeb42-3763-4234-8fb8-1167ac1dfdfe"
+      },
+      "genre": "Hip Hop",
+      "apple": [
+        "1476226954"
+      ],
+      "youtube": []
+    },
     "lil-crix": {
       "type": "Person",
       "hometown": {
@@ -3701,37 +3260,6 @@
         "UC-QfBKLrg-2D-2QDGwl6JfA"
       ]
     },
-    "mez": {
-      "type": "Person",
-      "hometown": {
-        "text": "Fort Campbell, KY",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/82d73ece-d147-480a-871c-f8247a8a4204"
-      },
-      "genre": "Hip Hop",
-      "apple": [
-        "1454545344"
-      ],
-      "youtube": []
-    },
-    "anderson-paak": {
-      "type": "Person",
-      "hometown": {
-        "text": "Oxnard, CA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/57dcc070-ab3b-4391-8f8d-e4445041efcf"
-      },
-      "genre": "R&B",
-      "apple": [
-        "855484536"
-      ],
-      "youtube": [
-        "UCVMSK1i_uksa4FrXZZqGYvw",
-        "UCLdqZBVvWa174TnYyLC-IAg"
-      ]
-    },
     "femtanyl": {
       "type": "Group",
       "hometown": {
@@ -3749,6 +3277,47 @@
         "UCj5c28ez9-QD0ard5b0dgtQ"
       ]
     },
+    "bassvictim": {
+      "type": "Group",
+      "hometown": {
+        "text": "London, UK",
+        "country": "GB",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/f03d09b3-39dc-4083-afd6-159e3f0d462f"
+      },
+      "genre": "Electroclash",
+      "apple": [
+        "1704163385"
+      ],
+      "youtube": []
+    },
+    "yung-hood": {
+      "type": null,
+      "hometown": null,
+      "genre": null,
+      "apple": [
+        "251226851"
+      ],
+      "youtube": []
+    },
+    "snoop-dogg": {
+      "type": "Person",
+      "hometown": {
+        "text": "Long Beach, CA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/e183ffae-1d35-4c78-b552-957535e40af1"
+      },
+      "genre": "Hip Hop",
+      "apple": [
+        "21769"
+      ],
+      "youtube": [
+        "UCL7CNO0U9SjWFbu7veoLRBw",
+        "UC-OO324clObi3H-U0bP77dw",
+        "UC7xz_YipuZtypOuVALNzeog"
+      ]
+    },
     "pfg": {
       "type": "Person",
       "hometown": {
@@ -3762,22 +3331,6 @@
         "1726939940"
       ],
       "youtube": []
-    },
-    "artist": {
-      "type": "Person",
-      "hometown": {
-        "text": "Hirosaki, Japan",
-        "country": "JP",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/63b3287c-f963-4f95-9efe-2bf8a130a152"
-      },
-      "genre": "City Pop",
-      "apple": [
-        "188905287"
-      ],
-      "youtube": [
-        "UCx9lUERUUMaQ5uCeKkAX6wA"
-      ]
     },
     "smokedope2016": {
       "type": "Person",
@@ -3796,36 +3349,33 @@
         "UCtVew4NpMDiwkMFha8AiV8A"
       ]
     },
-    "yves": {
+    "murdagang-pb": {
       "type": "Person",
       "hometown": {
-        "text": "Busan, South Korea",
-        "country": "KR",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/c8a88ba5-5d4e-4cbf-b8ab-dd0e6d99a940"
+        "text": "Fort Worth, TX",
+        "country": "US",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/ae96202a-e993-45de-adfe-a8c6b66a781d"
       },
-      "genre": "K-Pop",
-      "apple": [
-        "1587146428"
-      ],
-      "youtube": [
-        "UCMuK2QPg9oFJ1-veMCw3Irg"
-      ]
+      "genre": null,
+      "apple": [],
+      "youtube": []
     },
-    "kiiikiii": {
+    "fcukers": {
       "type": "Group",
       "hometown": {
-        "text": "Seoul, South Korea",
-        "country": "KR",
+        "text": "New York, NY",
+        "country": "US",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/aa03e165-4c73-4959-91c0-a99f9fa8ecab"
+        "area": "https://musicbrainz.org/area/74e50e58-5deb-4b99-93a2-decbb365c07f"
       },
-      "genre": "K-Pop",
+      "genre": "Electro House",
       "apple": [
-        "1795471746"
+        "1679474991"
       ],
       "youtube": [
-        "UCaHwGJXFb28TekZMf7iFg5Q"
+        "UC3LrEJlr7JKuaxoVkfzwf2g",
+        "UCdKVIBxvgZRKg-GMiCaFlsA"
       ]
     },
     "venturing": {
@@ -3846,6 +3396,34 @@
         "UC64skRSYBH_Uu8LiF2XnJQQ",
         "UC_tTc7KR0qI_otjcGgWN1eA"
       ]
+    },
+    "rosama": {
+      "type": "Person",
+      "hometown": {
+        "text": "Texas, TX",
+        "country": "US",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/f934c8da-e40e-4056-8f8c-212e68fdcaec"
+      },
+      "genre": "Hip Hop",
+      "apple": [],
+      "youtube": [
+        "UChDjR43fQimRaaWRH1FOv2Q"
+      ]
+    },
+    "lelo": {
+      "type": "Person",
+      "hometown": {
+        "text": "Oak Park, MI",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/e9139b0a-8b7f-4605-bf8f-c276ff0062d0"
+      },
+      "genre": "Hip Hop",
+      "apple": [
+        "1443736146"
+      ],
+      "youtube": []
     },
     "iconic-savvy": {
       "type": "Person",
@@ -3870,6 +3448,24 @@
         "UCZOMSOTRZJmSwCWxmnJFxKg"
       ]
     },
+    "toby-fox": {
+      "type": "Person",
+      "hometown": {
+        "text": "Boston, MA",
+        "country": "US",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/e331bfdf-b908-429c-a79b-710cf9c06abb"
+      },
+      "genre": "Electronic",
+      "apple": [
+        "1060915053"
+      ],
+      "youtube": [
+        "UC26hbdeqyPRl7VsnK1UhFPw",
+        "UC-KrlyqF3j82_BQgRU22G-g",
+        "UCntaczLM_lWH85oZp6rRX1w"
+      ]
+    },
     "damien-dempsey": {
       "type": "Person",
       "hometown": {
@@ -3884,18 +3480,46 @@
       ],
       "youtube": []
     },
-    "lelo": {
+    "yves": {
       "type": "Person",
       "hometown": {
-        "text": "Oak Park, MI",
-        "country": "US",
+        "text": "Busan, South Korea",
+        "country": "KR",
         "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/e9139b0a-8b7f-4605-bf8f-c276ff0062d0"
+        "area": "https://musicbrainz.org/area/c8a88ba5-5d4e-4cbf-b8ab-dd0e6d99a940"
+      },
+      "genre": "K-Pop",
+      "apple": [
+        "1587146428"
+      ],
+      "youtube": [
+        "UCMuK2QPg9oFJ1-veMCw3Irg"
+      ]
+    },
+    "holidays-in-united-states": {
+      "type": "Group",
+      "hometown": {
+        "text": "New York, NY",
+        "country": "US",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/74e50e58-5deb-4b99-93a2-decbb365c07f"
+      },
+      "genre": "Emo",
+      "apple": [
+        "1716624268"
+      ],
+      "youtube": []
+    },
+    "montana-700": {
+      "type": "Person",
+      "hometown": {
+        "text": "Dallas, TX",
+        "country": "US",
+        "kind": "area",
+        "area": "https://musicbrainz.org/area/e96f1c0d-721b-470d-a9c4-0aa2d89cf9e7"
       },
       "genre": "Hip Hop",
-      "apple": [
-        "1443736146"
-      ],
+      "apple": [],
       "youtube": []
     },
     "james-tonic": {
@@ -3913,27 +3537,6 @@
       "youtube": [
         "UCmtv_Ag10wSbfRbFxLgTGxw"
       ]
-    },
-    "dj-bandz": {
-      "type": null,
-      "hometown": null,
-      "genre": null,
-      "apple": [],
-      "youtube": []
-    },
-    "holidays-in-united-states": {
-      "type": "Group",
-      "hometown": {
-        "text": "New York, NY",
-        "country": "US",
-        "kind": "area",
-        "area": "https://musicbrainz.org/area/74e50e58-5deb-4b99-93a2-decbb365c07f"
-      },
-      "genre": "Emo",
-      "apple": [
-        "1716624268"
-      ],
-      "youtube": []
     },
     "control-freak": {
       "type": "Person",
@@ -3960,22 +3563,6 @@
         "1372500473"
       ],
       "youtube": []
-    },
-    "fridayy": {
-      "type": "Person",
-      "hometown": {
-        "text": "Pennsylvania, PA",
-        "country": "US",
-        "kind": "begin-area",
-        "area": "https://musicbrainz.org/area/75d8fdcf-03e9-43d9-9399-131b8e118b0b"
-      },
-      "genre": "R&B",
-      "apple": [
-        "1491583681"
-      ],
-      "youtube": [
-        "UCeXboEeKNXECsxz0Fel-qFg"
-      ]
     },
     "bebe-stockwell": {
       "type": "Person",
@@ -4023,14 +3610,22 @@
         "UCcSs_ahfAdcXif9ytpARdfQ"
       ]
     },
-    "ayetian": {
+    "nitepunk": {
       "type": "Person",
-      "hometown": null,
-      "genre": null,
+      "hometown": {
+        "text": "Georgia",
+        "country": "GE",
+        "kind": "begin-area",
+        "area": "https://musicbrainz.org/area/7e081aa0-817b-3ae0-9fe2-4bb4e3b3cc95"
+      },
+      "genre": "Bass House",
       "apple": [
-        "1621433374"
+        "975606148"
       ],
-      "youtube": []
+      "youtube": [
+        "UCeJfusKugd1Iz0wzxbDS93g",
+        "UCRFmTe8fWJDJ-XKL10VTPTw"
+      ]
     }
   }
 }
