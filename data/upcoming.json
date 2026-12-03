@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:19:36.097Z",
+  "generatedAt": "2026-12-03T07:23:29.193Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -54,7 +54,8 @@
       "id": "olivia-rodrigo"
     },
     "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
-      "name": "The Last Dinner Party"
+      "name": "The Last Dinner Party",
+      "id": "the-last-dinner-party"
     },
     "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12": {
       "name": "Noah Kahan",
@@ -68,18 +69,12 @@
       "id": "remi-wolf"
     },
     "6f38418e-4695-4e20-a792-431929e95ee5": {
-      "name": "Tiny Habits"
+      "name": "Tiny Habits",
+      "id": "tiny-habits"
     },
     "36086094-c2a4-49b9-8572-0fbf12fc3409": {
       "name": "Ashe",
       "id": "ashe"
-    },
-    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
-      "name": "Mariah Carey",
-      "id": "mariah-carey"
-    },
-    "dfa715ac-b536-44df-af43-570d3ea3edec": {
-      "name": "Sugababes"
     },
     "51e90731-08c0-4f60-89b6-5b78e5844de8": {
       "name": "Zach Bryan",
@@ -90,6 +85,13 @@
     },
     "61a04f15-0929-4bb6-bd4e-dabdf8e19f68": {
       "name": "Ryan Bingham"
+    },
+    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
+      "name": "Mariah Carey",
+      "id": "mariah-carey"
+    },
+    "dfa715ac-b536-44df-af43-570d3ea3edec": {
+      "name": "Sugababes"
     },
     "a0723a3c-4135-438e-85c5-012712144ede": {
       "name": "Don Toliver",
@@ -145,7 +147,8 @@
       "name": "Fousheé"
     },
     "396a9525-0994-4542-b480-c4587feeb476": {
-      "name": "Tinashe"
+      "name": "Tinashe",
+      "id": "tinashe"
     },
     "d23dc845-caac-4758-8b52-0f6e42a3c5c3": {
       "name": "Kylie Minogue"
@@ -169,50 +172,12 @@
     "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
       "name": "Majid Jordan"
     },
-    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
-      "name": "The Jacksons",
-      "id": "the-jacksons"
+    "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19": {
+      "name": "Post Malone",
+      "id": "post-malone"
     },
-    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
-      "name": "Sister Sledge"
-    },
-    "3f1ed758-50e4-401f-8dc6-e0066e546e7c": {
-      "name": "Frost Children",
-      "id": "frost-children"
-    },
-    "53d6e055-9d34-4026-a411-389e9f6c77f0": {
-      "name": "Kuru"
-    },
-    "38ed4923-005f-4ba0-baf7-749269dfea29": {
-      "name": "Dexter and The Moonrocks",
-      "id": "dexter-and-the-moonrocks"
-    },
-    "11b34f7b-42d0-4d16-a96f-f47a517cca7d": {
-      "name": "Return to Dust"
-    },
-    "6ffb8ea9-2370-44d8-b678-e9237bbd347b": {
-      "name": "Kings of Leon",
-      "id": "kings-of-leon"
-    },
-    "07b6020a-c539-4d68-aeef-f159f3befc76": {
-      "name": "Band of Horses"
-    },
-    "8cf32b06-c5a3-4804-a967-376f88d12aad": {
-      "name": "Ocean Alley"
-    },
-    "a2d140d8-ae17-4d72-b680-b89c77f1ed52": {
-      "name": "This Is Lorelei"
-    },
-    "9cfabb8c-24a3-498d-b383-bb5324cfe30f": {
-      "name": "Sidney Gish",
-      "id": "sidney-gish"
-    },
-    "ee0b11de-0c8a-4267-9886-198f4579e1db": {
-      "name": "Lizzy McAlpine",
-      "id": "lizzy-mcalpine"
-    },
-    "40c857d5-6ab0-41f4-aa1d-7614a79a0686": {
-      "name": "Post Animal"
+    "addb00fd-733c-4223-8fdf-f78be2488acd": {
+      "name": "Alesso"
     },
     "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
       "name": "Fontaines D.C.",
@@ -251,67 +216,19 @@
   },
   "cosigns": [
     {
-      "from": "d89de379-665d-425c-b2e9-41b95d1edb36",
-      "to": "2e8ca124-e38a-4dab-93dd-c9f3d415902b",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 2,
-      "first": "2026-12-02",
-      "last": "2026-12-13",
-      "next": {
-        "tour": "Silverstein & Story Of The Year: CAMP SCREAMO TOUR",
-        "date": "2026-12-02",
-        "city": "Baltimore",
-        "url": "https://www.ticketmaster.com/silverstein-story-of-the-year-camp-baltimore-maryland-12-02-2026/event/150064F69AE59731"
-      }
-    },
-    {
       "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
       "to": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
       "types": [
         "upcoming"
       ],
-      "shows": 7,
-      "first": "2026-12-02",
+      "shows": 6,
+      "first": "2026-12-03",
       "last": "2026-12-14",
       "next": {
         "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "city": "Denver",
-        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-02-2026/event/1E0064B2E736C3FD"
-      }
-    },
-    {
-      "from": "7eb1ce54-a355-41f9-8d68-e018b096d427",
-      "to": "a298565e-d43e-46c4-b35c-bfe131258815",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 2,
-      "first": "2026-12-02",
-      "last": "2026-12-04",
-      "next": {
-        "tour": "Harry Styles: Together, Together",
-        "date": "2026-12-02",
-        "city": "Docklands",
-        "url": "https://www.ticketmaster.com.au/harry-styles-together-together-docklands-02-12-2026/event/25006436CFDFE44E"
-      }
-    },
-    {
-      "from": "3f1ed758-50e4-401f-8dc6-e0066e546e7c",
-      "to": "53d6e055-9d34-4026-a411-389e9f6c77f0",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 2,
-      "first": "2026-12-02",
-      "last": "2026-12-08",
-      "next": {
-        "tour": "Frost Children",
-        "date": "2026-12-02",
-        "city": "Salt Lake City",
-        "url": "https://www.ticketmaster.com/frost-children-salt-lake-city-utah-12-02-2026/event/1E00650D0768A397"
+        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-03-2026/event/1E0064BAFCFA70CC"
       }
     },
     {
@@ -347,6 +264,38 @@
       }
     },
     {
+      "from": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+      "to": "a298565e-d43e-46c4-b35c-bfe131258815",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2026-12-04",
+      "last": "2026-12-04",
+      "next": {
+        "tour": "Harry Styles: Together, Together",
+        "date": "2026-12-04",
+        "city": "Docklands",
+        "url": "https://www.ticketmaster.com.au/harry-styles-together-together-docklands-04-12-2026/event/25006436CFE9E468"
+      }
+    },
+    {
+      "from": "d89de379-665d-425c-b2e9-41b95d1edb36",
+      "to": "2e8ca124-e38a-4dab-93dd-c9f3d415902b",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2026-12-13",
+      "last": "2026-12-13",
+      "next": {
+        "tour": "Silverstein & Story Of The Year: CAMP SCREAMO TOUR",
+        "date": "2026-12-13",
+        "city": "Boston",
+        "url": "https://www.ticketmaster.com/silverstein-story-of-the-year-camp-boston-massachusetts-12-13-2026/event/010064F6E8B91C31"
+      }
+    },
+    {
       "from": "a0723a3c-4135-438e-85c5-012712144ede",
       "to": "7013c772-2236-42f3-8590-2e2292d2ca5e",
       "types": [
@@ -376,6 +325,22 @@
         "date": "2026-12-18",
         "city": "Inglewood",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-18-2026/event/090064BBE484EE0D"
+      }
+    },
+    {
+      "from": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19",
+      "to": "addb00fd-733c-4223-8fdf-f78be2488acd",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2026-12-31",
+      "last": "2026-12-31",
+      "next": {
+        "tour": "Post Malone w/ Alesso",
+        "date": "2026-12-31",
+        "city": "Salt Lake City",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Skb"
       }
     },
     {
@@ -424,22 +389,6 @@
         "date": "2027-02-06",
         "city": "Austin",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-austin-texas-02-06-2027/event/3A00655DA08671F8"
-      }
-    },
-    {
-      "from": "38ed4923-005f-4ba0-baf7-749269dfea29",
-      "to": "11b34f7b-42d0-4d16-a96f-f47a517cca7d",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 5,
-      "first": "2027-02-09",
-      "last": "2027-02-19",
-      "next": {
-        "tour": "Dexter and the Moonrocks: Friends That I Don't Like - Canadian Tour",
-        "date": "2027-02-09",
-        "city": "Calgary",
-        "url": "https://www.ticketmaster.ca/dexter-and-the-moonrocks-friends-that-calgary-alberta-02-09-2027/event/11006523D960BCEF"
       }
     },
     {
@@ -507,22 +456,6 @@
       }
     },
     {
-      "from": "6ffb8ea9-2370-44d8-b678-e9237bbd347b",
-      "to": "8cf32b06-c5a3-4804-a967-376f88d12aad",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 4,
-      "first": "2027-02-24",
-      "last": "2027-03-05",
-      "next": {
-        "tour": "Kings of Leon - Live at the Domain",
-        "date": "2027-02-24",
-        "city": "Auckland",
-        "url": "https://www.ticketmaster.co.nz/kings-of-leon-live-at-the-auckland-24-02-2027/event/240065509C812E04"
-      }
-    },
-    {
       "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
       "to": "29507643-0c6b-444b-8511-53cb1c042403",
       "types": [
@@ -584,22 +517,6 @@
         "date": "2027-03-16",
         "city": "Brooklyn",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-brooklyn-new-york-03-16-2027/event/300064ACE4E97EDD"
-      }
-    },
-    {
-      "from": "a2d140d8-ae17-4d72-b680-b89c77f1ed52",
-      "to": "9cfabb8c-24a3-498d-b383-bb5324cfe30f",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2027-03-27",
-      "last": "2027-03-27",
-      "next": {
-        "tour": "This Is Lorelei",
-        "date": "2027-03-27",
-        "city": "Brooklyn",
-        "url": "https://www.ticketmaster.com/this-is-lorelei-brooklyn-new-york-03-27-2027/event/00006548B30E8830"
       }
     },
     {
@@ -699,22 +616,6 @@
       }
     },
     {
-      "from": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
-      "to": "1ed00158-c6a3-45cd-819c-2f91997fc480",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2027-05-02",
-      "last": "2027-05-02",
-      "next": {
-        "tour": "The Jacksons with Special Guests Sister Sledge",
-        "date": "2027-05-02",
-        "city": "Dublin",
-        "url": "https://www.ticketmaster.ie/the-jacksons-with-special-guests-sister-dublin-02-05-2027/event/180064E8EB59E8B5"
-      }
-    },
-    {
       "from": "da54c619-9e9f-4e57-9cce-cddfa09345df",
       "to": "cea9a5c5-d1ac-4b6f-aa46-b31c370894b3",
       "types": [
@@ -760,38 +661,6 @@
         "date": "2027-05-07",
         "city": "Toronto",
         "url": "https://www.ticketmaster.ca/harry-styles-together-together-toronto-ontario-05-07-2027/event/10006529D6B422E4"
-      }
-    },
-    {
-      "from": "6ffb8ea9-2370-44d8-b678-e9237bbd347b",
-      "to": "07b6020a-c539-4d68-aeef-f159f3befc76",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 18,
-      "first": "2027-05-08",
-      "last": "2027-10-08",
-      "next": {
-        "tour": "Kings of Leon",
-        "date": "2027-05-08",
-        "city": "Bristow",
-        "url": "https://www.ticketmaster.com/kings-of-leon-bristow-virginia-05-08-2027/event/150065659D794D8B"
-      }
-    },
-    {
-      "from": "6ffb8ea9-2370-44d8-b678-e9237bbd347b",
-      "to": "38ed4923-005f-4ba0-baf7-749269dfea29",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 13,
-      "first": "2027-05-23",
-      "last": "2027-10-15",
-      "next": {
-        "tour": "Kings of Leon",
-        "date": "2027-05-23",
-        "city": "Clarkston",
-        "url": "https://www.ticketmaster.com/kings-of-leon-clarkston-michigan-05-23-2027/event/08006565C8654EA3"
       }
     },
     {
@@ -904,22 +773,6 @@
         "date": "2027-06-12",
         "city": "Tampa",
         "url": "https://www.ticketmaster.com/morgan-wallen-the-last-time-i-tampa-florida-06-12-2027/event/0D00656AD703433C"
-      }
-    },
-    {
-      "from": "ee0b11de-0c8a-4267-9886-198f4579e1db",
-      "to": "40c857d5-6ab0-41f4-aa1d-7614a79a0686",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 14,
-      "first": "2027-06-16",
-      "last": "2027-07-17",
-      "next": {
-        "tour": "Lizzy McAlpine: The Over Country Tour",
-        "date": "2027-06-16",
-        "city": "Nashville",
-        "url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-nashville-tennessee-06-16-2027/event/1B00653773DE4835"
       }
     },
     {
