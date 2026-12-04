@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:23:29.193Z",
+  "generatedAt": "2026-12-04T07:12:08.871Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -54,8 +54,32 @@
       "id": "olivia-rodrigo"
     },
     "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
-      "name": "The Last Dinner Party",
-      "id": "the-last-dinner-party"
+      "name": "The Last Dinner Party"
+    },
+    "b16c0872-31a7-4db9-8569-0e3146fcecfc": {
+      "name": "Ella Langley",
+      "id": "ella-langley"
+    },
+    "b580ab82-9266-40c9-a137-aac1b84559db": {
+      "name": "Mike Ryan"
+    },
+    "e900d0b9-d8ba-4197-b2e3-0d6c8bb8c19a": {
+      "name": "Taylor Hunnicutt"
+    },
+    "fe510c08-2449-45b4-9463-e55ecf0efc55": {
+      "name": "Wade Bowen"
+    },
+    "ee83ab96-43ce-496a-814b-c5eca5735bf7": {
+      "name": "Kassi Ashton"
+    },
+    "ada86294-d23d-4e54-a764-570d090f0d8e": {
+      "name": "Flatland Cavalry"
+    },
+    "2646de59-5529-4134-a6c8-2c76282716d1": {
+      "name": "Muscadine Bloodline"
+    },
+    "15f8b799-4c43-4f39-8ceb-9cdce7051b51": {
+      "name": "Marcus King Band"
     },
     "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12": {
       "name": "Noah Kahan",
@@ -69,12 +93,25 @@
       "id": "remi-wolf"
     },
     "6f38418e-4695-4e20-a792-431929e95ee5": {
-      "name": "Tiny Habits",
-      "id": "tiny-habits"
+      "name": "Tiny Habits"
     },
     "36086094-c2a4-49b9-8572-0fbf12fc3409": {
       "name": "Ashe",
       "id": "ashe"
+    },
+    "a0723a3c-4135-438e-85c5-012712144ede": {
+      "name": "Don Toliver",
+      "id": "don-toliver"
+    },
+    "7013c772-2236-42f3-8590-2e2292d2ca5e": {
+      "name": "Victony"
+    },
+    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
+      "name": "Mariah Carey",
+      "id": "mariah-carey"
+    },
+    "dfa715ac-b536-44df-af43-570d3ea3edec": {
+      "name": "Sugababes"
     },
     "51e90731-08c0-4f60-89b6-5b78e5844de8": {
       "name": "Zach Bryan",
@@ -85,20 +122,6 @@
     },
     "61a04f15-0929-4bb6-bd4e-dabdf8e19f68": {
       "name": "Ryan Bingham"
-    },
-    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
-      "name": "Mariah Carey",
-      "id": "mariah-carey"
-    },
-    "dfa715ac-b536-44df-af43-570d3ea3edec": {
-      "name": "Sugababes"
-    },
-    "a0723a3c-4135-438e-85c5-012712144ede": {
-      "name": "Don Toliver",
-      "id": "don-toliver"
-    },
-    "7013c772-2236-42f3-8590-2e2292d2ca5e": {
-      "name": "Victony"
     },
     "f7441bc7-d7de-4813-a2fc-31a4033d396d": {
       "name": "Gracie Abrams",
@@ -132,13 +155,6 @@
       "name": "Emma Ogier",
       "id": "emma-ogier"
     },
-    "07832b42-8826-4ab1-acd3-c49a2f595ffe": {
-      "name": "6LACK",
-      "id": "6lack"
-    },
-    "c834075f-eecf-4c27-8276-d54fc2c0ed86": {
-      "name": "Eem Triplin"
-    },
     "7eb1ce54-a355-41f9-8d68-e018b096d427": {
       "name": "Harry Styles",
       "id": "harry-styles"
@@ -165,6 +181,13 @@
     "7c7f9c94-dee8-4903-892b-6cf44652e2de": {
       "name": "Tears for Fears"
     },
+    "07832b42-8826-4ab1-acd3-c49a2f595ffe": {
+      "name": "6LACK",
+      "id": "6lack"
+    },
+    "c834075f-eecf-4c27-8276-d54fc2c0ed86": {
+      "name": "Eem Triplin"
+    },
     "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
       "name": "Bryson Tiller",
       "id": "bryson-tiller"
@@ -178,6 +201,13 @@
     },
     "addb00fd-733c-4223-8fdf-f78be2488acd": {
       "name": "Alesso"
+    },
+    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
+      "name": "The Jacksons",
+      "id": "the-jacksons"
+    },
+    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
+      "name": "Sister Sledge"
     },
     "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
       "name": "Fontaines D.C.",
@@ -216,54 +246,6 @@
   },
   "cosigns": [
     {
-      "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
-      "to": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 6,
-      "first": "2026-12-03",
-      "last": "2026-12-14",
-      "next": {
-        "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-        "date": "2026-12-03",
-        "city": "Denver",
-        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-03-2026/event/1E0064BAFCFA70CC"
-      }
-    },
-    {
-      "from": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
-      "to": "c834075f-eecf-4c27-8276-d54fc2c0ed86",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 6,
-      "first": "2026-12-03",
-      "last": "2026-12-11",
-      "next": {
-        "tour": "10 Years of 6LACK Tour",
-        "date": "2026-12-03",
-        "city": "Chicago",
-        "url": "https://www.ticketmaster.com/10-years-of-6lack-tour-chicago-illinois-12-03-2026/event/040064B54A087CA9"
-      }
-    },
-    {
-      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 7,
-      "first": "2026-12-03",
-      "last": "2027-01-27",
-      "next": {
-        "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-03",
-        "city": "Manchester",
-        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-manchester-03-12-2026/event/370064BC9B471DFB"
-      }
-    },
-    {
       "from": "7eb1ce54-a355-41f9-8d68-e018b096d427",
       "to": "a298565e-d43e-46c4-b35c-bfe131258815",
       "types": [
@@ -277,6 +259,54 @@
         "date": "2026-12-04",
         "city": "Docklands",
         "url": "https://www.ticketmaster.com.au/harry-styles-together-together-docklands-04-12-2026/event/25006436CFE9E468"
+      }
+    },
+    {
+      "from": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
+      "to": "c834075f-eecf-4c27-8276-d54fc2c0ed86",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 5,
+      "first": "2026-12-04",
+      "last": "2026-12-11",
+      "next": {
+        "tour": "10 Years of 6LACK Tour",
+        "date": "2026-12-04",
+        "city": "Toronto",
+        "url": "https://www.ticketmaster.ca/10-years-of-6lack-tour-toronto-ontario-12-04-2026/event/100064B9C2EB9E29"
+      }
+    },
+    {
+      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 6,
+      "first": "2026-12-04",
+      "last": "2027-01-27",
+      "next": {
+        "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
+        "date": "2026-12-04",
+        "city": "Leeds",
+        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-leeds-04-12-2026/event/1F0064BCE804B121"
+      }
+    },
+    {
+      "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
+      "to": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 5,
+      "first": "2026-12-06",
+      "last": "2026-12-14",
+      "next": {
+        "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+        "date": "2026-12-06",
+        "city": "Oakland",
+        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-06-2026/event/1C0064ADBB8886FE"
       }
     },
     {
@@ -456,6 +486,86 @@
       }
     },
     {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "b580ab82-9266-40c9-a137-aac1b84559db",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-03-05",
+      "last": "2027-03-05",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-03-05",
+        "city": "Dallas",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-05-2027/event/0C006581BDB94F10"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "e900d0b9-d8ba-4197-b2e3-0d6c8bb8c19a",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 3,
+      "first": "2027-03-05",
+      "last": "2027-05-21",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-03-05",
+        "city": "Dallas",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-05-2027/event/0C006581BDB94F10"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "fe510c08-2449-45b4-9463-e55ecf0efc55",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-03-06",
+      "last": "2027-03-06",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-03-06",
+        "city": "Dallas",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "ee83ab96-43ce-496a-814b-c5eca5735bf7",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 4,
+      "first": "2027-03-06",
+      "last": "2027-06-12",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-03-06",
+        "city": "Dallas",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "ada86294-d23d-4e54-a764-570d090f0d8e",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 11,
+      "first": "2027-03-11",
+      "last": "2027-05-07",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-03-11",
+        "city": "Phoenix",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993"
+      }
+    },
+    {
       "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
       "to": "29507643-0c6b-444b-8511-53cb1c042403",
       "types": [
@@ -616,6 +726,22 @@
       }
     },
     {
+      "from": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
+      "to": "1ed00158-c6a3-45cd-819c-2f91997fc480",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-05-02",
+      "last": "2027-05-02",
+      "next": {
+        "tour": "The Jacksons with Special Guests Sister Sledge",
+        "date": "2027-05-02",
+        "city": "Dublin",
+        "url": "https://www.ticketmaster.ie/the-jacksons-with-special-guests-sister-dublin-02-05-2027/event/180064E8EB59E8B5"
+      }
+    },
+    {
       "from": "da54c619-9e9f-4e57-9cce-cddfa09345df",
       "to": "cea9a5c5-d1ac-4b6f-aa46-b31c370894b3",
       "types": [
@@ -661,6 +787,22 @@
         "date": "2027-05-07",
         "city": "Toronto",
         "url": "https://www.ticketmaster.ca/harry-styles-together-together-toronto-ontario-05-07-2027/event/10006529D6B422E4"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "2646de59-5529-4134-a6c8-2c76282716d1",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 10,
+      "first": "2027-05-20",
+      "last": "2027-08-28",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-05-20",
+        "city": "Birmingham",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-20-2027/event/20006582CCD35389"
       }
     },
     {
@@ -757,6 +899,22 @@
         "date": "2027-06-11",
         "city": "Tampa",
         "url": "https://www.ticketmaster.com/morgan-wallen-the-last-time-i-tampa-florida-06-11-2027/event/0D00656914023091"
+      }
+    },
+    {
+      "from": "b16c0872-31a7-4db9-8569-0e3146fcecfc",
+      "to": "15f8b799-4c43-4f39-8ceb-9cdce7051b51",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-06-11",
+      "last": "2027-06-11",
+      "next": {
+        "tour": "Ella Langley - The Dandelion Tour",
+        "date": "2027-06-11",
+        "city": "Indianapolis",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-indianapolis-indiana-06-11-2027/event/05006581C24314B3"
       }
     },
     {
