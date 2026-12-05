@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T07:31:30.802Z",
- "chartDate": "2026-12-04",
- "climbSince": "2026-11-27",
+ "generatedAt": "2026-12-05T07:26:19.022Z",
+ "chartDate": "2026-12-05",
+ "climbSince": "2026-11-28",
  "growthSince": "2026-11-27",
  "rules": {
   "minListeners": 5000,
@@ -32,23 +32,23 @@
    "growthPct": 0.75,
    "growthGain": 6081,
    "signals": {
-    "chart": 0.57,
+    "chart": 0.39,
     "cosign": 0,
     "heat": 0.15
    },
-   "score": 3.1,
+   "score": 2.2,
    "charts": {
     "apple": [
      {
       "title": "Nicole Kidman",
-      "rank": 44,
-      "move": -16,
+      "rank": 62,
+      "move": -24,
       "entered": false,
       "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
      }
     ],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": []
   },
@@ -65,23 +65,23 @@
    "growthPct": 0.37,
    "growthGain": 817,
    "signals": {
-    "chart": 0.38,
+    "chart": 0.15,
     "cosign": 0.31,
     "heat": 0.07
    },
-   "score": 3.1,
+   "score": 1.9,
    "charts": {
     "apple": [
      {
       "title": "Boston",
-      "rank": 63,
-      "move": -38,
+      "rank": 86,
+      "move": -52,
       "entered": false,
       "url": "https://music.apple.com/us/album/boston/1884403092?i=1884403093"
      }
     ],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -118,7 +118,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -168,65 +168,6 @@
    ]
   },
   {
-   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
-   "name": "Yung Miami",
-   "listeners": 98411,
-   "firstRelease": "2021-10-29",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.56,
-   "growthGain": 545,
-   "signals": {
-    "chart": 0,
-    "cosign": 1,
-    "heat": 0.11
-   },
-   "score": 3.5,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-27"
-   },
-   "cosigns": [
-    {
-     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
-     "date": "2026-10-23",
-     "types": [
-      "collab"
-     ],
-     "title": "Just Might Go",
-     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
-     "name": "Travis Scott",
-     "listeners": 3541706
-    },
-    {
-     "from": "9167f739-da47-4495-9d63-9c13b40114ac",
-     "date": "2026-10-23",
-     "types": [
-      "collab"
-     ],
-     "title": "Ride for You",
-     "url": "https://musicbrainz.org/recording/069d8250-6bfe-4c11-b5cb-deb03fa85015",
-     "name": "Summer Walker",
-     "listeners": 1830497
-    },
-    {
-     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-     "date": "2026-10-23",
-     "types": [
-      "collab"
-     ],
-     "title": "Old Time Sake",
-     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
-     "name": "Bryson Tiller",
-     "listeners": 1827839
-    }
-   ]
-  },
-  {
    "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
    "name": "Rylo Rodriguez",
    "listeners": 120819,
@@ -240,16 +181,27 @@
    "growthGain": 246,
    "signals": {
     "chart": 0,
-    "cosign": 0.96,
+    "cosign": 1,
     "heat": 0.04
    },
-   "score": 3.3,
+   "score": 3.4,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
+    {
+     "from": "48262e82-db9f-4a92-b650-dfef979b73ec",
+     "date": "2026-12-04",
+     "types": [
+      "collab"
+     ],
+     "title": "All My Partnas",
+     "url": "https://musicbrainz.org/recording/076aa958-7da3-419f-98c5-2810a9c188ae",
+     "name": "Future",
+     "listeners": 3409486
+    },
     {
      "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
      "date": "2026-11-10",
@@ -274,15 +226,63 @@
      "listeners": 1736874
     },
     {
-     "from": "9ccaca30-60aa-4890-ae6c-ab55225ee274",
-     "date": "2026-05-15",
+     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
+     "date": "2026-06-12",
      "types": [
       "collab"
      ],
-     "title": "No Stars in Maybachs",
-     "url": "https://musicbrainz.org/recording/b7f6928e-f008-44ed-a333-f8dcb1b7a5f5",
-     "name": "LUCKI",
-     "listeners": 1252580
+     "title": "American Dream",
+     "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
+     "name": "Kodak Black",
+     "listeners": 1972994
+    }
+   ]
+  },
+  {
+   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
+   "name": "Yung Miami",
+   "listeners": 98411,
+   "firstRelease": "2021-10-29",
+   "route": "little-known",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0.56,
+   "growthGain": 545,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.86,
+    "heat": 0.11
+   },
+   "score": 3.1,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-11-28"
+   },
+   "cosigns": [
+    {
+     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Just Might Go",
+     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
+     "name": "Travis Scott",
+     "listeners": 3541706
+    },
+    {
+     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Old Time Sake",
+     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
+     "name": "Bryson Tiller",
+     "listeners": 1827839
     }
    ]
   },
@@ -307,7 +307,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -344,7 +344,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -374,14 +374,14 @@
    "growthGain": 10,
    "signals": {
     "chart": 0,
-    "cosign": 0.61,
+    "cosign": 0.6,
     "heat": 0.03
    },
    "score": 2.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -418,7 +418,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -455,7 +455,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -492,7 +492,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -529,7 +529,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -566,7 +566,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -603,7 +603,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -640,7 +640,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
@@ -657,76 +657,39 @@
    ]
   },
   {
-   "mbid": "ec63abed-419c-45c8-a189-fb8e1b44f926",
-   "name": "Nine Vicious",
-   "listeners": 252411,
-   "firstRelease": "2024-07-15",
+   "mbid": "b1a17965-b396-42e4-84f7-25d42b12f7c0",
+   "name": "SAILORR",
+   "listeners": 350738,
+   "firstRelease": "2023-12-01",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": null,
-   "growthGain": null,
+   "growthPct": 0.29,
+   "growthGain": 1003,
    "signals": {
     "chart": 0,
-    "cosign": 0.26,
-    "heat": 0
+    "cosign": 0.3,
+    "heat": 0.06
    },
-   "score": 0.9,
+   "score": 1.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-27"
+    "since": "2026-11-28"
    },
    "cosigns": [
     {
-     "from": "164f0d73-1234-4e2c-8743-d77bf2191051",
-     "date": "2026-03-28",
-     "types": [
-      "feature"
-     ],
-     "title": "MAMA’S FAVORITE",
-     "url": "https://musicbrainz.org/recording/a9bb0612-2a82-4e41-84d1-b4fb26a9cbd1",
-     "name": "Ye",
-     "listeners": 8210909
-    }
-   ]
-  },
-  {
-   "mbid": "35214d53-009b-45d9-8a00-6664325b9e2a",
-   "name": "OsamaSon",
-   "listeners": 518155,
-   "firstRelease": "2022-10-05",
-   "route": "new",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": null,
-   "growthGain": null,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.15,
-    "heat": 0
-   },
-   "score": 0.5,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-27"
-   },
-   "cosigns": [
-    {
-     "from": "92631c53-91ed-48f5-a09d-a104ba69cdc7",
-     "date": "2026-11-13",
+     "from": "a0723a3c-4135-438e-85c5-012712144ede",
+     "date": "2026-12-04",
      "types": [
       "collab"
      ],
-     "title": "Misfits!",
-     "url": "https://musicbrainz.org/recording/d9df3967-50cd-4f1f-83fa-3163242e86ab",
-     "name": "Offset",
-     "listeners": 1572646
+     "title": "SURREAL",
+     "url": "https://musicbrainz.org/recording/23bfd1c2-114e-47ab-bead-67a60c73aee6",
+     "name": "Don Toliver",
+     "listeners": 2759603
     }
    ]
   }

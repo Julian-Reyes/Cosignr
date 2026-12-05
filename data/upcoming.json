@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:12:08.871Z",
+  "generatedAt": "2026-12-05T07:05:34.901Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -8,6 +8,13 @@
     },
     "90744b3e-363a-458e-8da1-e3e392a489c4": {
       "name": "Wet Leg"
+    },
+    "a0723a3c-4135-438e-85c5-012712144ede": {
+      "name": "Don Toliver",
+      "id": "don-toliver"
+    },
+    "7013c772-2236-42f3-8590-2e2292d2ca5e": {
+      "name": "Victony"
     },
     "4449ccf6-c948-4d33-aa97-b6ad98ce4b5b": {
       "name": "Metric",
@@ -49,13 +56,6 @@
     "bca8bfc0-9d5b-449b-b713-914596f88d56": {
       "name": "Thomas Rhett"
     },
-    "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0": {
-      "name": "Olivia Rodrigo",
-      "id": "olivia-rodrigo"
-    },
-    "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
-      "name": "The Last Dinner Party"
-    },
     "b16c0872-31a7-4db9-8569-0e3146fcecfc": {
       "name": "Ella Langley",
       "id": "ella-langley"
@@ -81,6 +81,20 @@
     "15f8b799-4c43-4f39-8ceb-9cdce7051b51": {
       "name": "Marcus King Band"
     },
+    "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0": {
+      "name": "Olivia Rodrigo",
+      "id": "olivia-rodrigo"
+    },
+    "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
+      "name": "The Last Dinner Party"
+    },
+    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
+      "name": "Mariah Carey",
+      "id": "mariah-carey"
+    },
+    "dfa715ac-b536-44df-af43-570d3ea3edec": {
+      "name": "Sugababes"
+    },
     "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12": {
       "name": "Noah Kahan",
       "id": "noah-kahan"
@@ -99,20 +113,6 @@
       "name": "Ashe",
       "id": "ashe"
     },
-    "a0723a3c-4135-438e-85c5-012712144ede": {
-      "name": "Don Toliver",
-      "id": "don-toliver"
-    },
-    "7013c772-2236-42f3-8590-2e2292d2ca5e": {
-      "name": "Victony"
-    },
-    "494e8d09-f85b-4543-892f-a5096aed1cd4": {
-      "name": "Mariah Carey",
-      "id": "mariah-carey"
-    },
-    "dfa715ac-b536-44df-af43-570d3ea3edec": {
-      "name": "Sugababes"
-    },
     "51e90731-08c0-4f60-89b6-5b78e5844de8": {
       "name": "Zach Bryan",
       "id": "zach-bryan"
@@ -122,6 +122,23 @@
     },
     "61a04f15-0929-4bb6-bd4e-dabdf8e19f68": {
       "name": "Ryan Bingham"
+    },
+    "ac9a487a-d9d2-4f27-bb23-0f4686488345": {
+      "name": "Lil Wayne"
+    },
+    "dff0d392-4cd5-4052-9fbb-f485df3891e5": {
+      "name": "2 Chainz",
+      "id": "2-chainz"
+    },
+    "9058d01e-8afc-47a4-8664-621fb5f159c0": {
+      "name": "Slayyyter",
+      "id": "slayyyter"
+    },
+    "d365ffda-2c35-4d8f-8a41-34093d3cd839": {
+      "name": "Pretty Sick"
+    },
+    "1789b5dc-e2ea-47aa-9ca0-48596dbb5091": {
+      "name": "Sextile"
     },
     "f7441bc7-d7de-4813-a2fc-31a4033d396d": {
       "name": "Gracie Abrams",
@@ -148,23 +165,19 @@
     "279ae894-037e-4058-a21a-e44dc8a8ca7d": {
       "name": "Samia"
     },
-    "4ccfc097-7034-4aa7-97c3-b5d4ed52865a": {
-      "name": "Claire Rosinkranz"
-    },
     "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4": {
       "name": "Emma Ogier",
       "id": "emma-ogier"
+    },
+    "4ccfc097-7034-4aa7-97c3-b5d4ed52865a": {
+      "name": "Claire Rosinkranz"
     },
     "7eb1ce54-a355-41f9-8d68-e018b096d427": {
       "name": "Harry Styles",
       "id": "harry-styles"
     },
-    "a298565e-d43e-46c4-b35c-bfe131258815": {
-      "name": "Fousheé"
-    },
     "396a9525-0994-4542-b480-c4587feeb476": {
-      "name": "Tinashe",
-      "id": "tinashe"
+      "name": "Tinashe"
     },
     "d23dc845-caac-4758-8b52-0f6e42a3c5c3": {
       "name": "Kylie Minogue"
@@ -181,33 +194,12 @@
     "7c7f9c94-dee8-4903-892b-6cf44652e2de": {
       "name": "Tears for Fears"
     },
-    "07832b42-8826-4ab1-acd3-c49a2f595ffe": {
-      "name": "6LACK",
-      "id": "6lack"
-    },
-    "c834075f-eecf-4c27-8276-d54fc2c0ed86": {
-      "name": "Eem Triplin"
-    },
     "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
       "name": "Bryson Tiller",
       "id": "bryson-tiller"
     },
     "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
       "name": "Majid Jordan"
-    },
-    "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19": {
-      "name": "Post Malone",
-      "id": "post-malone"
-    },
-    "addb00fd-733c-4223-8fdf-f78be2488acd": {
-      "name": "Alesso"
-    },
-    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
-      "name": "The Jacksons",
-      "id": "the-jacksons"
-    },
-    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
-      "name": "Sister Sledge"
     },
     "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
       "name": "Fontaines D.C.",
@@ -246,35 +238,19 @@
   },
   "cosigns": [
     {
-      "from": "7eb1ce54-a355-41f9-8d68-e018b096d427",
-      "to": "a298565e-d43e-46c4-b35c-bfe131258815",
+      "from": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+      "to": "dff0d392-4cd5-4052-9fbb-f485df3891e5",
       "types": [
         "upcoming"
       ],
-      "shows": 1,
-      "first": "2026-12-04",
-      "last": "2026-12-04",
+      "shows": 2,
+      "first": "2026-12-05",
+      "last": "2027-02-26",
       "next": {
-        "tour": "Harry Styles: Together, Together",
-        "date": "2026-12-04",
-        "city": "Docklands",
-        "url": "https://www.ticketmaster.com.au/harry-styles-together-together-docklands-04-12-2026/event/25006436CFE9E468"
-      }
-    },
-    {
-      "from": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
-      "to": "c834075f-eecf-4c27-8276-d54fc2c0ed86",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 5,
-      "first": "2026-12-04",
-      "last": "2026-12-11",
-      "next": {
-        "tour": "10 Years of 6LACK Tour",
-        "date": "2026-12-04",
-        "city": "Toronto",
-        "url": "https://www.ticketmaster.ca/10-years-of-6lack-tour-toronto-ontario-12-04-2026/event/100064B9C2EB9E29"
+        "tour": "LIL WAYNE: 20 YEARS OF CARTER CLASSICS",
+        "date": "2026-12-05",
+        "city": "Savannah",
+        "url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572"
       }
     },
     {
@@ -283,14 +259,14 @@
       "types": [
         "upcoming"
       ],
-      "shows": 6,
-      "first": "2026-12-04",
+      "shows": 5,
+      "first": "2026-12-05",
       "last": "2027-01-27",
       "next": {
         "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-04",
-        "city": "Leeds",
-        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-leeds-04-12-2026/event/1F0064BCE804B121"
+        "date": "2026-12-05",
+        "city": "Cardiff",
+        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-cardiff-05-12-2026/event/360064BB84365022"
       }
     },
     {
@@ -355,22 +331,6 @@
         "date": "2026-12-18",
         "city": "Inglewood",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-18-2026/event/090064BBE484EE0D"
-      }
-    },
-    {
-      "from": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19",
-      "to": "addb00fd-733c-4223-8fdf-f78be2488acd",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2026-12-31",
-      "last": "2026-12-31",
-      "next": {
-        "tour": "Post Malone w/ Alesso",
-        "date": "2026-12-31",
-        "city": "Salt Lake City",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Skb"
       }
     },
     {
@@ -723,22 +683,6 @@
         "date": "2027-04-30",
         "city": "Hamilton",
         "url": "https://www.ticketmaster.ca/alex-warren-finding-more-family-on-hamilton-ontario-04-30-2027/event/1000656A0D6544BA"
-      }
-    },
-    {
-      "from": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
-      "to": "1ed00158-c6a3-45cd-819c-2f91997fc480",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 1,
-      "first": "2027-05-02",
-      "last": "2027-05-02",
-      "next": {
-        "tour": "The Jacksons with Special Guests Sister Sledge",
-        "date": "2027-05-02",
-        "city": "Dublin",
-        "url": "https://www.ticketmaster.ie/the-jacksons-with-special-guests-sister-dublin-02-05-2027/event/180064E8EB59E8B5"
       }
     },
     {
@@ -1107,6 +1051,38 @@
         "date": "2027-08-25",
         "city": "London",
         "url": "https://www.ticketmaster.co.uk/harry-styles-together-together-london-25-08-2027/event/2300650EC5AF20F8"
+      }
+    },
+    {
+      "from": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+      "to": "d365ffda-2c35-4d8f-8a41-34093d3cd839",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 8,
+      "first": "2027-09-18",
+      "last": "2027-10-12",
+      "next": {
+        "tour": "Slayyyter - wor$t man in the world tour",
+        "date": "2027-09-18",
+        "city": "Dublin",
+        "url": "https://www.ticketmaster.ie/slayyyter-wort-man-in-the-world-dublin-18-09-2027/event/1800657EA8BDD909"
+      }
+    },
+    {
+      "from": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+      "to": "1789b5dc-e2ea-47aa-9ca0-48596dbb5091",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 8,
+      "first": "2027-09-18",
+      "last": "2027-10-12",
+      "next": {
+        "tour": "Slayyyter - wor$t man in the world tour",
+        "date": "2027-09-18",
+        "city": "Dublin",
+        "url": "https://www.ticketmaster.ie/slayyyter-wort-man-in-the-world-dublin-18-09-2027/event/1800657EA8BDD909"
       }
     },
     {
