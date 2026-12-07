@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:05:34.901Z",
+  "generatedAt": "2026-12-07T07:28:15.882Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -56,6 +56,13 @@
     "bca8bfc0-9d5b-449b-b713-914596f88d56": {
       "name": "Thomas Rhett"
     },
+    "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0": {
+      "name": "Olivia Rodrigo",
+      "id": "olivia-rodrigo"
+    },
+    "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
+      "name": "The Last Dinner Party"
+    },
     "b16c0872-31a7-4db9-8569-0e3146fcecfc": {
       "name": "Ella Langley",
       "id": "ella-langley"
@@ -80,13 +87,6 @@
     },
     "15f8b799-4c43-4f39-8ceb-9cdce7051b51": {
       "name": "Marcus King Band"
-    },
-    "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0": {
-      "name": "Olivia Rodrigo",
-      "id": "olivia-rodrigo"
-    },
-    "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70": {
-      "name": "The Last Dinner Party"
     },
     "494e8d09-f85b-4543-892f-a5096aed1cd4": {
       "name": "Mariah Carey",
@@ -169,6 +169,13 @@
       "name": "Emma Ogier",
       "id": "emma-ogier"
     },
+    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
+      "name": "The Jacksons",
+      "id": "the-jacksons"
+    },
+    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
+      "name": "Sister Sledge"
+    },
     "4ccfc097-7034-4aa7-97c3-b5d4ed52865a": {
       "name": "Claire Rosinkranz"
     },
@@ -238,19 +245,19 @@
   },
   "cosigns": [
     {
-      "from": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
-      "to": "dff0d392-4cd5-4052-9fbb-f485df3891e5",
+      "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
+      "to": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
       "types": [
         "upcoming"
       ],
-      "shows": 2,
-      "first": "2026-12-05",
-      "last": "2027-02-26",
+      "shows": 4,
+      "first": "2026-12-07",
+      "last": "2026-12-14",
       "next": {
-        "tour": "LIL WAYNE: 20 YEARS OF CARTER CLASSICS",
-        "date": "2026-12-05",
-        "city": "Savannah",
-        "url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572"
+        "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+        "date": "2026-12-07",
+        "city": "Oakland",
+        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-07-2026/event/1C0064BB9D932123"
       }
     },
     {
@@ -259,30 +266,14 @@
       "types": [
         "upcoming"
       ],
-      "shows": 5,
-      "first": "2026-12-05",
+      "shows": 4,
+      "first": "2026-12-07",
       "last": "2027-01-27",
       "next": {
         "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-05",
-        "city": "Cardiff",
-        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-cardiff-05-12-2026/event/360064BB84365022"
-      }
-    },
-    {
-      "from": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
-      "to": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 5,
-      "first": "2026-12-06",
-      "last": "2026-12-14",
-      "next": {
-        "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-        "date": "2026-12-06",
-        "city": "Oakland",
-        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-06-2026/event/1C0064ADBB8886FE"
+        "date": "2026-12-07",
+        "city": "London",
+        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-london-07-12-2026/event/350064C18EE84835"
       }
     },
     {
@@ -443,6 +434,22 @@
         "date": "2027-02-23",
         "city": "Washington",
         "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-washington-district-of-columbia-02-23-2027/event/15006547A9CD67C5"
+      }
+    },
+    {
+      "from": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+      "to": "dff0d392-4cd5-4052-9fbb-f485df3891e5",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-02-26",
+      "last": "2027-02-26",
+      "next": {
+        "tour": "LIL WAYNE: 20 YEARS OF CARTER CLASSICS WITH 2 CHAINZ",
+        "date": "2027-02-26",
+        "city": "Reading",
+        "url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-reading-pennsylvania-02-26-2027/event/0200646CBDC2C268"
       }
     },
     {
@@ -683,6 +690,22 @@
         "date": "2027-04-30",
         "city": "Hamilton",
         "url": "https://www.ticketmaster.ca/alex-warren-finding-more-family-on-hamilton-ontario-04-30-2027/event/1000656A0D6544BA"
+      }
+    },
+    {
+      "from": "e5257dc5-1edd-4fca-b7e6-1158e00522c8",
+      "to": "1ed00158-c6a3-45cd-819c-2f91997fc480",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 1,
+      "first": "2027-05-02",
+      "last": "2027-05-02",
+      "next": {
+        "tour": "The Jacksons with Special Guests Sister Sledge",
+        "date": "2027-05-02",
+        "city": "Dublin",
+        "url": "https://www.ticketmaster.ie/the-jacksons-with-special-guests-sister-dublin-02-05-2027/event/180064E8EB59E8B5"
       }
     },
     {
