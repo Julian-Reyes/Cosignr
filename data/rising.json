@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-07T07:50:10.221Z",
- "chartDate": "2026-12-07",
- "climbSince": "2026-11-30",
- "growthSince": "2026-11-27",
+ "generatedAt": "2026-12-08T07:51:14.228Z",
+ "chartDate": "2026-12-08",
+ "climbSince": "2026-12-01",
+ "growthSince": "2026-12-01",
  "rules": {
   "minListeners": 5000,
   "little": 150000,
@@ -29,28 +29,100 @@
    "genre": "pop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.75,
-   "growthGain": 6081,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
-    "chart": 0.25,
+    "chart": 0.26,
     "cosign": 0,
-    "heat": 0.15
+    "heat": 0
    },
-   "score": 1.5,
+   "score": 1.3,
    "charts": {
     "apple": [
      {
       "title": "Nicole Kidman",
-      "rank": 76,
-      "move": -28,
+      "rank": 75,
+      "move": -35,
       "entered": false,
       "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
      }
     ],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": []
+  },
+  {
+   "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
+   "name": "Rylo Rodriguez",
+   "listeners": 120819,
+   "firstRelease": "2019-04-19",
+   "route": "little-known",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0,
+   "growthGain": 0,
+   "signals": {
+    "chart": 0,
+    "cosign": 1,
+    "heat": 0
+   },
+   "score": 3.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-01"
+   },
+   "cosigns": [
+    {
+     "from": "48262e82-db9f-4a92-b650-dfef979b73ec",
+     "date": "2026-12-04",
+     "types": [
+      "collab"
+     ],
+     "title": "All My Partnas",
+     "url": "https://musicbrainz.org/recording/076aa958-7da3-419f-98c5-2810a9c188ae",
+     "name": "Future",
+     "listeners": 3409486
+    },
+    {
+     "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+     "date": "2026-11-10",
+     "types": [
+      "collab"
+     ],
+     "title": "All My Partnas",
+     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
+     "name": "Young Thug",
+     "listeners": 2001873
+    },
+    {
+     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+     "date": "2026-11-10",
+     "types": [
+      "collab",
+      "feature"
+     ],
+     "title": "In Your Head",
+     "url": "https://musicbrainz.org/recording/7a696574-1032-4379-83f0-10cd59352790",
+     "name": "Lil Baby",
+     "listeners": 1736874
+    },
+    {
+     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
+     "date": "2026-06-12",
+     "types": [
+      "collab",
+      "feature"
+     ],
+     "title": "American Dream",
+     "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
+     "name": "Kodak Black",
+     "listeners": 1972994
+    }
+   ]
   },
   {
    "mbid": "f3cb8059-add2-4bf9-a19e-5664588e30ba",
@@ -62,18 +134,18 @@
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 1.05,
-   "growthGain": 525,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 1,
-    "heat": 0.21
+    "heat": 0
    },
-   "score": 3.7,
+   "score": 3.3,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -123,78 +195,6 @@
    ]
   },
   {
-   "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
-   "name": "Rylo Rodriguez",
-   "listeners": 120819,
-   "firstRelease": "2019-04-19",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.2,
-   "growthGain": 246,
-   "signals": {
-    "chart": 0,
-    "cosign": 1,
-    "heat": 0.04
-   },
-   "score": 3.4,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-30"
-   },
-   "cosigns": [
-    {
-     "from": "48262e82-db9f-4a92-b650-dfef979b73ec",
-     "date": "2026-12-04",
-     "types": [
-      "collab"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/076aa958-7da3-419f-98c5-2810a9c188ae",
-     "name": "Future",
-     "listeners": 3409486
-    },
-    {
-     "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
-     "date": "2026-11-10",
-     "types": [
-      "collab"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
-     "name": "Young Thug",
-     "listeners": 2001873
-    },
-    {
-     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
-     "date": "2026-11-10",
-     "types": [
-      "collab",
-      "feature"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
-     "name": "Lil Baby",
-     "listeners": 1736874
-    },
-    {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-06-12",
-     "types": [
-      "collab",
-      "feature"
-     ],
-     "title": "American Dream",
-     "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
-     "name": "Kodak Black",
-     "listeners": 1972994
-    }
-   ]
-  },
-  {
    "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
    "name": "Yung Miami",
    "listeners": 98411,
@@ -204,18 +204,18 @@
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.56,
-   "growthGain": 545,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.86,
-    "heat": 0.11
+    "heat": 0
    },
-   "score": 3.1,
+   "score": 2.9,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -243,76 +243,39 @@
    ]
   },
   {
-   "mbid": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
-   "name": "Emma Ogier",
-   "listeners": 31173,
-   "firstRelease": "2023-06-30",
-   "route": "new",
-   "tier": 2,
-   "genre": "indie",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 1.83,
-   "growthGain": 560,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.59,
-    "heat": 0.37
-   },
-   "score": 2.6,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-30"
-   },
-   "cosigns": [
-    {
-     "from": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
-     "date": "2027-02-23",
-     "types": [
-      "upcoming"
-     ],
-     "title": "Remi Wolf: The Mud Tour",
-     "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-washington-district-of-columbia-02-23-2027/event/15006547A9CD67C5",
-     "name": "Remi Wolf",
-     "listeners": 1054224
-    }
-   ]
-  },
-  {
-   "mbid": "903b7139-8174-48b2-b6ce-6b00ca325907",
-   "name": "PFG",
-   "listeners": 11522,
-   "firstRelease": "2020-07-03",
+   "mbid": "b361878c-cdaa-4276-9a44-2a705df1e315",
+   "name": "Bally Baby",
+   "listeners": 8660,
+   "firstRelease": "2019-12-24",
    "route": "little-known",
    "tier": 2,
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.78,
-   "growthGain": 89,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.6,
-    "heat": 0.16
+    "cosign": 0.76,
+    "heat": 0
    },
-   "score": 2.3,
+   "score": 2.5,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
-     "from": "875203e1-8e58-4b86-8dcb-7190faf411c5",
-     "date": "2026-07-10",
+     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+     "date": "2026-12-04",
      "types": [
       "collab"
      ],
-     "title": "Mighty Mouse",
-     "url": "https://musicbrainz.org/recording/14b9a74c-4884-4bce-86fe-0fd0e4f7acae",
-     "name": "J. Cole",
-     "listeners": 4024313
+     "title": "Coast 2 Coast",
+     "url": "https://musicbrainz.org/recording/3dae99db-078d-4aeb-9677-004ad60c4b65",
+     "name": "Lil Baby",
+     "listeners": 1736874
     }
    ]
   },
@@ -326,18 +289,18 @@
    "genre": "rock",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.07,
-   "growthGain": 38,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.63,
-    "heat": 0.01
+    "heat": 0
    },
    "score": 2.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -363,18 +326,18 @@
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.14,
-   "growthGain": 10,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.6,
-    "heat": 0.03
+    "heat": 0
    },
    "score": 2,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -391,6 +354,80 @@
    ]
   },
   {
+   "mbid": "903b7139-8174-48b2-b6ce-6b00ca325907",
+   "name": "PFG",
+   "listeners": 11522,
+   "firstRelease": "2020-07-03",
+   "route": "little-known",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0,
+   "growthGain": 0,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.6,
+    "heat": 0
+   },
+   "score": 2,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-01"
+   },
+   "cosigns": [
+    {
+     "from": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+     "date": "2026-07-10",
+     "types": [
+      "collab"
+     ],
+     "title": "Whole House",
+     "url": "https://musicbrainz.org/recording/59fa760d-9ae6-404d-b957-634d8aa01dc6",
+     "name": "J. Cole",
+     "listeners": 4024313
+    }
+   ]
+  },
+  {
+   "mbid": "2cd302f3-d66a-421e-b6b8-2a8c2ca511c4",
+   "name": "Emma Ogier",
+   "listeners": 31173,
+   "firstRelease": "2023-06-30",
+   "route": "new",
+   "tier": 2,
+   "genre": "indie",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0,
+   "growthGain": 0,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.58,
+    "heat": 0
+   },
+   "score": 1.9,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-01"
+   },
+   "cosigns": [
+    {
+     "from": "afb6cc6d-a060-4f5e-bc3a-00d4b6832e41",
+     "date": "2027-02-23",
+     "types": [
+      "upcoming"
+     ],
+     "title": "Remi Wolf: The Mud Tour",
+     "url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-washington-district-of-columbia-02-23-2027/event/15006547A9CD67C5",
+     "name": "Remi Wolf",
+     "listeners": 1054224
+    }
+   ]
+  },
+  {
    "mbid": "0d85678f-1c8c-4820-a7a7-34819d95efda",
    "name": "Control Freak",
    "listeners": 27928,
@@ -400,18 +437,18 @@
    "genre": "electronic",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.21,
-   "growthGain": 59,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.53,
-    "heat": 0.04
+    "heat": 0
    },
-   "score": 1.9,
+   "score": 1.8,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -428,117 +465,6 @@
    ]
   },
   {
-   "mbid": "4fbc993f-c578-49e5-ab2a-62869ce85bf6",
-   "name": "James Tonic",
-   "listeners": 15476,
-   "firstRelease": "2020-10-15",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.57,
-   "growthGain": 88,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.52,
-    "heat": 0.11
-   },
-   "score": 1.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-30"
-   },
-   "cosigns": [
-    {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-07-23",
-     "types": [
-      "collab"
-     ],
-     "title": "How It Goes",
-     "url": "https://musicbrainz.org/recording/b0abe84b-f432-4da6-b906-7b5dda22ed36",
-     "name": "Kodak Black",
-     "listeners": 1972994
-    }
-   ]
-  },
-  {
-   "mbid": "9d7a44f1-ec57-4d36-a9d3-a665c69d19f0",
-   "name": "Amanda Reifer",
-   "listeners": 20373,
-   "firstRelease": "2020-04",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "rnb",
-   "heat": null,
-   "weekly": null,
-   "growthPct": null,
-   "growthGain": null,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.57,
-    "heat": 0
-   },
-   "score": 1.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-30"
-   },
-   "cosigns": [
-    {
-     "from": "381086ea-f511-4aba-bdf9-71c753dc5077",
-     "date": "2026-07-10",
-     "types": [
-      "collab"
-     ],
-     "title": "Die Hard",
-     "url": "https://musicbrainz.org/recording/199e7ade-6cb9-4a95-a4b7-a096d4dd0a79",
-     "name": "Kendrick Lamar",
-     "listeners": 5356667
-    }
-   ]
-  },
-  {
-   "mbid": "cea9a5c5-d1ac-4b6f-aa46-b31c370894b3",
-   "name": "Bebe Stockwell",
-   "listeners": 54810,
-   "firstRelease": "2022-07-15",
-   "route": "new",
-   "tier": 2,
-   "genre": "indie",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0.41,
-   "growthGain": 226,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.53,
-    "heat": 0.08
-   },
-   "score": 1.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-11-30"
-   },
-   "cosigns": [
-    {
-     "from": "609a2ea3-f446-4e31-8eef-9f7591afb55a",
-     "date": "2027-04-05",
-     "types": [
-      "upcoming"
-     ],
-     "title": "Alex Warren - Finding (More) Family On The Road",
-     "url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-oklahoma-city-oklahoma-04-05-2027/event/0C00656B99576487",
-     "name": "Alex Warren",
-     "listeners": 1109130
-    }
-   ]
-  },
-  {
    "mbid": "b38999fd-502c-49be-a85e-1b090827aa00",
    "name": "AYO SK3TCH",
    "listeners": 9938,
@@ -548,8 +474,8 @@
    "genre": "hip-hop",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.02,
-   "growthGain": 2,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.54,
@@ -559,7 +485,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -576,39 +502,39 @@
    ]
   },
   {
-   "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
-   "name": "STELLA LEFTY",
-   "listeners": 222644,
-   "firstRelease": "2022-08-27",
+   "mbid": "cea9a5c5-d1ac-4b6f-aa46-b31c370894b3",
+   "name": "Bebe Stockwell",
+   "listeners": 54810,
+   "firstRelease": "2022-07-15",
    "route": "new",
    "tier": 2,
    "genre": "indie",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.37,
-   "growthGain": 817,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.31,
-    "heat": 0.07
+    "cosign": 0.53,
+    "heat": 0
    },
-   "score": 1.2,
+   "score": 1.8,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
-     "from": "2077273e-eaa1-4f49-903c-f286ededecb9",
-     "date": "2027-06-11",
+     "from": "609a2ea3-f446-4e31-8eef-9f7591afb55a",
+     "date": "2027-04-05",
      "types": [
       "upcoming"
      ],
-     "title": "Morgan Wallen: THE LAST TIME I CHECKED TOUR 2027",
-     "url": "https://www.ticketmaster.com/morgan-wallen-the-last-time-i-tampa-florida-06-11-2027/event/0D00656914023091",
-     "name": "Morgan Wallen",
-     "listeners": 1072819
+     "title": "Alex Warren - Finding (More) Family On The Road",
+     "url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-oklahoma-city-oklahoma-04-05-2027/event/0C00656B99576487",
+     "name": "Alex Warren",
+     "listeners": 1109130
     }
    ]
   },
@@ -622,18 +548,18 @@
    "genre": "electronic",
    "heat": null,
    "weekly": null,
-   "growthPct": 0.06,
-   "growthGain": 72,
+   "growthPct": 0,
+   "growthGain": 0,
    "signals": {
     "chart": 0,
     "cosign": 0.33,
-    "heat": 0.01
+    "heat": 0
    },
    "score": 1.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
@@ -650,39 +576,76 @@
    ]
   },
   {
-   "mbid": "44fac0de-d5ae-4bea-a68c-948fedc3d9c5",
-   "name": "BossMan Dlow",
-   "listeners": 422133,
-   "firstRelease": "2023-01-01",
+   "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
+   "name": "STELLA LEFTY",
+   "listeners": 222644,
+   "firstRelease": "2022-08-27",
    "route": "new",
    "tier": 2,
-   "genre": "hip-hop",
+   "genre": "indie",
    "heat": null,
    "weekly": null,
    "growthPct": 0,
    "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.12,
+    "cosign": 0.31,
     "heat": 0
    },
-   "score": 0.4,
+   "score": 1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-11-30"
+    "since": "2026-12-01"
    },
    "cosigns": [
     {
-     "from": "942a9807-9c1a-4a0e-a285-1fde2c5be9d1",
-     "date": "2026-02-13",
+     "from": "2077273e-eaa1-4f49-903c-f286ededecb9",
+     "date": "2027-06-11",
+     "types": [
+      "upcoming"
+     ],
+     "title": "Morgan Wallen: THE LAST TIME I CHECKED TOUR 2027",
+     "url": "https://www.ticketmaster.com/morgan-wallen-the-last-time-i-tampa-florida-06-11-2027/event/0D00656914023091",
+     "name": "Morgan Wallen",
+     "listeners": 1072819
+    }
+   ]
+  },
+  {
+   "mbid": "1753124e-e4be-4dba-9741-5e50e4dc351f",
+   "name": "Tezzus",
+   "listeners": 96772,
+   "firstRelease": "2024-09-05",
+   "route": "new",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": null,
+   "growthGain": null,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.24,
+    "heat": 0
+   },
+   "score": 0.8,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-01"
+   },
+   "cosigns": [
+    {
+     "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+     "date": "2026-04-17",
      "types": [
       "collab"
      ],
-     "title": "See the World",
-     "url": "https://musicbrainz.org/recording/e67f9929-d81c-4bc9-9a80-9cad257e5a3c",
-     "name": "Big Sean",
-     "listeners": 2875071
+     "title": "Da Fuck",
+     "url": "https://musicbrainz.org/recording/17b4fbf5-eda8-4a4a-8ccf-8eea5ed7e06d",
+     "name": "Young Thug",
+     "listeners": 2001873
     }
    ]
   }

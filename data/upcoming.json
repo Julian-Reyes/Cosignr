@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:28:15.882Z",
+  "generatedAt": "2026-12-08T07:26:10.665Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -169,13 +169,6 @@
       "name": "Emma Ogier",
       "id": "emma-ogier"
     },
-    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
-      "name": "The Jacksons",
-      "id": "the-jacksons"
-    },
-    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
-      "name": "Sister Sledge"
-    },
     "4ccfc097-7034-4aa7-97c3-b5d4ed52865a": {
       "name": "Claire Rosinkranz"
     },
@@ -207,6 +200,13 @@
     },
     "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
       "name": "Majid Jordan"
+    },
+    "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
+      "name": "The Jacksons",
+      "id": "the-jacksons"
+    },
+    "1ed00158-c6a3-45cd-819c-2f91997fc480": {
+      "name": "Sister Sledge"
     },
     "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
       "name": "Fontaines D.C.",
@@ -241,6 +241,9 @@
     },
     "6aed0a74-92a7-47e6-97d1-7b6a72afec4b": {
       "name": "Faouzia"
+    },
+    "91b449dd-746e-4fd3-b38d-b1dac80e655e": {
+      "name": "Grace Enger"
     }
   },
   "cosigns": [
@@ -250,14 +253,14 @@
       "types": [
         "upcoming"
       ],
-      "shows": 4,
-      "first": "2026-12-07",
+      "shows": 3,
+      "first": "2026-12-09",
       "last": "2026-12-14",
       "next": {
         "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-        "date": "2026-12-07",
-        "city": "Oakland",
-        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-07-2026/event/1C0064BB9D932123"
+        "date": "2026-12-09",
+        "city": "Glendale",
+        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-glendale-arizona-12-09-2026/event/190064B3F3DEA73D"
       }
     },
     {
@@ -266,14 +269,14 @@
       "types": [
         "upcoming"
       ],
-      "shows": 4,
-      "first": "2026-12-07",
+      "shows": 3,
+      "first": "2026-12-09",
       "last": "2027-01-27",
       "next": {
         "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-07",
-        "city": "London",
-        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-london-07-12-2026/event/350064C18EE84835"
+        "date": "2026-12-09",
+        "city": "Birmingham",
+        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-birmingham-09-12-2026/event/230064BD97642C96"
       }
     },
     {
@@ -370,6 +373,22 @@
         "date": "2027-02-06",
         "city": "Austin",
         "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-austin-texas-02-06-2027/event/3A00655DA08671F8"
+      }
+    },
+    {
+      "from": "e881b225-42b1-41d9-9d5e-eff55568585b",
+      "to": "91b449dd-746e-4fd3-b38d-b1dac80e655e",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 4,
+      "first": "2027-02-09",
+      "last": "2027-02-20",
+      "next": {
+        "tour": "Stella Lefty: Long Way Home Tour",
+        "date": "2027-02-09",
+        "city": "San Francisco",
+        "url": "https://www.ticketmaster.com/stella-lefty-long-way-home-tour-san-francisco-california-02-09-2027/event/1C006514CBF1F8F2"
       }
     },
     {
