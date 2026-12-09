@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T07:51:14.228Z",
- "chartDate": "2026-12-08",
- "climbSince": "2026-12-01",
- "growthSince": "2026-12-01",
+ "generatedAt": "2026-12-09T07:48:56.163Z",
+ "chartDate": "2026-12-09",
+ "climbSince": "2026-12-02",
+ "growthSince": "2026-12-02",
  "rules": {
   "minListeners": 5000,
   "little": 150000,
@@ -32,25 +32,84 @@
    "growthPct": 0,
    "growthGain": 0,
    "signals": {
-    "chart": 0.26,
+    "chart": 0.28,
     "cosign": 0,
     "heat": 0
    },
-   "score": 1.3,
+   "score": 1.4,
    "charts": {
     "apple": [
      {
       "title": "Nicole Kidman",
-      "rank": 75,
-      "move": -35,
+      "rank": 73,
+      "move": -32,
       "entered": false,
       "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
      }
     ],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": []
+  },
+  {
+   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
+   "name": "Yung Miami",
+   "listeners": 98411,
+   "firstRelease": "2021-10-29",
+   "route": "little-known",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0,
+   "growthGain": 0,
+   "signals": {
+    "chart": 0,
+    "cosign": 1,
+    "heat": 0
+   },
+   "score": 3.3,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-02"
+   },
+   "cosigns": [
+    {
+     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Just Might Go",
+     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
+     "name": "Travis Scott",
+     "listeners": 3541706
+    },
+    {
+     "from": "9167f739-da47-4495-9d63-9c13b40114ac",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Ride for You",
+     "url": "https://musicbrainz.org/recording/069d8250-6bfe-4c11-b5cb-deb03fa85015",
+     "name": "Summer Walker",
+     "listeners": 1830497
+    },
+    {
+     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+     "date": "2026-10-23",
+     "types": [
+      "collab"
+     ],
+     "title": "Old Time Sake",
+     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
+     "name": "Bryson Tiller",
+     "listeners": 1827839
+    }
+   ]
   },
   {
    "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
@@ -73,7 +132,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -105,22 +164,21 @@
       "collab",
       "feature"
      ],
-     "title": "In Your Head",
-     "url": "https://musicbrainz.org/recording/7a696574-1032-4379-83f0-10cd59352790",
+     "title": "All My Partnas",
+     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
      "name": "Lil Baby",
      "listeners": 1736874
     },
     {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-06-12",
+     "from": "9ccaca30-60aa-4890-ae6c-ab55225ee274",
+     "date": "2026-05-15",
      "types": [
-      "collab",
-      "feature"
+      "collab"
      ],
-     "title": "American Dream",
-     "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
-     "name": "Kodak Black",
-     "listeners": 1972994
+     "title": "No Stars in Maybachs",
+     "url": "https://musicbrainz.org/recording/b7f6928e-f008-44ed-a333-f8dcb1b7a5f5",
+     "name": "LUCKI",
+     "listeners": 1252580
     }
    ]
   },
@@ -145,7 +203,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -195,91 +253,6 @@
    ]
   },
   {
-   "mbid": "7e987fc0-7606-4637-8eb1-8c9c3e57a65c",
-   "name": "Yung Miami",
-   "listeners": 98411,
-   "firstRelease": "2021-10-29",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0,
-   "growthGain": 0,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.86,
-    "heat": 0
-   },
-   "score": 2.9,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-12-01"
-   },
-   "cosigns": [
-    {
-     "from": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
-     "date": "2026-10-23",
-     "types": [
-      "collab"
-     ],
-     "title": "Just Might Go",
-     "url": "https://musicbrainz.org/recording/a3313229-296b-4ed9-bce1-79db2436f1fb",
-     "name": "Travis Scott",
-     "listeners": 3541706
-    },
-    {
-     "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-     "date": "2026-10-23",
-     "types": [
-      "collab"
-     ],
-     "title": "Old Time Sake",
-     "url": "https://musicbrainz.org/recording/69753857-a2b9-4e6b-97eb-e4c795338603",
-     "name": "Bryson Tiller",
-     "listeners": 1827839
-    }
-   ]
-  },
-  {
-   "mbid": "b361878c-cdaa-4276-9a44-2a705df1e315",
-   "name": "Bally Baby",
-   "listeners": 8660,
-   "firstRelease": "2019-12-24",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0,
-   "growthGain": 0,
-   "signals": {
-    "chart": 0,
-    "cosign": 0.76,
-    "heat": 0
-   },
-   "score": 2.5,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-12-01"
-   },
-   "cosigns": [
-    {
-     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
-     "date": "2026-12-04",
-     "types": [
-      "collab"
-     ],
-     "title": "Coast 2 Coast",
-     "url": "https://musicbrainz.org/recording/3dae99db-078d-4aeb-9677-004ad60c4b65",
-     "name": "Lil Baby",
-     "listeners": 1736874
-    }
-   ]
-  },
-  {
    "mbid": "547e23af-e455-41dd-baae-a3b58e065d0c",
    "name": "Damien Dempsey",
    "listeners": 57889,
@@ -300,7 +273,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -337,7 +310,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -374,7 +347,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -411,7 +384,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -448,7 +421,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -485,7 +458,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -522,7 +495,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -559,7 +532,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -572,6 +545,43 @@
      "url": "https://musicbrainz.org/recording/7d7e9369-6deb-42c2-8204-81d1a6244f7a",
      "name": "Porter Robinson",
      "listeners": 1415043
+    }
+   ]
+  },
+  {
+   "mbid": "49ed5e10-3625-49a5-acaf-d71def2e7d78",
+   "name": "YTB Fatt",
+   "listeners": 89838,
+   "firstRelease": "2023-03-10",
+   "route": "new",
+   "tier": 2,
+   "genre": "hip-hop",
+   "heat": null,
+   "weekly": null,
+   "growthPct": 0,
+   "growthGain": 0,
+   "signals": {
+    "chart": 0,
+    "cosign": 0.32,
+    "heat": 0
+   },
+   "score": 1.1,
+   "charts": {
+    "apple": [],
+    "lastfm": [],
+    "since": "2026-12-02"
+   },
+   "cosigns": [
+    {
+     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+     "date": "2026-08-04",
+     "types": [
+      "collab"
+     ],
+     "title": "HERE AND THERE",
+     "url": "https://musicbrainz.org/recording/7f9a9be5-efff-4352-9ee4-fa0d20fd70a9",
+     "name": "Lil Baby",
+     "listeners": 1736874
     }
    ]
   },
@@ -596,7 +606,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
@@ -633,7 +643,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-01"
+    "since": "2026-12-02"
    },
    "cosigns": [
     {
