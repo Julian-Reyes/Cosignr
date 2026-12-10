@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:22:24.105Z",
+  "generatedAt": "2026-12-10T07:18:50.130Z",
   "source": "Ticketmaster Discovery API (live listings, rebuilt nightly)",
   "artists": {
     "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
@@ -177,7 +177,8 @@
       "id": "harry-styles"
     },
     "396a9525-0994-4542-b480-c4587feeb476": {
-      "name": "Tinashe"
+      "name": "Tinashe",
+      "id": "tinashe"
     },
     "d23dc845-caac-4758-8b52-0f6e42a3c5c3": {
       "name": "Kylie Minogue"
@@ -194,19 +195,19 @@
     "7c7f9c94-dee8-4903-892b-6cf44652e2de": {
       "name": "Tears for Fears"
     },
-    "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
-      "name": "Bryson Tiller",
-      "id": "bryson-tiller"
-    },
-    "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
-      "name": "Majid Jordan"
-    },
     "e5257dc5-1edd-4fca-b7e6-1158e00522c8": {
       "name": "The Jacksons",
       "id": "the-jacksons"
     },
     "1ed00158-c6a3-45cd-819c-2f91997fc480": {
       "name": "Sister Sledge"
+    },
+    "d8fd8d9b-473b-4f06-83c8-869b1bb9de89": {
+      "name": "Bryson Tiller",
+      "id": "bryson-tiller"
+    },
+    "abaa7001-0d80-4e58-be5d-d2d246fd9d87": {
+      "name": "Majid Jordan"
     },
     "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68": {
       "name": "Fontaines D.C.",
@@ -253,30 +254,14 @@
       "types": [
         "upcoming"
       ],
-      "shows": 3,
-      "first": "2026-12-09",
+      "shows": 2,
+      "first": "2026-12-10",
       "last": "2026-12-14",
       "next": {
         "tour": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "city": "Glendale",
-        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-glendale-arizona-12-09-2026/event/190064B3F3DEA73D"
-      }
-    },
-    {
-      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
-      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
-      "types": [
-        "upcoming"
-      ],
-      "shows": 3,
-      "first": "2026-12-09",
-      "last": "2027-01-27",
-      "next": {
-        "tour": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "date": "2026-12-09",
-        "city": "Birmingham",
-        "url": "https://www.ticketmaster.co.uk/bryson-tiller-presents-the-neo-trapsoul-birmingham-09-12-2026/event/230064BD97642C96"
+        "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-glendale-arizona-12-10-2026/event/190064B4125FDEF3"
       }
     },
     {
@@ -341,6 +326,22 @@
         "date": "2027-01-12",
         "city": "Inglewood",
         "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2"
+      }
+    },
+    {
+      "from": "d8fd8d9b-473b-4f06-83c8-869b1bb9de89",
+      "to": "abaa7001-0d80-4e58-be5d-d2d246fd9d87",
+      "types": [
+        "upcoming"
+      ],
+      "shows": 2,
+      "first": "2027-01-21",
+      "last": "2027-01-27",
+      "next": {
+        "tour": "Bryson Tiller - The Neo Trapsoul Tour",
+        "date": "2027-01-21",
+        "city": "Linlithgow Ave",
+        "url": "https://www.ticketmaster.com.au/bryson-tiller-the-neo-trapsoul-tour-linlithgow-ave-21-01-2027/event/130064BB92F23186"
       }
     },
     {
@@ -1133,7 +1134,7 @@
       "types": [
         "upcoming"
       ],
-      "shows": 6,
+      "shows": 7,
       "first": "2027-09-24",
       "last": "2027-10-15",
       "next": {
