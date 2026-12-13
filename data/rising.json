@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-10T07:42:35.898Z",
- "chartDate": "2026-12-10",
- "climbSince": "2026-12-03",
- "growthSince": "2026-12-03",
+ "generatedAt": "2026-12-13T08:33:31.945Z",
+ "chartDate": "2026-12-13",
+ "climbSince": "2026-12-06",
+ "growthSince": "2026-12-05",
  "rules": {
   "minListeners": 5000,
   "little": 150000,
@@ -32,23 +32,23 @@
    "growthPct": 0,
    "growthGain": 0,
    "signals": {
-    "chart": 0.28,
+    "chart": 0.12,
     "cosign": 0,
     "heat": 0
    },
-   "score": 1.4,
+   "score": 0.6,
    "charts": {
     "apple": [
      {
       "title": "Nicole Kidman",
-      "rank": 73,
-      "move": -30,
+      "rank": 89,
+      "move": -15,
       "entered": false,
       "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088"
      }
     ],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": []
   },
@@ -73,7 +73,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -112,77 +112,6 @@
    ]
   },
   {
-   "mbid": "1c4b484c-746c-48b8-88b2-40f09e15159d",
-   "name": "Rylo Rodriguez",
-   "listeners": 120819,
-   "firstRelease": "2019-04-19",
-   "route": "little-known",
-   "tier": 2,
-   "genre": "hip-hop",
-   "heat": null,
-   "weekly": null,
-   "growthPct": 0,
-   "growthGain": 0,
-   "signals": {
-    "chart": 0,
-    "cosign": 1,
-    "heat": 0
-   },
-   "score": 3.3,
-   "charts": {
-    "apple": [],
-    "lastfm": [],
-    "since": "2026-12-03"
-   },
-   "cosigns": [
-    {
-     "from": "48262e82-db9f-4a92-b650-dfef979b73ec",
-     "date": "2026-12-04",
-     "types": [
-      "collab"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/076aa958-7da3-419f-98c5-2810a9c188ae",
-     "name": "Future",
-     "listeners": 3409486
-    },
-    {
-     "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
-     "date": "2026-11-10",
-     "types": [
-      "collab"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
-     "name": "Young Thug",
-     "listeners": 2001873
-    },
-    {
-     "from": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
-     "date": "2026-11-10",
-     "types": [
-      "collab",
-      "feature"
-     ],
-     "title": "All My Partnas",
-     "url": "https://musicbrainz.org/recording/d79918f6-e0f7-448e-bbc4-94bb73bbcc5a",
-     "name": "Lil Baby",
-     "listeners": 1736874
-    },
-    {
-     "from": "5ec1ecc6-4535-4911-a27a-e26343f4a189",
-     "date": "2026-06-12",
-     "types": [
-      "collab"
-     ],
-     "title": "American Dream",
-     "url": "https://musicbrainz.org/recording/7373bc81-d6d8-45d8-86d2-c66d0c2ab8dc",
-     "name": "Kodak Black",
-     "listeners": 1972994
-    }
-   ]
-  },
-  {
    "mbid": "f3cb8059-add2-4bf9-a19e-5664588e30ba",
    "name": "Belly Gang Kushington",
    "listeners": 50521,
@@ -203,7 +132,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -266,14 +195,14 @@
    "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.63,
+    "cosign": 0.62,
     "heat": 0
    },
    "score": 2.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -310,7 +239,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -340,14 +269,14 @@
    "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.6,
+    "cosign": 0.59,
     "heat": 0
    },
    "score": 2,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -384,7 +313,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -421,7 +350,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -458,7 +387,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -495,7 +424,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -525,14 +454,14 @@
    "growthGain": 0,
    "signals": {
     "chart": 0,
-    "cosign": 0.33,
+    "cosign": 0.32,
     "heat": 0
    },
    "score": 1.1,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -569,7 +498,7 @@
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
@@ -586,10 +515,10 @@
    ]
   },
   {
-   "mbid": "1753124e-e4be-4dba-9741-5e50e4dc351f",
-   "name": "Tezzus",
-   "listeners": 96772,
-   "firstRelease": "2024-09-05",
+   "mbid": "ec63abed-419c-45c8-a189-fb8e1b44f926",
+   "name": "Nine Vicious",
+   "listeners": 252411,
+   "firstRelease": "2024-07-15",
    "route": "new",
    "tier": 2,
    "genre": "hip-hop",
@@ -599,26 +528,26 @@
    "growthGain": null,
    "signals": {
     "chart": 0,
-    "cosign": 0.24,
+    "cosign": 0.25,
     "heat": 0
    },
    "score": 0.8,
    "charts": {
     "apple": [],
     "lastfm": [],
-    "since": "2026-12-03"
+    "since": "2026-12-06"
    },
    "cosigns": [
     {
-     "from": "800760de-bdf8-43a2-8fe0-44a2401a5515",
-     "date": "2026-04-17",
+     "from": "164f0d73-1234-4e2c-8743-d77bf2191051",
+     "date": "2026-03-28",
      "types": [
-      "collab"
+      "feature"
      ],
-     "title": "Da Fuck",
-     "url": "https://musicbrainz.org/recording/17b4fbf5-eda8-4a4a-8ccf-8eea5ed7e06d",
-     "name": "Young Thug",
-     "listeners": 2001873
+     "title": "MAMA’S FAVORITE",
+     "url": "https://musicbrainz.org/recording/a9bb0612-2a82-4e41-84d1-b4fb26a9cbd1",
+     "name": "Ye",
+     "listeners": 8210909
     }
    ]
   }
